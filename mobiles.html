@@ -1,0 +1,2475 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Explore premium smartphones at Chandhu Mobile Hub in Kurnool."
+    >
+
+    <meta
+        name="theme-color"
+        content="#030303"
+    >
+
+    <title>Mobiles | Chandhu Mobile Hub</title>
+
+
+    <!-- =====================================================
+         GOOGLE FONTS
+    ====================================================== -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Orbitron:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+
+    <!-- =====================================================
+         FONT AWESOME
+    ====================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+
+    <!-- =====================================================
+         MAIN CSS
+    ====================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="css/style.css"
+    >
+
+
+    <!-- =====================================================
+         MOBILE PAGE CSS
+    ====================================================== -->
+
+    <style>
+
+        /* =================================================
+           PAGE
+        ================================================= */
+
+        .mobiles-page {
+            background: #030303;
+            overflow-x: hidden;
+        }
+
+
+        /* =================================================
+           HERO
+        ================================================= */
+
+        .mobiles-hero {
+
+            position: relative;
+
+            min-height: 72vh;
+
+            display: flex;
+
+            align-items: center;
+
+            overflow: hidden;
+
+            padding:
+                calc(var(--header-height) + 70px)
+                0
+                80px;
+
+            background:
+
+                radial-gradient(
+                    circle at 75% 45%,
+                    rgba(214,168,79,0.14),
+                    transparent 28%
+                ),
+
+                radial-gradient(
+                    circle at 20% 70%,
+                    rgba(255,255,255,0.035),
+                    transparent 25%
+                ),
+
+                #030303;
+        }
+
+
+        .mobiles-hero::before {
+
+            content: "";
+
+            position: absolute;
+
+            width: 650px;
+
+            height: 650px;
+
+            right: -220px;
+
+            top: 50%;
+
+            transform: translateY(-50%);
+
+            border:
+                1px solid
+                rgba(214,168,79,0.12);
+
+            border-radius: 50%;
+
+            box-shadow:
+                0 0 0 70px rgba(214,168,79,0.025),
+                0 0 0 140px rgba(214,168,79,0.015);
+
+            animation:
+                heroOrbit 20s linear infinite;
+        }
+
+
+        @keyframes heroOrbit {
+
+            from {
+                transform:
+                    translateY(-50%)
+                    rotate(0deg);
+            }
+
+            to {
+                transform:
+                    translateY(-50%)
+                    rotate(360deg);
+            }
+        }
+
+
+        .mobiles-hero-container {
+
+            position: relative;
+
+            z-index: 3;
+
+            width:
+                min(
+                    calc(100% - 48px),
+                    1240px
+                );
+
+            margin: 0 auto;
+
+            display: grid;
+
+            grid-template-columns:
+                minmax(0, 1fr)
+                minmax(300px, 0.8fr);
+
+            gap: 70px;
+
+            align-items: center;
+        }
+
+
+        .mobiles-hero-content {
+            max-width: 680px;
+        }
+
+
+        .mobiles-kicker {
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 10px;
+
+            color: var(--gold);
+
+            font-family: var(--font-tech);
+
+            font-size: 9px;
+
+            letter-spacing: 0.18em;
+
+            text-transform: uppercase;
+        }
+
+
+        .mobiles-kicker::before {
+
+            content: "";
+
+            width: 38px;
+
+            height: 1px;
+
+            background: var(--gold);
+        }
+
+
+        .mobiles-hero h1 {
+
+            margin: 22px 0;
+
+            color: var(--white);
+
+            font-family: var(--font-tech);
+
+            font-size:
+                clamp(
+                    48px,
+                    7vw,
+                    92px
+                );
+
+            line-height: 0.95;
+
+            letter-spacing: -0.06em;
+        }
+
+
+        .mobiles-hero h1 span {
+            color: var(--gold);
+        }
+
+
+        .mobiles-hero-description {
+
+            max-width: 580px;
+
+            color: var(--white-muted);
+
+            font-size: 14px;
+
+            line-height: 1.9;
+        }
+
+
+        /* =================================================
+           HERO PHONE
+        ================================================= */
+
+        .hero-phone-display {
+
+            position: relative;
+
+            height: 430px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+        }
+
+
+        .hero-phone-glow {
+
+            position: absolute;
+
+            width: 260px;
+
+            height: 260px;
+
+            border-radius: 50%;
+
+            background:
+                rgba(214,168,79,0.12);
+
+            filter: blur(55px);
+
+            animation:
+                phoneGlow 4s ease-in-out infinite;
+        }
+
+
+        @keyframes phoneGlow {
+
+            0%,
+            100% {
+
+                transform: scale(0.9);
+
+                opacity: 0.5;
+            }
+
+            50% {
+
+                transform: scale(1.12);
+
+                opacity: 0.9;
+            }
+        }
+
+
+        .hero-phone-image {
+
+            position: relative;
+
+            z-index: 2;
+
+            width:
+                min(
+                    75%,
+                    310px
+                );
+
+            max-height: 390px;
+
+            object-fit: contain;
+
+            filter:
+                drop-shadow(
+                    0 35px 35px
+                    rgba(0,0,0,0.7)
+                );
+
+            animation:
+                heroPhoneFloat
+                5s ease-in-out infinite;
+        }
+
+
+        @keyframes heroPhoneFloat {
+
+            0%,
+            100% {
+
+                transform:
+                    translateY(0)
+                    rotate(2deg);
+            }
+
+            50% {
+
+                transform:
+                    translateY(-18px)
+                    rotate(-2deg);
+            }
+        }
+
+
+        /* =================================================
+           CATALOG
+        ================================================= */
+
+        .mobile-catalog {
+            background: #050505;
+        }
+
+
+        .catalog-toolbar {
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: space-between;
+
+            gap: 25px;
+
+            margin-bottom: 35px;
+
+            padding-bottom: 25px;
+
+            border-bottom:
+                1px solid
+                rgba(255,255,255,0.07);
+        }
+
+
+        .catalog-title h2 {
+
+            margin: 0;
+
+            color: var(--white);
+
+            font-family: var(--font-tech);
+
+            font-size:
+                clamp(
+                    25px,
+                    4vw,
+                    42px
+                );
+        }
+
+
+        .catalog-title p {
+
+            margin-top: 7px;
+
+            color: var(--white-muted);
+
+            font-size: 11px;
+        }
+
+
+        .catalog-filters {
+
+            display: flex;
+
+            flex-wrap: wrap;
+
+            justify-content: flex-end;
+
+            gap: 7px;
+        }
+
+
+        .filter-button {
+
+            border:
+                1px solid
+                rgba(255,255,255,0.1);
+
+            border-radius: 30px;
+
+            padding: 9px 15px;
+
+            background: transparent;
+
+            color: #999;
+
+            font-family: var(--font-main);
+
+            font-size: 9px;
+
+            cursor: pointer;
+
+            transition: 0.3s ease;
+        }
+
+
+        .filter-button:hover,
+        .filter-button.active {
+
+            border-color:
+                rgba(214,168,79,0.55);
+
+            color: var(--gold);
+
+            background:
+                rgba(214,168,79,0.06);
+        }
+
+
+        /* =================================================
+           PRODUCT GRID
+        ================================================= */
+
+        .mobile-products {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(
+                    3,
+                    minmax(0, 1fr)
+                );
+
+            gap: 20px;
+        }
+
+
+        /* =================================================
+           CARD
+        ================================================= */
+
+        .mobile-card {
+
+            position: relative;
+
+            min-width: 0;
+
+            overflow: hidden;
+
+            border:
+                1px solid
+                rgba(255,255,255,0.08);
+
+            border-radius: 18px;
+
+            background:
+                linear-gradient(
+                    145deg,
+                    rgba(255,255,255,0.045),
+                    rgba(255,255,255,0.012)
+                );
+
+            transition:
+                transform 0.4s ease,
+                border-color 0.4s ease,
+                box-shadow 0.4s ease;
+        }
+
+
+        .mobile-card:hover {
+
+            transform: translateY(-8px);
+
+            border-color:
+                rgba(214,168,79,0.35);
+
+            box-shadow:
+                0 25px 60px
+                rgba(0,0,0,0.45);
+        }
+
+
+        /* =================================================
+           BADGE
+        ================================================= */
+
+        .mobile-badge {
+
+            position: absolute;
+
+            z-index: 5;
+
+            top: 14px;
+
+            left: 14px;
+
+            padding: 6px 9px;
+
+            border-radius: 20px;
+
+            color: #050505;
+
+            background: var(--gold);
+
+            font-family: var(--font-tech);
+
+            font-size: 7px;
+
+            font-weight: 700;
+
+            letter-spacing: 0.08em;
+        }
+
+
+        /* =================================================
+           IMAGE BOX
+        ================================================= */
+
+        .mobile-image-box {
+
+            position: relative;
+
+            height: 370px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            padding: 35px;
+
+            overflow: hidden;
+
+            background:
+                radial-gradient(
+                    circle at center,
+                    rgba(214,168,79,0.055),
+                    transparent 65%
+                );
+        }
+
+
+        .mobile-image-box::after {
+
+            content: "";
+
+            position: absolute;
+
+            width: 180px;
+
+            height: 180px;
+
+            border:
+                1px solid
+                rgba(214,168,79,0.08);
+
+            border-radius: 50%;
+        }
+
+
+        .mobile-image {
+
+            position: relative;
+
+            z-index: 2;
+
+            width: 100%;
+
+            height: 100%;
+
+            object-fit: contain;
+
+            filter:
+                drop-shadow(
+                    0 25px 22px
+                    rgba(0,0,0,0.65)
+                );
+
+            transition:
+                transform 0.6s ease;
+        }
+
+
+        .mobile-card:hover .mobile-image {
+
+            transform:
+                scale(1.07)
+                translateY(-5px);
+        }
+
+
+        /* =================================================
+           PRODUCT INFORMATION
+        ================================================= */
+
+        .mobile-info {
+            padding: 22px;
+        }
+
+
+        .mobile-brand {
+
+            margin-bottom: 6px;
+
+            color: var(--gold-dark);
+
+            font-family: var(--font-tech);
+
+            font-size: 7px;
+
+            letter-spacing: 0.15em;
+        }
+
+
+        .mobile-info h3 {
+
+            margin: 0 0 8px;
+
+            color: var(--white);
+
+            font-family: var(--font-tech);
+
+            font-size: 17px;
+        }
+
+
+        .mobile-info p {
+
+            min-height: 43px;
+
+            color: var(--white-muted);
+
+            font-size: 10px;
+
+            line-height: 1.65;
+        }
+
+
+        /* =================================================
+           SPECS
+        ================================================= */
+
+        .mobile-specs {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(
+                    3,
+                    minmax(0,1fr)
+                );
+
+            gap: 6px;
+
+            margin: 18px 0;
+        }
+
+
+        .mobile-spec {
+
+            min-width: 0;
+
+            padding: 9px 5px;
+
+            text-align: center;
+
+            border:
+                1px solid
+                rgba(255,255,255,0.06);
+
+            border-radius: 7px;
+
+            background:
+                rgba(255,255,255,0.02);
+        }
+
+
+        .mobile-spec i {
+
+            display: block;
+
+            margin-bottom: 5px;
+
+            color: var(--gold);
+
+            font-size: 10px;
+        }
+
+
+        .mobile-spec span {
+
+            display: block;
+
+            overflow-wrap: anywhere;
+
+            color: #aaa;
+
+            font-size: 7px;
+
+            line-height: 1.3;
+        }
+
+
+        /* =================================================
+           FOOTER
+        ================================================= */
+
+        .mobile-card-footer {
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: space-between;
+
+            gap: 10px;
+
+            padding-top: 15px;
+
+            border-top:
+                1px solid
+                rgba(255,255,255,0.06);
+        }
+
+
+        .mobile-price-label {
+
+            color: #777;
+
+            font-size: 7px;
+
+            text-transform: uppercase;
+
+            letter-spacing: 0.08em;
+        }
+
+
+        .mobile-price {
+
+            margin-top: 3px;
+
+            color: var(--white);
+
+            font-family: var(--font-tech);
+
+            font-size: 14px;
+        }
+
+
+        .mobile-enquire {
+
+            display: inline-flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            gap: 7px;
+
+            flex-shrink: 0;
+
+            padding: 10px 13px;
+
+            border:
+                1px solid
+                rgba(214,168,79,0.4);
+
+            border-radius: 7px;
+
+            color: var(--gold);
+
+            font-family: var(--font-tech);
+
+            font-size: 7px;
+
+            text-decoration: none;
+
+            transition: 0.3s ease;
+        }
+
+
+        .mobile-enquire:hover {
+
+            color: #050505;
+
+            background: var(--gold);
+        }
+
+
+        /* =================================================
+           NO RESULTS
+        ================================================= */
+
+        .no-results {
+
+            display: none;
+
+            padding: 70px 20px;
+
+            text-align: center;
+
+            color: #888;
+        }
+
+
+        .no-results i {
+
+            display: block;
+
+            margin-bottom: 15px;
+
+            color: var(--gold);
+
+            font-size: 30px;
+        }
+
+
+        /* =================================================
+           INFO BANNER
+        ================================================= */
+
+        .mobile-info-banner {
+
+            margin-top: 45px;
+
+            padding: 28px;
+
+            border:
+                1px solid
+                rgba(214,168,79,0.14);
+
+            border-radius: 15px;
+
+            background:
+                linear-gradient(
+                    100deg,
+                    rgba(214,168,79,0.05),
+                    rgba(255,255,255,0.015)
+                );
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 20px;
+        }
+
+
+        .mobile-info-banner i {
+
+            flex-shrink: 0;
+
+            width: 45px;
+
+            height: 45px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            border-radius: 50%;
+
+            color: var(--gold);
+
+            background:
+                rgba(214,168,79,0.08);
+        }
+
+
+        .mobile-info-banner strong {
+
+            display: block;
+
+            margin-bottom: 4px;
+
+            color: var(--white);
+
+            font-family: var(--font-tech);
+
+            font-size: 11px;
+        }
+
+
+        .mobile-info-banner span {
+
+            display: block;
+
+            color: var(--white-muted);
+
+            font-size: 10px;
+
+            line-height: 1.6;
+        }
+
+
+        /* =================================================
+           CTA
+        ================================================= */
+
+        .mobiles-cta {
+
+            position: relative;
+
+            padding: 100px 0;
+
+            background: #030303;
+
+            text-align: center;
+        }
+
+
+        .mobiles-cta h2 {
+
+            margin-bottom: 15px;
+
+            color: var(--white);
+
+            font-family: var(--font-tech);
+
+            font-size:
+                clamp(
+                    30px,
+                    5vw,
+                    55px
+                );
+        }
+
+
+        .mobiles-cta h2 span {
+            color: var(--gold);
+        }
+
+
+        .mobiles-cta p {
+
+            max-width: 580px;
+
+            margin: 0 auto 30px;
+
+            color: var(--white-muted);
+
+            font-size: 12px;
+
+            line-height: 1.8;
+        }
+
+
+        .mobiles-cta-buttons {
+
+            display: flex;
+
+            justify-content: center;
+
+            flex-wrap: wrap;
+
+            gap: 12px;
+        }
+
+
+        /* =================================================
+           TABLET
+        ================================================= */
+
+        @media (max-width: 1000px) {
+
+            .mobiles-hero-container {
+
+                grid-template-columns: 1fr;
+
+                gap: 30px;
+            }
+
+
+            .hero-phone-display {
+                height: 350px;
+            }
+
+
+            .mobile-products {
+
+                grid-template-columns:
+                    repeat(
+                        2,
+                        minmax(0,1fr)
+                    );
+            }
+        }
+
+
+        /* =================================================
+           MOBILE
+        ================================================= */
+
+        @media (max-width: 650px) {
+
+            .mobiles-hero {
+
+                min-height: auto;
+
+                padding:
+                    calc(var(--header-height) + 45px)
+                    0
+                    50px;
+            }
+
+
+            .mobiles-hero-container {
+
+                width:
+                    calc(100% - 32px);
+            }
+
+
+            .mobiles-hero h1 {
+
+                font-size:
+                    clamp(
+                        44px,
+                        14vw,
+                        65px
+                    );
+            }
+
+
+            .hero-phone-display {
+                height: 300px;
+            }
+
+
+            .hero-phone-image {
+
+                width: 230px;
+
+                max-height: 285px;
+            }
+
+
+            .catalog-toolbar {
+
+                align-items: flex-start;
+
+                flex-direction: column;
+            }
+
+
+            .catalog-filters {
+
+                justify-content: flex-start;
+            }
+
+
+            .mobile-products {
+                grid-template-columns: 1fr;
+            }
+
+
+            .mobile-image-box {
+                height: 360px;
+            }
+
+
+            .mobile-info-banner {
+
+                align-items: flex-start;
+
+                padding: 20px;
+            }
+        }
+
+
+        /* =================================================
+           SMALL MOBILE
+        ================================================= */
+
+        @media (max-width: 380px) {
+
+            .mobile-image-box {
+                height: 320px;
+            }
+
+
+            .mobile-info {
+                padding: 17px;
+            }
+
+
+            .mobile-specs {
+                grid-template-columns: 1fr;
+            }
+
+
+            .mobile-card-footer {
+
+                align-items: flex-start;
+
+                flex-direction: column;
+            }
+
+
+            .mobile-enquire {
+                width: 100%;
+            }
+        }
+
+    </style>
+
+</head>
+
+
+<body class="mobiles-page loading">
+
+
+    <!-- =====================================================
+         PAGE LOADER
+    ====================================================== -->
+
+    <div class="page-loader" aria-hidden="true">
+
+        <div class="loader-inner">
+
+            <div class="loader-logo">
+
+                <img
+                    src="images/logo.png"
+                    alt="Chandhu Mobile Hub"
+                >
+
+            </div>
+
+            <div class="loader-line">
+                <span></span>
+            </div>
+
+            <p>CHANDHU MOBILE HUB</p>
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================================
+         PARTICLES
+    ====================================================== -->
+
+    <div
+        class="particles"
+        aria-hidden="true"
+    ></div>
+
+
+    <!-- =====================================================
+         CURSOR
+    ====================================================== -->
+
+    <div
+        class="cursor-dot"
+        aria-hidden="true"
+    ></div>
+
+    <div
+        class="cursor-outline"
+        aria-hidden="true"
+    ></div>
+
+
+    <!-- =====================================================
+         HEADER
+    ====================================================== -->
+
+    <header class="site-header">
+
+        <div class="header-container">
+
+
+            <a
+                href="index.html"
+                class="site-logo"
+                aria-label="Chandhu Mobile Hub Home"
+            >
+
+                <span class="logo-image">
+
+                    <img
+                        src="images/logo.png"
+                        alt="Chandhu Mobile Hub"
+                    >
+
+                </span>
+
+                <span class="logo-text">
+
+                    <span class="logo-main">
+                        CHANDHU
+                    </span>
+
+                    <span class="logo-sub">
+                        MOBILE HUB
+                    </span>
+
+                </span>
+
+            </a>
+
+
+            <nav
+                class="main-navigation"
+                aria-label="Main navigation"
+            >
+
+                <a href="index.html" class="nav-link">
+                    Home
+                </a>
+
+                <a href="about.html" class="nav-link">
+                    About
+                </a>
+
+                <a
+                    href="mobiles.html"
+                    class="nav-link active"
+                >
+                    Mobiles
+                </a>
+
+                <a href="services.html" class="nav-link">
+                    Services
+                </a>
+
+                <a href="gallery.html" class="nav-link">
+                    Gallery
+                </a>
+
+                <a href="contact.html" class="nav-link">
+                    Contact
+                </a>
+
+            </nav>
+
+
+            <a
+                href="tel:7569815113"
+                class="header-call-button"
+            >
+
+                <i class="fa-solid fa-phone"></i>
+
+                <span>CALL US</span>
+
+            </a>
+
+
+            <button
+                class="mobile-menu-button"
+                type="button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+            >
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+        </div>
+
+
+        <!-- MOBILE NAVIGATION -->
+
+        <nav
+            class="mobile-navigation"
+            aria-label="Mobile navigation"
+        >
+
+            <a href="index.html" class="mobile-nav-link">
+                Home
+            </a>
+
+            <a href="about.html" class="mobile-nav-link">
+                About
+            </a>
+
+            <a
+                href="mobiles.html"
+                class="mobile-nav-link active"
+            >
+                Mobiles
+            </a>
+
+            <a href="services.html" class="mobile-nav-link">
+                Services
+            </a>
+
+            <a href="gallery.html" class="mobile-nav-link">
+                Gallery
+            </a>
+
+            <a href="contact.html" class="mobile-nav-link">
+                Contact
+            </a>
+
+            <a
+                href="tel:7569815113"
+                class="mobile-call-button"
+            >
+
+                <i class="fa-solid fa-phone"></i>
+
+                Call Chandhu Mobile Hub
+
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- =====================================================
+         MAIN
+    ====================================================== -->
+
+    <main>
+
+
+        <!-- =================================================
+             HERO
+        ================================================== -->
+
+        <section class="mobiles-hero">
+
+            <div class="mobiles-hero-container">
+
+
+                <div class="mobiles-hero-content reveal">
+
+                    <div class="mobiles-kicker">
+                        PREMIUM SMARTPHONES
+                    </div>
+
+
+                    <h1>
+
+                        Find Your
+                        <span>Next Phone.</span>
+
+                    </h1>
+
+
+                    <p class="mobiles-hero-description">
+
+                        Explore a carefully presented
+                        collection of premium smartphones
+                        from leading brands. Visit Chandhu
+                        Mobile Hub in Kurnool to check
+                        availability, colours and offers.
+
+                    </p>
+
+
+                    <div
+                        class="chairman-actions"
+                        style="margin-top:28px;"
+                    >
+
+                        <a
+                            href="tel:7569815113"
+                            class="button button-primary magnetic"
+                        >
+
+                            Enquire Now
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </a>
+
+
+                        <a
+                            href="#catalog"
+                            class="button button-secondary"
+                        >
+
+                            Browse Collection
+
+                            <i class="fa-solid fa-chevron-down"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- HERO LOCAL IMAGE -->
+
+                <div class="hero-phone-display reveal">
+
+                    <div class="hero-phone-glow"></div>
+
+                    <img
+                        class="hero-phone-image"
+                        src="images/oneplus-13.jpg"
+                        alt="OnePlus 13 smartphone"
+                        loading="eager"
+                    >
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             CATALOG
+        ================================================== -->
+
+        <section
+            id="catalog"
+            class="section mobile-catalog"
+        >
+
+            <div class="container">
+
+
+                <!-- TOOLBAR -->
+
+                <div class="catalog-toolbar reveal">
+
+                    <div class="catalog-title">
+
+                        <h2>
+                            Featured Devices
+                        </h2>
+
+                        <p>
+                            Premium smartphones available
+                            through Chandhu Mobile Hub.
+                        </p>
+
+                    </div>
+
+
+                    <div
+                        class="catalog-filters"
+                        role="group"
+                        aria-label="Mobile filters"
+                    >
+
+                        <button
+                            type="button"
+                            class="filter-button active"
+                            data-filter="all"
+                        >
+                            ALL
+                        </button>
+
+                        <button
+                            type="button"
+                            class="filter-button"
+                            data-filter="apple"
+                        >
+                            APPLE
+                        </button>
+
+                        <button
+                            type="button"
+                            class="filter-button"
+                            data-filter="samsung"
+                        >
+                            SAMSUNG
+                        </button>
+
+                        <button
+                            type="button"
+                            class="filter-button"
+                            data-filter="oneplus"
+                        >
+                            ONEPLUS
+                        </button>
+
+                        <button
+                            type="button"
+                            class="filter-button"
+                            data-filter="google"
+                        >
+                            GOOGLE
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- =================================================
+                     PRODUCTS
+                ================================================== -->
+
+                <div class="mobile-products">
+
+
+                    <!-- =================================================
+                         IPHONE 17 PRO
+                    ================================================== -->
+
+                    <article
+                        class="mobile-card reveal tilt-card"
+                        data-brand="apple"
+                    >
+
+                        <div class="mobile-badge">
+                            NEW
+                        </div>
+
+
+                        <div class="mobile-image-box">
+
+                            <img
+                                class="mobile-image"
+                                src="images/iphone-17-pro.jpg"
+                                alt="Apple iPhone 17 Pro"
+                                loading="lazy"
+                            >
+
+                        </div>
+
+
+                        <div class="mobile-info">
+
+                            <div class="mobile-brand">
+                                APPLE
+                            </div>
+
+                            <h3>
+                                iPhone 17 Pro
+                            </h3>
+
+                            <p>
+                                Pro performance with advanced
+                                processing, professional cameras
+                                and premium display technology.
+                            </p>
+
+
+                            <div class="mobile-specs">
+
+                                <div class="mobile-spec">
+
+                                    <i class="fa-solid fa-mobile-screen"></i>
+
+                                    <span>
+                                        6.3" OLED
+                                    </span>
+
+                                </div>
+
+
+                                <div class="mobile-spec">
+
+                                    <i class="fa-solid fa-camera"></i>
+
+                                    <span>
+                                        48MP
+                                    </span>
+
+                                </div>
+
+
+                                <div class="mobile-spec">
+
+                                    <i class="fa-solid fa-microchip"></i>
+
+                                    <span>
+                                        A19 Pro
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="mobile-card-footer">
+
+                                <div>
+
+                                    <div class="mobile-price-label">
+                                        Ask in store
+                                    </div>
+
+                                    <div class="mobile-price">
+                                        ENQUIRE
+                                    </div>
+
+                                </div>
+
+
+                                <a
+                                    href="tel:7569815113"
+                                    class="mobile-enquire"
+                                >
+
+                                    CHECK PRICE
+
+                                    <i class="fa-solid fa-phone"></i>
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- =================================================
+                         SAMSUNG S26 ULTRA
+                    ================================================== -->
+
+                    <article
+                        class="mobile-card reveal tilt-card"
+                        data-brand="samsung"
+                    >
+
+                        <div class="mobile-badge">
+                            FLAGSHIP
+                        </div>
+
+
+                        <div class="mobile-image-box">
+
+                            <img
+                                class="mobile-image"
+                                src="images/samsung-s26-ultra.jpg"
+                                alt="Samsung Galaxy S26 Ultra"
+                                loading="lazy"
+                            >
+
+                        </div>
+
+
+                        <div class="mobile-info">
+
+                            <div class="mobile-brand">
+                                SAMSUNG
+                            </div>
+
+                            <h3>
+                                Galaxy S26 Ultra
+                            </h3>
+
+                            <p>
+                                Samsung flagship experience with
+                                premium display, powerful cameras
+                                and S Pen productivity.
+                            </p>
+
+
+                            <div class="mobile-specs">
+
+                                <div class="mobile-spec">
+
+                                    <i class="fa-solid fa-display"></i>
+
+                                    <span>
+                                        AMOLED
+                                    </span>
+
+                                </div>
+
+
+                                <div class="mobile-spec">
+
+                                    <i class="fa-solid fa-pen"></i>
+
+                                    <span>
+                                        S Pen
+                                    </span>
+
+                                </div>
+
+
+                                <div class="mobile-spec">
+
+                                    <i class="fa-solid fa-camera"></i>
+
+                                    <span>
+                                        Ultra Camera
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="mobile-card-footer">
+
+                                <div>
+
+                                    <div class="mobile-price-label">
+                                        Ask in store
+                                    </div>
+
+                                    <div class="mobile-price">
+                                        ENQUIRE
+                                    </div>
+
+                                </div>
+
+
+                                <a
+                                    href="tel:7569815113"
+                                    class="mobile-enquire"
+                                >
+
+                                    CHECK PRICE
+
+                                    <i class="fa-solid fa-phone"></i>
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- =================================================
+                         ONEPLUS 13
+                    ================================================== -->
+
+                    <article
+                        class="mobile-card reveal tilt-card"
+                        data-brand="oneplus"
+                    >
+
+                        <div class="mobile-badge">
+                            PERFORMANCE
+                        </div>
+
+
+                        <div class="mobile-image-box">
+
+                            <img
+                                class="mobile-image"
+                                src="images/oneplus-13.jpg"
+                                alt="OnePlus 13"
+                                loading="lazy"
+                            >
+
+                        </div>
+
+
+                        <div class="mobile-info">
+
+                            <div class="mobile-brand">
+                                ONEPLUS
+                            </div>
+
+                            <h3>
+                                OnePlus 13
+                            </h3>
+
+                            <p>
+                                Powerful performance, large battery
+                                and advanced triple-camera system
+                                for everyday and professional use.
+                            </p>
+
+
+                            <div class="mobile-specs">
+
+                                <div class="mobile-spec">
+
+                                    <i class="fa-solid fa-bolt"></i>
+
+                                    <span>
+                                        100W
+                                    </span>
+
+                                </div>
+
+
+                                <div class="mobile-spec">
+
+                                    <i class="fa-solid fa-battery-full"></i>
+
+                                    <span>
+                                        6000mAh
+                                    </span>
+
+                                </div>
+
+
+                                <div class="mobile-spec">
+
+                                    <i class="fa-solid fa-camera"></i>
+
+                                    <span>
+                                        50MP
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="mobile-card-footer">
+
+                                <div>
+
+                                    <div class="mobile-price-label">
+                                        Ask in store
+                                    </div>
+
+                                    <div class="mobile-price">
+                                        ENQUIRE
+                                    </div>
+
+                                </div>
+
+
+                                <a
+                                    href="tel:7569815113"
+                                    class="mobile-enquire"
+                                >
+
+                                    CHECK PRICE
+
+                                    <i class="fa-solid fa-phone"></i>
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- =================================================
+                         GOOGLE PIXEL
+                    ================================================== -->
+
+                    <article
+                        class="mobile-card reveal tilt-card"
+                        data-brand="google"
+                    >
+
+                        <div class="mobile-badge">
+                            AI PHONE
+                        </div>
+
+
+                        <div class="mobile-image-box">
+
+                            <img
+                                class="mobile-image"
+                                src="images/google-pixel.jpg"
+                                alt="Google Pixel smartphone"
+                                loading="lazy"
+                            >
+
+                        </div>
+
+
+                        <div class="mobile-info">
+
+                            <div class="mobile-brand">
+                                GOOGLE
+                            </div>
+
+                            <h3>
+                                Pixel Pro
+                            </h3>
+
+                            <p>
+                                A premium Android experience
+                                focused on computational photography,
+                                AI and clean software.
+                            </p>
+
+
+                            <div class="mobile-specs">
+
+                                <div class="mobile-spec">
+
+                                    <i class="fa-solid fa-camera"></i>
+
+                                    <span>
+                                        Pro Camera
+                                    </span>
+
+                                </div>
+
+
+                                <div class="mobile-spec">
+
+                                    <i class="fa-solid fa-brain"></i>
+
+                                    <span>
+                                        AI
+                                    </span>
+
+                                </div>
+
+
+                                <div class="mobile-spec">
+
+                                    <i class="fa-brands fa-android"></i>
+
+                                    <span>
+                                        Android
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="mobile-card-footer">
+
+                                <div>
+
+                                    <div class="mobile-price-label">
+                                        Ask in store
+                                    </div>
+
+                                    <div class="mobile-price">
+                                        ENQUIRE
+                                    </div>
+
+                                </div>
+
+
+                                <a
+                                    href="tel:7569815113"
+                                    class="mobile-enquire"
+                                >
+
+                                    CHECK PRICE
+
+                                    <i class="fa-solid fa-phone"></i>
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                </div>
+
+
+                <!-- =================================================
+                     NO RESULTS
+                ================================================== -->
+
+                <div class="no-results">
+
+                    <i class="fa-solid fa-mobile-screen-button"></i>
+
+                    <strong>
+                        No devices found
+                    </strong>
+
+                    <p>
+                        Try another brand.
+                    </p>
+
+                </div>
+
+
+                <!-- =================================================
+                     INFO
+                ================================================== -->
+
+                <div class="mobile-info-banner reveal">
+
+                    <i class="fa-solid fa-circle-info"></i>
+
+                    <div>
+
+                        <strong>
+                            Prices & availability
+                        </strong>
+
+                        <span>
+                            Product availability, colours,
+                            storage variants and prices can
+                            change. Contact Chandhu Mobile Hub
+                            for the latest in-store information.
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             CTA
+        ================================================== -->
+
+        <section class="mobiles-cta">
+
+            <div class="container">
+
+                <h2 class="reveal">
+
+                    Don't Just Choose A Phone.
+                    <span>Choose Yours.</span>
+
+                </h2>
+
+
+                <p class="reveal">
+
+                    Talk to Chandhu Mobile Hub and find
+                    the device that matches your budget,
+                    performance requirements and style.
+
+                </p>
+
+
+                <div class="mobiles-cta-buttons reveal">
+
+                    <a
+                        href="tel:7569815113"
+                        class="button button-primary"
+                    >
+
+                        Call Now
+
+                        <i class="fa-solid fa-phone"></i>
+
+                    </a>
+
+
+                    <a
+                        href="contact.html"
+                        class="button button-secondary"
+                    >
+
+                        Visit Us
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <div class="footer-grid">
+
+
+                <div class="footer-brand">
+
+                    <a
+                        href="index.html"
+                        class="site-logo"
+                    >
+
+                        <span class="logo-image">
+
+                            <img
+                                src="images/logo.png"
+                                alt="Chandhu Mobile Hub"
+                            >
+
+                        </span>
+
+                        <span class="logo-text">
+
+                            <span class="logo-main">
+                                CHANDHU
+                            </span>
+
+                            <span class="logo-sub">
+                                MOBILE HUB
+                            </span>
+
+                        </span>
+
+                    </a>
+
+
+                    <p>
+                        Premium smartphones,
+                        accessories and professional
+                        mobile services in Kurnool.
+                    </p>
+
+
+                    <div class="footer-social">
+
+                        <a
+                            href="#"
+                            aria-label="Instagram"
+                        >
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+
+
+                        <a
+                            href="#"
+                            aria-label="Facebook"
+                        >
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+
+
+                        <a
+                            href="#"
+                            aria-label="WhatsApp"
+                        >
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="footer-column">
+
+                    <h3>
+                        QUICK LINKS
+                    </h3>
+
+                    <a href="index.html">
+                        Home
+                    </a>
+
+                    <a href="about.html">
+                        About
+                    </a>
+
+                    <a href="mobiles.html">
+                        Mobiles
+                    </a>
+
+                    <a href="services.html">
+                        Services
+                    </a>
+
+                </div>
+
+
+                <div class="footer-column">
+
+                    <h3>
+                        EXPLORE
+                    </h3>
+
+                    <a href="gallery.html">
+                        Gallery
+                    </a>
+
+                    <a href="contact.html">
+                        Contact
+                    </a>
+
+                    <a href="tel:7569815113">
+                        Call Us
+                    </a>
+
+                </div>
+
+
+                <div class="footer-column footer-contact">
+
+                    <h3>
+                        CONTACT
+                    </h3>
+
+
+                    <a href="tel:7569815113">
+
+                        <i class="fa-solid fa-phone"></i>
+
+                        7569815113
+
+                    </a>
+
+
+                    <span>
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                        Kurnool,
+                        Andhra Pradesh
+
+                    </span>
+
+
+                    <a href="contact.html">
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                        Get Directions
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-bottom">
+
+                <p>
+                    © 2026 Chandhu Mobile Hub.
+                    All rights reserved.
+                </p>
+
+                <span>
+                    TECHNOLOGY • TRUST • SERVICE
+                </span>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =====================================================
+         BACK TO TOP
+    ====================================================== -->
+
+    <button
+        class="back-to-top"
+        type="button"
+        aria-label="Back to top"
+    >
+
+        <i class="fa-solid fa-arrow-up"></i>
+
+    </button>
+
+
+    <!-- =====================================================
+         MAIN JAVASCRIPT
+    ====================================================== -->
+
+    <script src="js/script.js"></script>
+
+
+    <!-- =====================================================
+         MOBILE FILTER
+    ====================================================== -->
+
+    <script>
+
+        document.addEventListener(
+            "DOMContentLoaded",
+            function () {
+
+                const filterButtons =
+                    document.querySelectorAll(
+                        ".filter-button"
+                    );
+
+                const cards =
+                    document.querySelectorAll(
+                        ".mobile-card"
+                    );
+
+                const noResults =
+                    document.querySelector(
+                        ".no-results"
+                    );
+
+
+                filterButtons.forEach(
+                    function (button) {
+
+                        button.addEventListener(
+                            "click",
+                            function () {
+
+                                const filter =
+                                    this.dataset.filter;
+
+
+                                filterButtons.forEach(
+                                    function (item) {
+
+                                        item.classList.remove(
+                                            "active"
+                                        );
+
+                                    }
+                                );
+
+
+                                this.classList.add(
+                                    "active"
+                                );
+
+
+                                let visibleCards = 0;
+
+
+                                cards.forEach(
+                                    function (card) {
+
+                                        const brand =
+                                            card.dataset.brand;
+
+
+                                        const show =
+                                            filter === "all" ||
+                                            brand === filter;
+
+
+                                        if (show) {
+
+                                            card.style.display =
+                                                "";
+
+                                            visibleCards++;
+
+                                        } else {
+
+                                            card.style.display =
+                                                "none";
+
+                                        }
+
+                                    }
+                                );
+
+
+                                if (noResults) {
+
+                                    noResults.style.display =
+                                        visibleCards === 0
+                                            ? "block"
+                                            : "none";
+
+                                }
+
+                            }
+                        );
+
+                    }
+                );
+
+            }
+        );
+
+    </script>
+
+
+    <!-- =====================================================
+         IMAGE ERROR CHECK
+    ====================================================== -->
+
+    <script>
+
+        document.addEventListener(
+            "DOMContentLoaded",
+            function () {
+
+                const images =
+                    document.querySelectorAll(
+                        ".mobile-image, .hero-phone-image"
+                    );
+
+
+                images.forEach(
+                    function (image) {
+
+                        image.addEventListener(
+                            "error",
+                            function () {
+
+                                console.error(
+                                    "Image not found:",
+                                    image.getAttribute("src")
+                                );
+
+                                image.style.opacity = "0.25";
+
+                            }
+                        );
+
+                    }
+                );
+
+            }
+        );
+
+    </script>
+
+
+</body>
+
+</html>

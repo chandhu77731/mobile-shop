@@ -1,0 +1,3062 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Explore the Chandhu Mobile Hub gallery in Kurnool."
+    >
+
+    <meta
+        name="theme-color"
+        content="#030303"
+    >
+
+    <title>Gallery | Chandhu Mobile Hub</title>
+
+
+    <!-- GOOGLE FONTS -->
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com"
+    >
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Orbitron:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+
+    <!-- FONT AWESOME -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+
+    <!-- MAIN CSS -->
+
+    <link
+        rel="stylesheet"
+        href="css/style.css"
+    >
+
+
+    <!-- =====================================================
+         GALLERY PAGE CSS
+    ====================================================== -->
+
+    <style>
+
+        /* =================================================
+           PAGE
+        ================================================= */
+
+        .gallery-page {
+
+            background: #030303;
+
+            overflow-x: hidden;
+
+        }
+
+
+        /* =================================================
+           HERO
+        ================================================= */
+
+        .gallery-hero {
+
+            position: relative;
+
+            min-height: 58vh;
+
+            display: flex;
+
+            align-items: center;
+
+            overflow: hidden;
+
+            padding:
+                calc(var(--header-height) + 70px)
+                0
+                70px;
+
+            background:
+
+                radial-gradient(
+                    circle at 75% 45%,
+                    rgba(214,168,79,0.13),
+                    transparent 30%
+                ),
+
+                radial-gradient(
+                    circle at 15% 70%,
+                    rgba(214,168,79,0.05),
+                    transparent 25%
+                ),
+
+                #030303;
+
+        }
+
+
+        .gallery-hero::before {
+
+            content: "";
+
+            position: absolute;
+
+            width: 500px;
+
+            height: 500px;
+
+            right: -200px;
+
+            top: 50%;
+
+            transform:
+                translateY(-50%);
+
+            border:
+                1px solid
+                rgba(214,168,79,0.10);
+
+            border-radius: 50%;
+
+            box-shadow:
+                0 0 0 80px
+                rgba(214,168,79,0.025),
+                0 0 0 160px
+                rgba(214,168,79,0.015);
+
+        }
+
+
+        .gallery-hero-inner {
+
+            position: relative;
+
+            z-index: 2;
+
+            width:
+                min(
+                    calc(100% - 48px),
+                    1200px
+                );
+
+            margin: 0 auto;
+
+        }
+
+
+        .gallery-label {
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 10px;
+
+            color: var(--gold);
+
+            font-family: var(--font-tech);
+
+            font-size: 9px;
+
+            letter-spacing: 0.18em;
+
+        }
+
+
+        .gallery-label span {
+
+            width: 38px;
+
+            height: 1px;
+
+            background: var(--gold);
+
+        }
+
+
+        .gallery-hero h1 {
+
+            max-width: 900px;
+
+            margin:
+                20px 0;
+
+            color: var(--white);
+
+            font-family: var(--font-tech);
+
+            font-size:
+                clamp(
+                    48px,
+                    8vw,
+                    92px
+                );
+
+            line-height: 0.98;
+
+            letter-spacing: -0.055em;
+
+        }
+
+
+        .gallery-hero h1 span {
+
+            color: var(--gold);
+
+        }
+
+
+        .gallery-hero p {
+
+            max-width: 620px;
+
+            margin: 0;
+
+            color: var(--white-muted);
+
+            font-size: 14px;
+
+            line-height: 1.9;
+
+        }
+
+
+        /* =================================================
+           GALLERY SECTION
+        ================================================= */
+
+        .gallery-section {
+
+            background: #050505;
+
+        }
+
+
+        .gallery-heading {
+
+            max-width: 700px;
+
+            margin:
+                0 auto 45px;
+
+            text-align: center;
+
+        }
+
+
+        .gallery-heading .heading-label {
+
+            justify-content: center;
+
+        }
+
+
+        .gallery-heading h2 {
+
+            margin:
+                14px 0;
+
+            color: var(--white);
+
+            font-family: var(--font-tech);
+
+            font-size:
+                clamp(
+                    32px,
+                    5vw,
+                    56px
+                );
+
+            line-height: 1.05;
+
+        }
+
+
+        .gallery-heading h2 span {
+
+            color: var(--gold);
+
+        }
+
+
+        .gallery-heading p {
+
+            margin: 0;
+
+            color: var(--white-muted);
+
+            font-size: 12px;
+
+            line-height: 1.8;
+
+        }
+
+
+        /* =================================================
+           FILTER BUTTONS
+        ================================================= */
+
+        .gallery-filters {
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+            flex-wrap: wrap;
+
+            gap: 10px;
+
+            margin-bottom: 38px;
+
+        }
+
+
+        .gallery-filter {
+
+            padding:
+                10px 18px;
+
+            color: #888;
+
+            border:
+                1px solid
+                rgba(255,255,255,0.08);
+
+            border-radius: 50px;
+
+            background:
+                rgba(255,255,255,0.02);
+
+            font-family: var(--font-tech);
+
+            font-size: 8px;
+
+            letter-spacing: 0.08em;
+
+            cursor: pointer;
+
+            transition:
+                color 0.3s ease,
+                background 0.3s ease,
+                border-color 0.3s ease,
+                transform 0.3s ease;
+
+        }
+
+
+        .gallery-filter:hover {
+
+            color: var(--white);
+
+            border-color:
+                rgba(214,168,79,0.35);
+
+            transform:
+                translateY(-2px);
+
+        }
+
+
+        .gallery-filter.active {
+
+            color: #030303;
+
+            border-color: var(--gold);
+
+            background: var(--gold);
+
+        }
+
+
+        /* =================================================
+           GALLERY GRID
+        ================================================= */
+
+        .gallery-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(
+                    12,
+                    minmax(0, 1fr)
+                );
+
+            grid-auto-rows: 250px;
+
+            gap: 15px;
+
+        }
+
+
+        .gallery-item {
+
+            position: relative;
+
+            min-width: 0;
+
+            min-height: 0;
+
+            overflow: hidden;
+
+            border:
+                1px solid
+                rgba(255,255,255,0.07);
+
+            border-radius: 15px;
+
+            background: #090909;
+
+            cursor: pointer;
+
+            transition:
+                opacity 0.35s ease,
+                transform 0.35s ease;
+
+        }
+
+
+        .gallery-item.hidden {
+
+            display: none;
+
+        }
+
+
+        .gallery-item:nth-child(1) {
+
+            grid-column:
+                span 7;
+
+            grid-row:
+                span 2;
+
+        }
+
+
+        .gallery-item:nth-child(2) {
+
+            grid-column:
+                span 5;
+
+            grid-row:
+                span 1;
+
+        }
+
+
+        .gallery-item:nth-child(3) {
+
+            grid-column:
+                span 5;
+
+            grid-row:
+                span 1;
+
+        }
+
+
+        .gallery-item:nth-child(4) {
+
+            grid-column:
+                span 4;
+
+            grid-row:
+                span 1;
+
+        }
+
+
+        .gallery-item:nth-child(5) {
+
+            grid-column:
+                span 4;
+
+            grid-row:
+                span 1;
+
+        }
+
+
+        .gallery-item:nth-child(6) {
+
+            grid-column:
+                span 4;
+
+            grid-row:
+                span 1;
+
+        }
+
+
+        .gallery-item:nth-child(7) {
+
+            grid-column:
+                span 5;
+
+            grid-row:
+                span 2;
+
+        }
+
+
+        .gallery-item:nth-child(8) {
+
+            grid-column:
+                span 7;
+
+            grid-row:
+                span 2;
+
+        }
+
+
+        .gallery-item img {
+
+            width: 100%;
+
+            height: 100%;
+
+            display: block;
+
+            object-fit: cover;
+
+            transition:
+                transform 0.7s
+                cubic-bezier(
+                    0.2,
+                    0.8,
+                    0.2,
+                    1
+                );
+
+        }
+
+
+        .gallery-item::after {
+
+            content: "";
+
+            position: absolute;
+
+            inset: 0;
+
+            background:
+                linear-gradient(
+                    to top,
+                    rgba(0,0,0,0.80),
+                    rgba(0,0,0,0.05) 65%
+                );
+
+            pointer-events: none;
+
+        }
+
+
+        .gallery-item:hover img {
+
+            transform:
+                scale(1.08);
+
+        }
+
+
+        .gallery-item:hover {
+
+            border-color:
+                rgba(214,168,79,0.30);
+
+        }
+
+
+        /* =================================================
+           ITEM CONTENT
+        ================================================= */
+
+        .gallery-item-content {
+
+            position: absolute;
+
+            z-index: 3;
+
+            left: 20px;
+
+            right: 20px;
+
+            bottom: 18px;
+
+            pointer-events: none;
+
+        }
+
+
+        .gallery-item-category {
+
+            display: inline-block;
+
+            margin-bottom: 7px;
+
+            padding:
+                5px 8px;
+
+            color: var(--gold);
+
+            border:
+                1px solid
+                rgba(214,168,79,0.25);
+
+            border-radius: 4px;
+
+            background:
+                rgba(0,0,0,0.45);
+
+            font-family: var(--font-tech);
+
+            font-size: 7px;
+
+            letter-spacing: 0.08em;
+
+        }
+
+
+        .gallery-item-content h3 {
+
+            margin: 0;
+
+            color: #fff;
+
+            font-family: var(--font-tech);
+
+            font-size:
+                clamp(
+                    12px,
+                    1.4vw,
+                    17px
+                );
+
+            line-height: 1.3;
+
+        }
+
+
+        .gallery-item-content p {
+
+            margin:
+                5px 0 0;
+
+            color: rgba(255,255,255,0.65);
+
+            font-size: 9px;
+
+            line-height: 1.5;
+
+        }
+
+
+        .gallery-open-icon {
+
+            position: absolute;
+
+            z-index: 4;
+
+            top: 17px;
+
+            right: 17px;
+
+            width: 36px;
+
+            height: 36px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            color: #fff;
+
+            border:
+                1px solid
+                rgba(255,255,255,0.15);
+
+            border-radius: 50%;
+
+            background:
+                rgba(0,0,0,0.45);
+
+            backdrop-filter:
+                blur(8px);
+
+            opacity: 0;
+
+            transform:
+                translateY(-6px);
+
+            transition:
+                opacity 0.3s ease,
+                transform 0.3s ease;
+
+        }
+
+
+        .gallery-item:hover
+        .gallery-open-icon {
+
+            opacity: 1;
+
+            transform:
+                translateY(0);
+
+        }
+
+
+        /* =================================================
+           EMPTY STATE
+        ================================================= */
+
+        .gallery-empty {
+
+            display: none;
+
+            padding: 70px 20px;
+
+            text-align: center;
+
+            color: #777;
+
+        }
+
+
+        .gallery-empty i {
+
+            margin-bottom: 15px;
+
+            color: var(--gold);
+
+            font-size: 30px;
+
+        }
+
+
+        .gallery-empty p {
+
+            margin: 0;
+
+            font-size: 12px;
+
+        }
+
+
+        /* =================================================
+           GALLERY NOTE
+        ================================================= */
+
+        .gallery-note {
+
+            max-width: 750px;
+
+            margin:
+                35px auto 0;
+
+            text-align: center;
+
+        }
+
+
+        .gallery-note p {
+
+            margin: 0;
+
+            color: #666;
+
+            font-size: 9px;
+
+            line-height: 1.8;
+
+        }
+
+
+        /* =================================================
+           CTA
+        ================================================= */
+
+        .gallery-cta {
+
+            background: #030303;
+
+        }
+
+
+        .gallery-cta-box {
+
+            position: relative;
+
+            overflow: hidden;
+
+            padding:
+                65px 25px;
+
+            text-align: center;
+
+            border:
+                1px solid
+                rgba(214,168,79,0.15);
+
+            border-radius: 20px;
+
+            background:
+                radial-gradient(
+                    circle at center,
+                    rgba(214,168,79,0.07),
+                    transparent 55%
+                );
+
+        }
+
+
+        .gallery-cta-box h2 {
+
+            margin:
+                0 0 15px;
+
+            color: #fff;
+
+            font-family: var(--font-tech);
+
+            font-size:
+                clamp(
+                    28px,
+                    5vw,
+                    50px
+                );
+
+        }
+
+
+        .gallery-cta-box h2 span {
+
+            color: var(--gold);
+
+        }
+
+
+        .gallery-cta-box p {
+
+            max-width: 570px;
+
+            margin:
+                0 auto 25px;
+
+            color: #888;
+
+            font-size: 11px;
+
+            line-height: 1.8;
+
+        }
+
+
+        .gallery-cta-actions {
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+            flex-wrap: wrap;
+
+            gap: 12px;
+
+        }
+
+
+        /* =================================================
+           LIGHTBOX
+        ================================================= */
+
+        .gallery-lightbox {
+
+            position: fixed;
+
+            z-index: 99999;
+
+            inset: 0;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            padding: 30px;
+
+            background:
+                rgba(0,0,0,0.94);
+
+            backdrop-filter:
+                blur(15px);
+
+            opacity: 0;
+
+            visibility: hidden;
+
+            pointer-events: none;
+
+            transition:
+                opacity 0.3s ease,
+                visibility 0.3s ease;
+
+        }
+
+
+        .gallery-lightbox.open {
+
+            opacity: 1;
+
+            visibility: visible;
+
+            pointer-events: auto;
+
+        }
+
+
+        .lightbox-inner {
+
+            position: relative;
+
+            width:
+                min(
+                    1100px,
+                    100%
+                );
+
+            max-height:
+                90vh;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+        }
+
+
+        .lightbox-image {
+
+            display: block;
+
+            max-width: 100%;
+
+            max-height:
+                82vh;
+
+            width: auto;
+
+            height: auto;
+
+            object-fit: contain;
+
+            border:
+                1px solid
+                rgba(255,255,255,0.10);
+
+            border-radius: 8px;
+
+            box-shadow:
+                0 30px 100px
+                rgba(0,0,0,0.65);
+
+        }
+
+
+        .lightbox-close {
+
+            position: fixed;
+
+            top: 20px;
+
+            right: 22px;
+
+            z-index: 5;
+
+            width: 44px;
+
+            height: 44px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            color: #fff;
+
+            border:
+                1px solid
+                rgba(255,255,255,0.15);
+
+            border-radius: 50%;
+
+            background:
+                rgba(255,255,255,0.06);
+
+            cursor: pointer;
+
+            transition:
+                background 0.25s ease,
+                color 0.25s ease;
+
+        }
+
+
+        .lightbox-close:hover {
+
+            color: #030303;
+
+            background: var(--gold);
+
+        }
+
+
+        .lightbox-prev,
+        .lightbox-next {
+
+            position: fixed;
+
+            top: 50%;
+
+            z-index: 5;
+
+            width: 46px;
+
+            height: 46px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            color: #fff;
+
+            border:
+                1px solid
+                rgba(255,255,255,0.15);
+
+            border-radius: 50%;
+
+            background:
+                rgba(255,255,255,0.06);
+
+            cursor: pointer;
+
+            transform:
+                translateY(-50%);
+
+            transition:
+                background 0.25s ease,
+                color 0.25s ease;
+
+        }
+
+
+        .lightbox-prev {
+
+            left: 22px;
+
+        }
+
+
+        .lightbox-next {
+
+            right: 22px;
+
+        }
+
+
+        .lightbox-prev:hover,
+        .lightbox-next:hover {
+
+            color: #030303;
+
+            background: var(--gold);
+
+        }
+
+
+        .lightbox-caption {
+
+            position: fixed;
+
+            left: 50%;
+
+            bottom: 22px;
+
+            z-index: 5;
+
+            width:
+                min(
+                    600px,
+                    calc(100% - 40px)
+                );
+
+            transform:
+                translateX(-50%);
+
+            text-align: center;
+
+        }
+
+
+        .lightbox-caption h3 {
+
+            margin: 0 0 5px;
+
+            color: #fff;
+
+            font-family: var(--font-tech);
+
+            font-size: 13px;
+
+        }
+
+
+        .lightbox-caption p {
+
+            margin: 0;
+
+            color: #888;
+
+            font-size: 9px;
+
+        }
+
+
+        /* =================================================
+           TABLET
+        ================================================= */
+
+        @media (max-width: 1000px) {
+
+            .gallery-grid {
+
+                grid-template-columns:
+                    repeat(
+                        2,
+                        minmax(0, 1fr)
+                    );
+
+                grid-auto-rows: 260px;
+
+            }
+
+
+            .gallery-item:nth-child(n) {
+
+                grid-column:
+                    span 1;
+
+                grid-row:
+                    span 1;
+
+            }
+
+
+            .gallery-item:first-child,
+            .gallery-item:nth-child(8) {
+
+                grid-column:
+                    span 2;
+
+            }
+
+        }
+
+
+        /* =================================================
+           MOBILE
+        ================================================= */
+
+        @media (max-width: 650px) {
+
+            .gallery-hero {
+
+                min-height: 50vh;
+
+                padding:
+                    calc(
+                        var(--header-height) + 55px
+                    )
+                    0
+                    55px;
+
+            }
+
+
+            .gallery-hero-inner {
+
+                width:
+                    calc(100% - 32px);
+
+            }
+
+
+            .gallery-hero h1 {
+
+                font-size:
+                    clamp(
+                        44px,
+                        14vw,
+                        65px
+                    );
+
+            }
+
+
+            .gallery-grid {
+
+                grid-template-columns:
+                    1fr;
+
+                grid-auto-rows:
+                    260px;
+
+                gap: 12px;
+
+            }
+
+
+            .gallery-item:nth-child(n) {
+
+                grid-column:
+                    span 1;
+
+                grid-row:
+                    span 1;
+
+            }
+
+
+            .gallery-item:first-child {
+
+                grid-row:
+                    span 1;
+
+            }
+
+
+            .gallery-open-icon {
+
+                opacity: 1;
+
+                transform:
+                    translateY(0);
+
+            }
+
+
+            .gallery-filters {
+
+                gap: 7px;
+
+            }
+
+
+            .gallery-filter {
+
+                padding:
+                    9px 13px;
+
+                font-size: 7px;
+
+            }
+
+
+            .gallery-lightbox {
+
+                padding: 15px;
+
+            }
+
+
+            .lightbox-prev,
+            .lightbox-next {
+
+                width: 40px;
+
+                height: 40px;
+
+            }
+
+
+            .lightbox-prev {
+
+                left: 10px;
+
+            }
+
+
+            .lightbox-next {
+
+                right: 10px;
+
+            }
+
+
+            .lightbox-close {
+
+                top: 12px;
+
+                right: 12px;
+
+            }
+
+
+            .lightbox-caption {
+
+                bottom: 12px;
+
+            }
+
+        }
+
+
+        /* =================================================
+           REDUCED MOTION
+        ================================================= */
+
+        @media (prefers-reduced-motion: reduce) {
+
+            .gallery-item img,
+            .gallery-item,
+            .gallery-open-icon {
+
+                transition: none;
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body class="gallery-page loading">
+
+
+    <!-- =====================================================
+         LOADER
+    ====================================================== -->
+
+    <div
+        class="page-loader"
+        aria-hidden="true"
+    >
+
+        <div class="loader-inner">
+
+            <div class="loader-logo">
+
+                <img
+                    src="images/logo.png"
+                    alt="Chandhu Mobile Hub"
+                >
+
+            </div>
+
+            <div class="loader-line">
+                <span></span>
+            </div>
+
+            <p>
+                CHANDHU MOBILE HUB
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- PARTICLES -->
+
+    <div
+        class="particles"
+        aria-hidden="true"
+    ></div>
+
+
+    <!-- CURSOR -->
+
+    <div
+        class="cursor-dot"
+        aria-hidden="true"
+    ></div>
+
+    <div
+        class="cursor-outline"
+        aria-hidden="true"
+    ></div>
+
+
+    <!-- =====================================================
+         HEADER
+    ====================================================== -->
+
+    <header class="site-header">
+
+        <div class="header-container">
+
+
+            <a
+                href="index.html"
+                class="site-logo"
+                aria-label="Chandhu Mobile Hub Home"
+            >
+
+                <span class="logo-image">
+
+                    <img
+                        src="images/logo.png"
+                        alt="Chandhu Mobile Hub"
+                    >
+
+                </span>
+
+                <span class="logo-text">
+
+                    <span class="logo-main">
+                        CHANDHU
+                    </span>
+
+                    <span class="logo-sub">
+                        MOBILE HUB
+                    </span>
+
+                </span>
+
+            </a>
+
+
+            <nav
+                class="main-navigation"
+                aria-label="Main navigation"
+            >
+
+                <a
+                    href="index.html"
+                    class="nav-link"
+                >
+                    Home
+                </a>
+
+                <a
+                    href="about.html"
+                    class="nav-link"
+                >
+                    About
+                </a>
+
+                <a
+                    href="mobiles.html"
+                    class="nav-link"
+                >
+                    Mobiles
+                </a>
+
+                <a
+                    href="services.html"
+                    class="nav-link"
+                >
+                    Services
+                </a>
+
+                <a
+                    href="gallery.html"
+                    class="nav-link active"
+                >
+                    Gallery
+                </a>
+
+                <a
+                    href="contact.html"
+                    class="nav-link"
+                >
+                    Contact
+                </a>
+
+            </nav>
+
+
+            <a
+                href="tel:7569815113"
+                class="header-call-button"
+            >
+
+                <i class="fa-solid fa-phone"></i>
+
+                <span>
+                    CALL US
+                </span>
+
+            </a>
+
+
+            <button
+                class="mobile-menu-button"
+                type="button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+            >
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+        </div>
+
+
+        <!-- MOBILE NAV -->
+
+        <nav
+            class="mobile-navigation"
+            aria-label="Mobile navigation"
+        >
+
+            <a
+                href="index.html"
+                class="mobile-nav-link"
+            >
+                Home
+            </a>
+
+            <a
+                href="about.html"
+                class="mobile-nav-link"
+            >
+                About
+            </a>
+
+            <a
+                href="mobiles.html"
+                class="mobile-nav-link"
+            >
+                Mobiles
+            </a>
+
+            <a
+                href="services.html"
+                class="mobile-nav-link"
+            >
+                Services
+            </a>
+
+            <a
+                href="gallery.html"
+                class="mobile-nav-link active"
+            >
+                Gallery
+            </a>
+
+            <a
+                href="contact.html"
+                class="mobile-nav-link"
+            >
+                Contact
+            </a>
+
+
+            <a
+                href="tel:7569815113"
+                class="mobile-call-button"
+            >
+
+                <i class="fa-solid fa-phone"></i>
+
+                Call Chandhu Mobile Hub
+
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- =====================================================
+         MAIN
+    ====================================================== -->
+
+    <main>
+
+
+        <!-- =================================================
+             HERO
+        ================================================== -->
+
+        <section class="gallery-hero">
+
+            <div class="gallery-hero-inner reveal">
+
+                <div class="gallery-label">
+
+                    <span></span>
+
+                    CHANDHU MOBILE HUB
+
+                </div>
+
+
+                <h1>
+
+                    Inside The
+                    <span>Hub.</span>
+
+                </h1>
+
+
+                <p>
+
+                    Explore our mobile world through
+                    products, technology, accessories and
+                    the Chandhu Mobile Hub experience.
+
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             GALLERY
+        ================================================== -->
+
+        <section class="section gallery-section">
+
+            <div class="container">
+
+
+                <div class="gallery-heading reveal">
+
+                    <div class="heading-label">
+
+                        <span class="kicker-line"></span>
+
+                        VISUAL EXPERIENCE
+
+                    </div>
+
+
+                    <h2>
+
+                        Explore Our
+                        <span>Gallery.</span>
+
+                    </h2>
+
+
+                    <p>
+
+                        A visual collection representing
+                        smartphones, accessories, technology
+                        and our mobile store experience.
+
+                    </p>
+
+                </div>
+
+
+                <!-- FILTERS -->
+
+                <div
+                    class="gallery-filters reveal"
+                    role="group"
+                    aria-label="Gallery filters"
+                >
+
+                    <button
+                        type="button"
+                        class="gallery-filter active"
+                        data-filter="all"
+                    >
+                        ALL
+                    </button>
+
+                    <button
+                        type="button"
+                        class="gallery-filter"
+                        data-filter="mobiles"
+                    >
+                        MOBILES
+                    </button>
+
+                    <button
+                        type="button"
+                        class="gallery-filter"
+                        data-filter="accessories"
+                    >
+                        ACCESSORIES
+                    </button>
+
+                    <button
+                        type="button"
+                        class="gallery-filter"
+                        data-filter="technology"
+                    >
+                        TECHNOLOGY
+                    </button>
+
+                    <button
+                        type="button"
+                        class="gallery-filter"
+                        data-filter="store"
+                    >
+                        STORE
+                    </button>
+
+                </div>
+
+
+                <!-- GALLERY GRID -->
+
+                <div
+                    class="gallery-grid"
+                    id="galleryGrid"
+                >
+
+
+                    <!-- IMAGE 01 -->
+
+                    <article
+                        class="gallery-item reveal"
+                        data-category="mobiles"
+                        data-title="Smartphone Collection"
+                        data-description="Explore the latest smartphone designs and technology."
+                        tabindex="0"
+                        role="button"
+                        aria-label="Open Smartphone Collection image"
+                    >
+
+                        <img
+                            src="images/gallery/mobile-1.jpg"
+                            alt="Smartphone collection"
+                            loading="lazy"
+                        >
+
+
+                        <div class="gallery-open-icon">
+
+                            <i
+                                class="fa-solid fa-expand"
+                            ></i>
+
+                        </div>
+
+
+                        <div class="gallery-item-content">
+
+                            <span
+                                class="gallery-item-category"
+                            >
+                                MOBILES
+                            </span>
+
+                            <h3>
+                                Smartphone Collection
+                            </h3>
+
+                            <p>
+                                Modern mobile technology.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- IMAGE 02 -->
+
+                    <article
+                        class="gallery-item reveal"
+                        data-category="technology"
+                        data-title="Next Generation Technology"
+                        data-description="A closer look at modern smartphone technology."
+                        tabindex="0"
+                        role="button"
+                        aria-label="Open Next Generation Technology image"
+                    >
+
+                        <img
+                            src="images/gallery/mobile-2.jpg"
+                            alt="Modern smartphone technology"
+                            loading="lazy"
+                        >
+
+
+                        <div class="gallery-open-icon">
+
+                            <i
+                                class="fa-solid fa-expand"
+                            ></i>
+
+                        </div>
+
+
+                        <div class="gallery-item-content">
+
+                            <span
+                                class="gallery-item-category"
+                            >
+                                TECHNOLOGY
+                            </span>
+
+                            <h3>
+                                Next Generation Technology
+                            </h3>
+
+                            <p>
+                                Designed for the modern world.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- IMAGE 03 -->
+
+                    <article
+                        class="gallery-item reveal"
+                        data-category="accessories"
+                        data-title="Premium Accessories"
+                        data-description="Essential accessories for your smartphone."
+                        tabindex="0"
+                        role="button"
+                        aria-label="Open Premium Accessories image"
+                    >
+
+                        <img
+                            src="images/gallery/accessories-1.jpg"
+                            alt="Mobile accessories"
+                            loading="lazy"
+                        >
+
+
+                        <div class="gallery-open-icon">
+
+                            <i
+                                class="fa-solid fa-expand"
+                            ></i>
+
+                        </div>
+
+
+                        <div class="gallery-item-content">
+
+                            <span
+                                class="gallery-item-category"
+                            >
+                                ACCESSORIES
+                            </span>
+
+                            <h3>
+                                Premium Accessories
+                            </h3>
+
+                            <p>
+                                Protection and everyday essentials.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- IMAGE 04 -->
+
+                    <article
+                        class="gallery-item reveal"
+                        data-category="store"
+                        data-title="Chandhu Mobile Hub"
+                        data-description="The Chandhu Mobile Hub store experience."
+                        tabindex="0"
+                        role="button"
+                        aria-label="Open Chandhu Mobile Hub image"
+                    >
+
+                        <img
+                            src="images/gallery/store-1.jpg"
+                            alt="Chandhu Mobile Hub store"
+                            loading="lazy"
+                        >
+
+
+                        <div class="gallery-open-icon">
+
+                            <i
+                                class="fa-solid fa-expand"
+                            ></i>
+
+                        </div>
+
+
+                        <div class="gallery-item-content">
+
+                            <span
+                                class="gallery-item-category"
+                            >
+                                STORE
+                            </span>
+
+                            <h3>
+                                Chandhu Mobile Hub
+                            </h3>
+
+                            <p>
+                                Welcome to our mobile destination.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- IMAGE 05 -->
+
+                    <article
+                        class="gallery-item reveal"
+                        data-category="accessories"
+                        data-title="Mobile Essentials"
+                        data-description="Useful accessories and mobile essentials."
+                        tabindex="0"
+                        role="button"
+                        aria-label="Open Mobile Essentials image"
+                    >
+
+                        <img
+                            src="images/gallery/accessories-2.jpg"
+                            alt="Mobile essentials"
+                            loading="lazy"
+                        >
+
+
+                        <div class="gallery-open-icon">
+
+                            <i
+                                class="fa-solid fa-expand"
+                            ></i>
+
+                        </div>
+
+
+                        <div class="gallery-item-content">
+
+                            <span
+                                class="gallery-item-category"
+                            >
+                                ACCESSORIES
+                            </span>
+
+                            <h3>
+                                Mobile Essentials
+                            </h3>
+
+                            <p>
+                                Accessories for everyday use.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- IMAGE 06 -->
+
+                    <article
+                        class="gallery-item reveal"
+                        data-category="technology"
+                        data-title="Smart Technology"
+                        data-description="Innovation that keeps you connected."
+                        tabindex="0"
+                        role="button"
+                        aria-label="Open Smart Technology image"
+                    >
+
+                        <img
+                            src="images/gallery/technology-1.jpg"
+                            alt="Smartphone technology"
+                            loading="lazy"
+                        >
+
+
+                        <div class="gallery-open-icon">
+
+                            <i
+                                class="fa-solid fa-expand"
+                            ></i>
+
+                        </div>
+
+
+                        <div class="gallery-item-content">
+
+                            <span
+                                class="gallery-item-category"
+                            >
+                                TECHNOLOGY
+                            </span>
+
+                            <h3>
+                                Smart Technology
+                            </h3>
+
+                            <p>
+                                Innovation that keeps you connected.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- IMAGE 07 -->
+
+                    <article
+                        class="gallery-item reveal"
+                        data-category="mobiles"
+                        data-title="Mobile Innovation"
+                        data-description="Discover modern smartphone design and innovation."
+                        tabindex="0"
+                        role="button"
+                        aria-label="Open Mobile Innovation image"
+                    >
+
+                        <img
+                            src="images/gallery/mobile-3.jpg"
+                            alt="Mobile innovation"
+                            loading="lazy"
+                        >
+
+
+                        <div class="gallery-open-icon">
+
+                            <i
+                                class="fa-solid fa-expand"
+                            ></i>
+
+                        </div>
+
+
+                        <div class="gallery-item-content">
+
+                            <span
+                                class="gallery-item-category"
+                            >
+                                MOBILES
+                            </span>
+
+                            <h3>
+                                Mobile Innovation
+                            </h3>
+
+                            <p>
+                                Technology built for tomorrow.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- IMAGE 08 -->
+
+                    <article
+                        class="gallery-item reveal"
+                        data-category="store"
+                        data-title="The Mobile Experience"
+                        data-description="A modern and customer-focused mobile experience."
+                        tabindex="0"
+                        role="button"
+                        aria-label="Open The Mobile Experience image"
+                    >
+
+                        <img
+                            src="images/gallery/store-2.jpg"
+                            alt="Mobile store experience"
+                            loading="lazy"
+                        >
+
+
+                        <div class="gallery-open-icon">
+
+                            <i
+                                class="fa-solid fa-expand"
+                            ></i>
+
+                        </div>
+
+
+                        <div class="gallery-item-content">
+
+                            <span
+                                class="gallery-item-category"
+                            >
+                                STORE
+                            </span>
+
+                            <h3>
+                                The Mobile Experience
+                            </h3>
+
+                            <p>
+                                Discover Chandhu Mobile Hub.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+
+                </div>
+
+
+                <!-- EMPTY -->
+
+                <div
+                    class="gallery-empty"
+                    id="galleryEmpty"
+                >
+
+                    <i
+                        class="fa-regular fa-images"
+                    ></i>
+
+                    <p>
+                        No images available in this category.
+                    </p>
+
+                </div>
+
+
+                <div class="gallery-note">
+
+                    <p>
+
+                        Gallery images can be replaced with
+                        your actual Chandhu Mobile Hub
+                        photographs without changing the
+                        gallery layout or functionality.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             CTA
+        ================================================== -->
+
+        <section class="section gallery-cta">
+
+            <div class="container">
+
+                <div
+                    class="gallery-cta-box reveal"
+                >
+
+                    <h2>
+
+                        Want To Visit
+                        <span>The Hub?</span>
+
+                    </h2>
+
+
+                    <p>
+
+                        Come experience Chandhu Mobile Hub
+                        in person. For directions, product
+                        enquiries or service information,
+                        contact us directly.
+
+                    </p>
+
+
+                    <div class="gallery-cta-actions">
+
+                        <a
+                            href="tel:7569815113"
+                            class="button button-primary"
+                        >
+
+                            <i
+                                class="fa-solid fa-phone"
+                            ></i>
+
+                            Call Now
+
+                        </a>
+
+
+                        <a
+                            href="contact.html"
+                            class="button button-secondary"
+                        >
+
+                            Contact Us
+
+                            <i
+                                class="fa-solid fa-arrow-right"
+                            ></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <div class="footer-grid">
+
+
+                <div class="footer-brand">
+
+                    <a
+                        href="index.html"
+                        class="site-logo"
+                    >
+
+                        <span class="logo-image">
+
+                            <img
+                                src="images/logo.png"
+                                alt="Chandhu Mobile Hub"
+                            >
+
+                        </span>
+
+                        <span class="logo-text">
+
+                            <span class="logo-main">
+                                CHANDHU
+                            </span>
+
+                            <span class="logo-sub">
+                                MOBILE HUB
+                            </span>
+
+                        </span>
+
+                    </a>
+
+
+                    <p>
+
+                        A modern destination for
+                        smartphones, accessories and
+                        professional mobile services.
+
+                    </p>
+
+
+                    <div class="footer-social">
+
+                        <a
+                            href="#"
+                            aria-label="Instagram"
+                        >
+
+                            <i
+                                class="fa-brands fa-instagram"
+                            ></i>
+
+                        </a>
+
+                        <a
+                            href="#"
+                            aria-label="Facebook"
+                        >
+
+                            <i
+                                class="fa-brands fa-facebook-f"
+                            ></i>
+
+                        </a>
+
+                        <a
+                            href="#"
+                            aria-label="WhatsApp"
+                        >
+
+                            <i
+                                class="fa-brands fa-whatsapp"
+                            ></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="footer-column">
+
+                    <h3>
+                        QUICK LINKS
+                    </h3>
+
+                    <a href="index.html">
+                        Home
+                    </a>
+
+                    <a href="about.html">
+                        About
+                    </a>
+
+                    <a href="mobiles.html">
+                        Mobiles
+                    </a>
+
+                    <a href="services.html">
+                        Services
+                    </a>
+
+                </div>
+
+
+                <div class="footer-column">
+
+                    <h3>
+                        EXPLORE
+                    </h3>
+
+                    <a href="gallery.html">
+                        Gallery
+                    </a>
+
+                    <a href="contact.html">
+                        Contact
+                    </a>
+
+                    <a href="tel:7569815113">
+                        Call Us
+                    </a>
+
+                </div>
+
+
+                <div class="footer-column footer-contact">
+
+                    <h3>
+                        CONTACT
+                    </h3>
+
+
+                    <a href="tel:7569815113">
+
+                        <i
+                            class="fa-solid fa-phone"
+                        ></i>
+
+                        7569815113
+
+                    </a>
+
+
+                    <span>
+
+                        <i
+                            class="fa-solid fa-location-dot"
+                        ></i>
+
+                        Kurnool,
+                        Andhra Pradesh
+
+                    </span>
+
+
+                    <a href="contact.html">
+
+                        <i
+                            class="fa-solid fa-arrow-right"
+                        ></i>
+
+                        Contact Us
+
+                    </a>
+
+                </div>
+
+
+            </div>
+
+
+            <div class="footer-bottom">
+
+                <p>
+
+                    © 2026 Chandhu Mobile Hub.
+                    All rights reserved.
+
+                </p>
+
+
+                <span>
+
+                    TECHNOLOGY • TRUST • SERVICE
+
+                </span>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =====================================================
+         LIGHTBOX
+    ====================================================== -->
+
+    <div
+        class="gallery-lightbox"
+        id="galleryLightbox"
+        aria-hidden="true"
+    >
+
+        <button
+            type="button"
+            class="lightbox-close"
+            id="lightboxClose"
+            aria-label="Close image viewer"
+        >
+
+            <i
+                class="fa-solid fa-xmark"
+            ></i>
+
+        </button>
+
+
+        <button
+            type="button"
+            class="lightbox-prev"
+            id="lightboxPrev"
+            aria-label="Previous image"
+        >
+
+            <i
+                class="fa-solid fa-chevron-left"
+            ></i>
+
+        </button>
+
+
+        <div class="lightbox-inner">
+
+            <img
+                class="lightbox-image"
+                id="lightboxImage"
+                src=""
+                alt=""
+            >
+
+        </div>
+
+
+        <button
+            type="button"
+            class="lightbox-next"
+            id="lightboxNext"
+            aria-label="Next image"
+        >
+
+            <i
+                class="fa-solid fa-chevron-right"
+            ></i>
+
+        </button>
+
+
+        <div class="lightbox-caption">
+
+            <h3 id="lightboxTitle"></h3>
+
+            <p id="lightboxDescription"></p>
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================================
+         GALLERY JAVASCRIPT
+    ====================================================== -->
+
+    <script>
+
+        document.addEventListener(
+            "DOMContentLoaded",
+            function () {
+
+
+                /* =========================================
+                   ELEMENTS
+                ========================================== */
+
+                const items =
+                    Array.from(
+                        document.querySelectorAll(
+                            ".gallery-item"
+                        )
+                    );
+
+                const filters =
+                    Array.from(
+                        document.querySelectorAll(
+                            ".gallery-filter"
+                        )
+                    );
+
+                const emptyState =
+                    document.getElementById(
+                        "galleryEmpty"
+                    );
+
+                const lightbox =
+                    document.getElementById(
+                        "galleryLightbox"
+                    );
+
+                const lightboxImage =
+                    document.getElementById(
+                        "lightboxImage"
+                    );
+
+                const lightboxTitle =
+                    document.getElementById(
+                        "lightboxTitle"
+                    );
+
+                const lightboxDescription =
+                    document.getElementById(
+                        "lightboxDescription"
+                    );
+
+                const closeButton =
+                    document.getElementById(
+                        "lightboxClose"
+                    );
+
+                const previousButton =
+                    document.getElementById(
+                        "lightboxPrev"
+                    );
+
+                const nextButton =
+                    document.getElementById(
+                        "lightboxNext"
+                    );
+
+
+                let visibleItems =
+                    items.slice();
+
+                let currentIndex = 0;
+
+
+                /* =========================================
+                   FILTER
+                ========================================== */
+
+                function applyFilter(category) {
+
+                    visibleItems = [];
+
+                    items.forEach(
+                        function (item) {
+
+                            const itemCategory =
+                                item.dataset.category;
+
+                            const show =
+                                category === "all" ||
+                                itemCategory === category;
+
+                            if (show) {
+
+                                item.classList.remove(
+                                    "hidden"
+                                );
+
+                                visibleItems.push(item);
+
+                            } else {
+
+                                item.classList.add(
+                                    "hidden"
+                                );
+
+                            }
+
+                        }
+                    );
+
+
+                    if (visibleItems.length === 0) {
+
+                        emptyState.style.display =
+                            "block";
+
+                    } else {
+
+                        emptyState.style.display =
+                            "none";
+
+                    }
+
+                }
+
+
+                filters.forEach(
+                    function (filter) {
+
+                        filter.addEventListener(
+                            "click",
+                            function () {
+
+                                filters.forEach(
+                                    function (button) {
+
+                                        button.classList.remove(
+                                            "active"
+                                        );
+
+                                    }
+                                );
+
+
+                                filter.classList.add(
+                                    "active"
+                                );
+
+
+                                applyFilter(
+                                    filter.dataset.filter
+                                );
+
+                            }
+                        );
+
+                    }
+                );
+
+
+                /* =========================================
+                   OPEN LIGHTBOX
+                ========================================== */
+
+                function openLightbox(item) {
+
+                    const index =
+                        visibleItems.indexOf(item);
+
+                    if (index === -1) {
+
+                        return;
+
+                    }
+
+                    currentIndex = index;
+
+                    updateLightbox();
+
+                    lightbox.classList.add(
+                        "open"
+                    );
+
+                    lightbox.setAttribute(
+                        "aria-hidden",
+                        "false"
+                    );
+
+                    document.body.style.overflow =
+                        "hidden";
+
+                }
+
+
+                /* =========================================
+                   UPDATE LIGHTBOX
+                ========================================== */
+
+                function updateLightbox() {
+
+                    const item =
+                        visibleItems[currentIndex];
+
+                    if (!item) {
+
+                        return;
+
+                    }
+
+
+                    const image =
+                        item.querySelector("img");
+
+                    lightboxImage.src =
+                        image.src;
+
+                    lightboxImage.alt =
+                        image.alt;
+
+                    lightboxTitle.textContent =
+                        item.dataset.title || "";
+
+                    lightboxDescription.textContent =
+                        item.dataset.description || "";
+
+                }
+
+
+                /* =========================================
+                   CLOSE LIGHTBOX
+                ========================================== */
+
+                function closeLightbox() {
+
+                    lightbox.classList.remove(
+                        "open"
+                    );
+
+                    lightbox.setAttribute(
+                        "aria-hidden",
+                        "true"
+                    );
+
+                    document.body.style.overflow =
+                        "";
+
+                }
+
+
+                /* =========================================
+                   NEXT IMAGE
+                ========================================== */
+
+                function nextImage() {
+
+                    if (
+                        visibleItems.length === 0
+                    ) {
+
+                        return;
+
+                    }
+
+
+                    currentIndex =
+                        (
+                            currentIndex + 1
+                        ) %
+                        visibleItems.length;
+
+                    updateLightbox();
+
+                }
+
+
+                /* =========================================
+                   PREVIOUS IMAGE
+                ========================================== */
+
+                function previousImage() {
+
+                    if (
+                        visibleItems.length === 0
+                    ) {
+
+                        return;
+
+                    }
+
+
+                    currentIndex =
+                        (
+                            currentIndex -
+                            1 +
+                            visibleItems.length
+                        ) %
+                        visibleItems.length;
+
+                    updateLightbox();
+
+                }
+
+
+                /* =========================================
+                   ITEM CLICK
+                ========================================== */
+
+                items.forEach(
+                    function (item) {
+
+                        item.addEventListener(
+                            "click",
+                            function () {
+
+                                openLightbox(item);
+
+                            }
+                        );
+
+
+                        item.addEventListener(
+                            "keydown",
+                            function (event) {
+
+                                if (
+                                    event.key ===
+                                    "Enter" ||
+                                    event.key ===
+                                    " "
+                                ) {
+
+                                    event.preventDefault();
+
+                                    openLightbox(item);
+
+                                }
+
+                            }
+                        );
+
+                    }
+                );
+
+
+                /* =========================================
+                   CONTROLS
+                ========================================== */
+
+                closeButton.addEventListener(
+                    "click",
+                    closeLightbox
+                );
+
+
+                nextButton.addEventListener(
+                    "click",
+                    nextImage
+                );
+
+
+                previousButton.addEventListener(
+                    "click",
+                    previousImage
+                );
+
+
+                /* =========================================
+                   BACKDROP CLICK
+                ========================================== */
+
+                lightbox.addEventListener(
+                    "click",
+                    function (event) {
+
+                        if (
+                            event.target ===
+                            lightbox
+                        ) {
+
+                            closeLightbox();
+
+                        }
+
+                    }
+                );
+
+
+                /* =========================================
+                   KEYBOARD
+                ========================================== */
+
+                document.addEventListener(
+                    "keydown",
+                    function (event) {
+
+                        if (
+                            !lightbox.classList.contains(
+                                "open"
+                            )
+                        ) {
+
+                            return;
+
+                        }
+
+
+                        if (
+                            event.key ===
+                            "Escape"
+                        ) {
+
+                            closeLightbox();
+
+                        }
+
+
+                        if (
+                            event.key ===
+                            "ArrowRight"
+                        ) {
+
+                            nextImage();
+
+                        }
+
+
+                        if (
+                            event.key ===
+                            "ArrowLeft"
+                        ) {
+
+                            previousImage();
+
+                        }
+
+                    }
+                );
+
+
+                /* =========================================
+                   TOUCH SWIPE
+                ========================================== */
+
+                let touchStartX = 0;
+
+                let touchEndX = 0;
+
+
+                lightbox.addEventListener(
+                    "touchstart",
+                    function (event) {
+
+                        touchStartX =
+                            event.changedTouches[0].screenX;
+
+                    },
+                    {
+                        passive: true
+                    }
+                );
+
+
+                lightbox.addEventListener(
+                    "touchend",
+                    function (event) {
+
+                        touchEndX =
+                            event.changedTouches[0].screenX;
+
+                        const distance =
+                            touchEndX -
+                            touchStartX;
+
+
+                        if (
+                            Math.abs(distance) < 50
+                        ) {
+
+                            return;
+
+                        }
+
+
+                        if (distance < 0) {
+
+                            nextImage();
+
+                        } else {
+
+                            previousImage();
+
+                        }
+
+                    },
+                    {
+                        passive: true
+                    }
+                );
+
+
+                /* =========================================
+                   INITIAL FILTER
+                ========================================== */
+
+                applyFilter("all");
+
+            }
+
+        );
+
+    </script>
+
+
+    <!-- MAIN SITE JAVASCRIPT -->
+
+    <script src="js/script.js"></script>
+
+
+</body>
+
+</html>

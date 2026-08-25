@@ -1,0 +1,2719 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Professional mobile phone sales, repair, software, accessories and support services at Chandhu Mobile Hub, Kurnool."
+    >
+
+    <meta
+        name="theme-color"
+        content="#030303"
+    >
+
+    <title>
+        Services | Chandhu Mobile Hub
+    </title>
+
+
+    <!-- GOOGLE FONTS -->
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com"
+    >
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Orbitron:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+
+    <!-- FONT AWESOME -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+
+    <!-- MAIN CSS -->
+
+    <link
+        rel="stylesheet"
+        href="css/style.css"
+    >
+
+
+    <!-- =====================================================
+         SERVICES PAGE CSS
+    ====================================================== -->
+
+    <style>
+
+        /* =================================================
+           PAGE BASE
+        ================================================= */
+
+        .services-page {
+
+            background: #030303;
+
+            overflow-x: hidden;
+
+        }
+
+
+        /* =================================================
+           HERO
+        ================================================= */
+
+        .services-hero {
+
+            position: relative;
+
+            min-height: 68vh;
+
+            display: flex;
+
+            align-items: center;
+
+            overflow: hidden;
+
+            padding:
+                calc(var(--header-height) + 80px)
+                0
+                80px;
+
+            background:
+
+                radial-gradient(
+                    circle at 80% 35%,
+                    rgba(214,168,79,0.14),
+                    transparent 32%
+                ),
+
+                radial-gradient(
+                    circle at 15% 75%,
+                    rgba(214,168,79,0.06),
+                    transparent 28%
+                ),
+
+                #030303;
+
+        }
+
+
+        .services-hero::before {
+
+            content: "";
+
+            position: absolute;
+
+            width: 420px;
+
+            height: 420px;
+
+            right: -130px;
+
+            top: 50%;
+
+            transform:
+                translateY(-50%);
+
+            border:
+                1px solid
+                rgba(214,168,79,0.10);
+
+            border-radius: 50%;
+
+            box-shadow:
+                0 0 0 70px
+                rgba(214,168,79,0.025),
+                0 0 0 140px
+                rgba(214,168,79,0.015);
+
+        }
+
+
+        .services-hero-inner {
+
+            position: relative;
+
+            z-index: 2;
+
+            width:
+                min(
+                    calc(100% - 48px),
+                    1200px
+                );
+
+            margin: 0 auto;
+
+        }
+
+
+        .services-label {
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 10px;
+
+            color: var(--gold);
+
+            font-family: var(--font-tech);
+
+            font-size: 9px;
+
+            letter-spacing: 0.18em;
+
+        }
+
+
+        .services-label span {
+
+            width: 38px;
+
+            height: 1px;
+
+            background: var(--gold);
+
+        }
+
+
+        .services-hero h1 {
+
+            max-width: 900px;
+
+            margin:
+                22px 0;
+
+            color: var(--white);
+
+            font-family: var(--font-tech);
+
+            font-size:
+                clamp(
+                    46px,
+                    8vw,
+                    94px
+                );
+
+            line-height: 0.98;
+
+            letter-spacing: -0.055em;
+
+        }
+
+
+        .services-hero h1 span {
+
+            color: var(--gold);
+
+        }
+
+
+        .services-hero p {
+
+            max-width: 620px;
+
+            margin: 0;
+
+            color: var(--white-muted);
+
+            font-size: 14px;
+
+            line-height: 1.9;
+
+        }
+
+
+        /* =================================================
+           SERVICE INTRO
+        ================================================= */
+
+        .services-intro {
+
+            background: #050505;
+
+        }
+
+
+        .service-intro-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                0.9fr
+                1.1fr;
+
+            gap: 70px;
+
+            align-items: center;
+
+        }
+
+
+        .service-intro-visual {
+
+            position: relative;
+
+            min-height: 430px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            overflow: hidden;
+
+            border:
+                1px solid
+                rgba(255,255,255,0.07);
+
+            border-radius: 20px;
+
+            background:
+
+                radial-gradient(
+                    circle at center,
+                    rgba(214,168,79,0.12),
+                    transparent 50%
+                ),
+
+                #080808;
+
+        }
+
+
+        .service-intro-visual::before {
+
+            content: "";
+
+            position: absolute;
+
+            width: 250px;
+
+            height: 250px;
+
+            border:
+                1px solid
+                rgba(214,168,79,0.14);
+
+            border-radius: 50%;
+
+            animation:
+                serviceOrbit
+                10s linear infinite;
+
+        }
+
+
+        .service-intro-visual::after {
+
+            content: "";
+
+            position: absolute;
+
+            width: 170px;
+
+            height: 170px;
+
+            border:
+                1px dashed
+                rgba(214,168,79,0.20);
+
+            border-radius: 50%;
+
+            animation:
+                serviceOrbitReverse
+                7s linear infinite;
+
+        }
+
+
+        .service-phone-icon {
+
+            position: relative;
+
+            z-index: 3;
+
+            width: 120px;
+
+            height: 220px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            color: var(--gold);
+
+            border:
+                2px solid
+                rgba(214,168,79,0.65);
+
+            border-radius: 25px;
+
+            box-shadow:
+                0 0 45px
+                rgba(214,168,79,0.10);
+
+            animation:
+                phoneFloat
+                4s ease-in-out infinite;
+
+        }
+
+
+        .service-phone-icon i {
+
+            font-size: 48px;
+
+        }
+
+
+        .service-intro-content {
+
+            min-width: 0;
+
+        }
+
+
+        .service-intro-content .heading-label {
+
+            margin-bottom: 15px;
+
+        }
+
+
+        .service-intro-content h2 {
+
+            margin:
+                0 0 20px;
+
+            color: var(--white);
+
+            font-family: var(--font-tech);
+
+            font-size:
+                clamp(
+                    30px,
+                    4vw,
+                    55px
+                );
+
+            line-height: 1.08;
+
+        }
+
+
+        .service-intro-content h2 span {
+
+            color: var(--gold);
+
+        }
+
+
+        .service-intro-content > p {
+
+            margin-bottom: 28px;
+
+            color: var(--white-muted);
+
+            font-size: 13px;
+
+            line-height: 1.9;
+
+        }
+
+
+        .intro-points {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(
+                    2,
+                    minmax(0, 1fr)
+                );
+
+            gap: 12px;
+
+        }
+
+
+        .intro-point {
+
+            display: flex;
+
+            align-items: flex-start;
+
+            gap: 12px;
+
+            padding: 15px;
+
+            border:
+                1px solid
+                rgba(255,255,255,0.06);
+
+            border-radius: 10px;
+
+            background:
+                rgba(255,255,255,0.018);
+
+        }
+
+
+        .intro-point i {
+
+            flex-shrink: 0;
+
+            margin-top: 2px;
+
+            color: var(--gold);
+
+            font-size: 14px;
+
+        }
+
+
+        .intro-point span {
+
+            color: #999;
+
+            font-size: 10px;
+
+            line-height: 1.6;
+
+        }
+
+
+        /* =================================================
+           MAIN SERVICES
+        ================================================= */
+
+        .main-services {
+
+            background: #030303;
+
+        }
+
+
+        .services-heading {
+
+            max-width: 720px;
+
+            margin:
+                0 auto 55px;
+
+            text-align: center;
+
+        }
+
+
+        .services-heading .heading-label {
+
+            justify-content: center;
+
+        }
+
+
+        .services-heading h2 {
+
+            margin:
+                15px 0;
+
+            color: var(--white);
+
+            font-family: var(--font-tech);
+
+            font-size:
+                clamp(
+                    32px,
+                    5vw,
+                    58px
+                );
+
+            line-height: 1.05;
+
+        }
+
+
+        .services-heading h2 span {
+
+            color: var(--gold);
+
+        }
+
+
+        .services-heading p {
+
+            color: var(--white-muted);
+
+            font-size: 12px;
+
+            line-height: 1.8;
+
+        }
+
+
+        /* =================================================
+           SERVICE GRID
+        ================================================= */
+
+        .service-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(
+                    3,
+                    minmax(0, 1fr)
+                );
+
+            gap: 18px;
+
+        }
+
+
+        .service-card {
+
+            position: relative;
+
+            min-width: 0;
+
+            min-height: 320px;
+
+            display: flex;
+
+            flex-direction: column;
+
+            padding: 28px;
+
+            overflow: hidden;
+
+            border:
+                1px solid
+                rgba(255,255,255,0.07);
+
+            border-radius: 18px;
+
+            background:
+                linear-gradient(
+                    145deg,
+                    rgba(255,255,255,0.045),
+                    rgba(255,255,255,0.012)
+                );
+
+            transition:
+                transform 0.4s ease,
+                border-color 0.4s ease,
+                box-shadow 0.4s ease;
+
+        }
+
+
+        .service-card::before {
+
+            content: "";
+
+            position: absolute;
+
+            width: 150px;
+
+            height: 150px;
+
+            right: -65px;
+
+            bottom: -65px;
+
+            border:
+                1px solid
+                rgba(214,168,79,0.10);
+
+            border-radius: 50%;
+
+            transition:
+                transform 0.5s ease;
+
+        }
+
+
+        .service-card:hover {
+
+            transform:
+                translateY(-8px);
+
+            border-color:
+                rgba(214,168,79,0.28);
+
+            box-shadow:
+                0 25px 65px
+                rgba(0,0,0,0.35);
+
+        }
+
+
+        .service-card:hover::before {
+
+            transform:
+                scale(1.8);
+
+        }
+
+
+        .service-number {
+
+            position: absolute;
+
+            top: 20px;
+
+            right: 22px;
+
+            color:
+                rgba(255,255,255,0.07);
+
+            font-family:
+                var(--font-tech);
+
+            font-size: 28px;
+
+            font-weight: 700;
+
+        }
+
+
+        .service-icon {
+
+            width: 54px;
+
+            height: 54px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            margin-bottom: 24px;
+
+            color: var(--gold);
+
+            border:
+                1px solid
+                rgba(214,168,79,0.22);
+
+            border-radius: 12px;
+
+            background:
+                rgba(214,168,79,0.05);
+
+            font-size: 21px;
+
+            transition:
+                transform 0.35s ease,
+                background 0.35s ease;
+
+        }
+
+
+        .service-card:hover
+        .service-icon {
+
+            transform:
+                rotate(-5deg)
+                scale(1.08);
+
+            background:
+                rgba(214,168,79,0.10);
+
+        }
+
+
+        .service-card h3 {
+
+            margin:
+                0 0 13px;
+
+            color: var(--white);
+
+            font-family: var(--font-tech);
+
+            font-size: 16px;
+
+            line-height: 1.35;
+
+        }
+
+
+        .service-card p {
+
+            margin: 0 0 22px;
+
+            color: #777;
+
+            font-size: 11px;
+
+            line-height: 1.8;
+
+        }
+
+
+        .service-list {
+
+            display: flex;
+
+            flex-direction: column;
+
+            gap: 9px;
+
+            margin-top: auto;
+
+            padding: 0;
+
+            list-style: none;
+
+        }
+
+
+        .service-list li {
+
+            display: flex;
+
+            align-items: flex-start;
+
+            gap: 9px;
+
+            color: #999;
+
+            font-size: 9px;
+
+            line-height: 1.5;
+
+        }
+
+
+        .service-list li i {
+
+            flex-shrink: 0;
+
+            margin-top: 3px;
+
+            color: var(--gold);
+
+            font-size: 8px;
+
+        }
+
+
+        /* =================================================
+           PROCESS
+        ================================================= */
+
+        .service-process {
+
+            background: #050505;
+
+        }
+
+
+        .process-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(
+                    4,
+                    minmax(0, 1fr)
+                );
+
+            gap: 15px;
+
+        }
+
+
+        .process-card {
+
+            position: relative;
+
+            padding: 28px 20px;
+
+            border:
+                1px solid
+                rgba(255,255,255,0.07);
+
+            border-radius: 15px;
+
+            background:
+                rgba(255,255,255,0.018);
+
+        }
+
+
+        .process-card:not(:last-child)::after {
+
+            content: "";
+
+            position: absolute;
+
+            top: 37px;
+
+            right: -18px;
+
+            width: 20px;
+
+            height: 1px;
+
+            background:
+                rgba(214,168,79,0.30);
+
+        }
+
+
+        .process-number {
+
+            width: 38px;
+
+            height: 38px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            margin-bottom: 18px;
+
+            color: #030303;
+
+            background: var(--gold);
+
+            border-radius: 50%;
+
+            font-family: var(--font-tech);
+
+            font-size: 10px;
+
+            font-weight: 700;
+
+        }
+
+
+        .process-card h3 {
+
+            margin:
+                0 0 9px;
+
+            color: var(--white);
+
+            font-family: var(--font-tech);
+
+            font-size: 11px;
+
+        }
+
+
+        .process-card p {
+
+            margin: 0;
+
+            color: #777;
+
+            font-size: 10px;
+
+            line-height: 1.7;
+
+        }
+
+
+        /* =================================================
+           SERVICE NOTE
+        ================================================= */
+
+        .service-note {
+
+            margin-top: 45px;
+
+            padding: 18px 20px;
+
+            border:
+                1px solid
+                rgba(214,168,79,0.12);
+
+            border-radius: 10px;
+
+            background:
+                rgba(214,168,79,0.025);
+
+            text-align: center;
+
+        }
+
+
+        .service-note p {
+
+            margin: 0;
+
+            color: #777;
+
+            font-size: 10px;
+
+            line-height: 1.7;
+
+        }
+
+
+        .service-note strong {
+
+            color: var(--gold);
+
+            font-weight: 500;
+
+        }
+
+
+        /* =================================================
+           CTA
+        ================================================= */
+
+        .services-cta {
+
+            padding: 100px 0;
+
+            background:
+
+                radial-gradient(
+                    circle at center,
+                    rgba(214,168,79,0.10),
+                    transparent 45%
+                ),
+
+                #030303;
+
+        }
+
+
+        .services-cta-box {
+
+            position: relative;
+
+            overflow: hidden;
+
+            padding:
+                70px 30px;
+
+            text-align: center;
+
+            border:
+                1px solid
+                rgba(214,168,79,0.16);
+
+            border-radius: 22px;
+
+            background:
+                rgba(255,255,255,0.018);
+
+        }
+
+
+        .services-cta-box::before {
+
+            content: "";
+
+            position: absolute;
+
+            top: -100px;
+
+            left: 50%;
+
+            width: 300px;
+
+            height: 300px;
+
+            transform:
+                translateX(-50%);
+
+            border:
+                1px solid
+                rgba(214,168,79,0.06);
+
+            border-radius: 50%;
+
+        }
+
+
+        .services-cta-box h2 {
+
+            position: relative;
+
+            z-index: 2;
+
+            margin:
+                0 0 15px;
+
+            color: var(--white);
+
+            font-family: var(--font-tech);
+
+            font-size:
+                clamp(
+                    28px,
+                    5vw,
+                    52px
+                );
+
+            line-height: 1.1;
+
+        }
+
+
+        .services-cta-box h2 span {
+
+            color: var(--gold);
+
+        }
+
+
+        .services-cta-box p {
+
+            position: relative;
+
+            z-index: 2;
+
+            max-width: 580px;
+
+            margin:
+                0 auto 28px;
+
+            color: var(--white-muted);
+
+            font-size: 12px;
+
+            line-height: 1.8;
+
+        }
+
+
+        .services-cta-actions {
+
+            position: relative;
+
+            z-index: 2;
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+            flex-wrap: wrap;
+
+            gap: 12px;
+
+        }
+
+
+        /* =================================================
+           ANIMATIONS
+        ================================================= */
+
+        @keyframes serviceOrbit {
+
+            from {
+                transform:
+                    rotate(0deg);
+            }
+
+            to {
+                transform:
+                    rotate(360deg);
+            }
+
+        }
+
+
+        @keyframes serviceOrbitReverse {
+
+            from {
+                transform:
+                    rotate(360deg);
+            }
+
+            to {
+                transform:
+                    rotate(0deg);
+            }
+
+        }
+
+
+        @keyframes phoneFloat {
+
+            0%,
+            100% {
+
+                transform:
+                    translateY(0);
+
+            }
+
+            50% {
+
+                transform:
+                    translateY(-12px);
+
+            }
+
+        }
+
+
+        /* =================================================
+           TABLET
+        ================================================= */
+
+        @media (max-width: 1000px) {
+
+            .service-intro-grid {
+
+                grid-template-columns:
+                    1fr;
+
+                gap: 40px;
+
+            }
+
+
+            .service-intro-visual {
+
+                min-height: 350px;
+
+            }
+
+
+            .service-grid {
+
+                grid-template-columns:
+                    repeat(
+                        2,
+                        minmax(0, 1fr)
+                    );
+
+            }
+
+
+            .process-grid {
+
+                grid-template-columns:
+                    repeat(
+                        2,
+                        minmax(0, 1fr)
+                    );
+
+            }
+
+
+            .process-card:not(:last-child)::after {
+
+                display: none;
+
+            }
+
+        }
+
+
+        /* =================================================
+           MOBILE
+        ================================================= */
+
+        @media (max-width: 650px) {
+
+            .services-hero {
+
+                min-height: 55vh;
+
+                padding:
+                    calc(
+                        var(--header-height) + 55px
+                    )
+                    0
+                    55px;
+
+            }
+
+
+            .services-hero-inner {
+
+                width:
+                    calc(100% - 32px);
+
+            }
+
+
+            .services-hero h1 {
+
+                font-size:
+                    clamp(
+                        42px,
+                        14vw,
+                        64px
+                    );
+
+            }
+
+
+            .service-intro-grid {
+
+                gap: 28px;
+
+            }
+
+
+            .service-intro-visual {
+
+                min-height: 300px;
+
+            }
+
+
+            .service-phone-icon {
+
+                width: 100px;
+
+                height: 185px;
+
+            }
+
+
+            .service-phone-icon i {
+
+                font-size: 38px;
+
+            }
+
+
+            .intro-points {
+
+                grid-template-columns:
+                    1fr;
+
+            }
+
+
+            .service-grid {
+
+                grid-template-columns:
+                    1fr;
+
+            }
+
+
+            .service-card {
+
+                min-height: auto;
+
+            }
+
+
+            .process-grid {
+
+                grid-template-columns:
+                    1fr;
+
+            }
+
+
+            .services-cta-box {
+
+                padding:
+                    50px 20px;
+
+            }
+
+        }
+
+
+        /* =================================================
+           REDUCED MOTION
+        ================================================= */
+
+        @media (prefers-reduced-motion: reduce) {
+
+            .service-intro-visual::before,
+            .service-intro-visual::after,
+            .service-phone-icon {
+
+                animation: none;
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body class="services-page loading">
+
+
+    <!-- =====================================================
+         LOADER
+    ====================================================== -->
+
+    <div
+        class="page-loader"
+        aria-hidden="true"
+    >
+
+        <div class="loader-inner">
+
+            <div class="loader-logo">
+
+                <img
+                    src="images/logo.png"
+                    alt="Chandhu Mobile Hub"
+                >
+
+            </div>
+
+            <div class="loader-line">
+                <span></span>
+            </div>
+
+            <p>
+                CHANDHU MOBILE HUB
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- PARTICLES -->
+
+    <div
+        class="particles"
+        aria-hidden="true"
+    ></div>
+
+
+    <!-- CURSOR -->
+
+    <div
+        class="cursor-dot"
+        aria-hidden="true"
+    ></div>
+
+    <div
+        class="cursor-outline"
+        aria-hidden="true"
+    ></div>
+
+
+    <!-- =====================================================
+         HEADER
+    ====================================================== -->
+
+    <header class="site-header">
+
+        <div class="header-container">
+
+
+            <a
+                href="index.html"
+                class="site-logo"
+                aria-label="Chandhu Mobile Hub Home"
+            >
+
+                <span class="logo-image">
+
+                    <img
+                        src="images/logo.png"
+                        alt="Chandhu Mobile Hub"
+                    >
+
+                </span>
+
+                <span class="logo-text">
+
+                    <span class="logo-main">
+                        CHANDHU
+                    </span>
+
+                    <span class="logo-sub">
+                        MOBILE HUB
+                    </span>
+
+                </span>
+
+            </a>
+
+
+            <nav
+                class="main-navigation"
+                aria-label="Main navigation"
+            >
+
+                <a
+                    href="index.html"
+                    class="nav-link"
+                >
+                    Home
+                </a>
+
+                <a
+                    href="about.html"
+                    class="nav-link"
+                >
+                    About
+                </a>
+
+                <a
+                    href="mobiles.html"
+                    class="nav-link"
+                >
+                    Mobiles
+                </a>
+
+                <a
+                    href="services.html"
+                    class="nav-link active"
+                >
+                    Services
+                </a>
+
+                <a
+                    href="gallery.html"
+                    class="nav-link"
+                >
+                    Gallery
+                </a>
+
+                <a
+                    href="contact.html"
+                    class="nav-link"
+                >
+                    Contact
+                </a>
+
+            </nav>
+
+
+            <a
+                href="tel:7569815113"
+                class="header-call-button"
+            >
+
+                <i class="fa-solid fa-phone"></i>
+
+                <span>
+                    CALL US
+                </span>
+
+            </a>
+
+
+            <button
+                class="mobile-menu-button"
+                type="button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+            >
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+        </div>
+
+
+        <!-- MOBILE NAV -->
+
+        <nav
+            class="mobile-navigation"
+            aria-label="Mobile navigation"
+        >
+
+            <a
+                href="index.html"
+                class="mobile-nav-link"
+            >
+                Home
+            </a>
+
+            <a
+                href="about.html"
+                class="mobile-nav-link"
+            >
+                About
+            </a>
+
+            <a
+                href="mobiles.html"
+                class="mobile-nav-link"
+            >
+                Mobiles
+            </a>
+
+            <a
+                href="services.html"
+                class="mobile-nav-link active"
+            >
+                Services
+            </a>
+
+            <a
+                href="gallery.html"
+                class="mobile-nav-link"
+            >
+                Gallery
+            </a>
+
+            <a
+                href="contact.html"
+                class="mobile-nav-link"
+            >
+                Contact
+            </a>
+
+            <a
+                href="tel:7569815113"
+                class="mobile-call-button"
+            >
+
+                <i class="fa-solid fa-phone"></i>
+
+                Call Chandhu Mobile Hub
+
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- =====================================================
+         MAIN
+    ====================================================== -->
+
+    <main>
+
+
+        <!-- =================================================
+             HERO
+        ================================================== -->
+
+        <section class="services-hero">
+
+            <div class="services-hero-inner reveal">
+
+                <div class="services-label">
+
+                    <span></span>
+
+                    PROFESSIONAL MOBILE SERVICES
+
+                </div>
+
+
+                <h1>
+
+                    Technology
+                    <span>Handled Right.</span>
+
+                </h1>
+
+
+                <p>
+
+                    From smartphone support and repairs to
+                    software assistance and accessories,
+                    Chandhu Mobile Hub is built to make your
+                    mobile experience easier.
+
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             INTRO
+        ================================================== -->
+
+        <section class="section services-intro">
+
+            <div class="container">
+
+                <div class="service-intro-grid">
+
+
+                    <div
+                        class="service-intro-visual reveal"
+                        aria-hidden="true"
+                    >
+
+                        <div class="service-phone-icon">
+
+                            <i
+                                class="fa-solid fa-mobile-screen-button"
+                            ></i>
+
+                        </div>
+
+                    </div>
+
+
+                    <div
+                        class="service-intro-content reveal"
+                    >
+
+                        <div class="heading-label">
+
+                            <span class="kicker-line"></span>
+
+                            MORE THAN A MOBILE SHOP
+
+                        </div>
+
+
+                        <h2>
+
+                            Complete Mobile
+                            <span>Support.</span>
+
+                        </h2>
+
+
+                        <p>
+
+                            Your smartphone is an important
+                            part of everyday life. Our goal is
+                            to provide a convenient place where
+                            customers can get products,
+                            accessories and dependable
+                            mobile-related assistance.
+
+                        </p>
+
+
+                        <div class="intro-points">
+
+
+                            <div class="intro-point">
+
+                                <i
+                                    class="fa-solid fa-check"
+                                ></i>
+
+                                <span>
+                                    Product guidance based
+                                    on your requirements.
+                                </span>
+
+                            </div>
+
+
+                            <div class="intro-point">
+
+                                <i
+                                    class="fa-solid fa-check"
+                                ></i>
+
+                                <span>
+                                    Mobile support for common
+                                    device requirements.
+                                </span>
+
+                            </div>
+
+
+                            <div class="intro-point">
+
+                                <i
+                                    class="fa-solid fa-check"
+                                ></i>
+
+                                <span>
+                                    Accessories for everyday
+                                    smartphone protection.
+                                </span>
+
+                            </div>
+
+
+                            <div class="intro-point">
+
+                                <i
+                                    class="fa-solid fa-check"
+                                ></i>
+
+                                <span>
+                                    Friendly assistance before
+                                    and after your purchase.
+                                </span>
+
+                            </div>
+
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             SERVICES
+        ================================================== -->
+
+        <section class="section main-services">
+
+            <div class="container">
+
+
+                <div
+                    class="services-heading reveal"
+                >
+
+                    <div class="heading-label">
+
+                        <span class="kicker-line"></span>
+
+                        WHAT WE DO
+
+                    </div>
+
+
+                    <h2>
+
+                        Our
+                        <span>Services.</span>
+
+                    </h2>
+
+
+                    <p>
+
+                        Practical mobile solutions designed
+                        around customer needs.
+
+                    </p>
+
+                </div>
+
+
+                <div class="service-grid">
+
+
+                    <!-- SERVICE 01 -->
+
+                    <article
+                        class="service-card reveal"
+                    >
+
+                        <span class="service-number">
+                            01
+                        </span>
+
+
+                        <div class="service-icon">
+
+                            <i
+                                class="fa-solid fa-mobile-screen-button"
+                            ></i>
+
+                        </div>
+
+
+                        <h3>
+                            Smartphone Sales
+                        </h3>
+
+
+                        <p>
+
+                            Explore smartphones across
+                            popular brands and price ranges.
+
+                        </p>
+
+
+                        <ul class="service-list">
+
+                            <li>
+
+                                <i
+                                    class="fa-solid fa-check"
+                                ></i>
+
+                                Brand and model guidance
+
+                            </li>
+
+                            <li>
+
+                                <i
+                                    class="fa-solid fa-check"
+                                ></i>
+
+                                Feature comparison
+
+                            </li>
+
+                            <li>
+
+                                <i
+                                    class="fa-solid fa-check"
+                                ></i>
+
+                                Requirement-based selection
+
+                            </li>
+
+                        </ul>
+
+                    </article>
+
+
+                    <!-- SERVICE 02 -->
+
+                    <article
+                        class="service-card reveal"
+                    >
+
+                        <span class="service-number">
+                            02
+                        </span>
+
+
+                        <div class="service-icon">
+
+                            <i
+                                class="fa-solid fa-screwdriver-wrench"
+                            ></i>
+
+                        </div>
+
+
+                        <h3>
+                            Mobile Repair Support
+                        </h3>
+
+
+                        <p>
+
+                            Get assistance for common
+                            smartphone hardware and
+                            maintenance requirements.
+
+                        </p>
+
+
+                        <ul class="service-list">
+
+                            <li>
+
+                                <i
+                                    class="fa-solid fa-check"
+                                ></i>
+
+                                Device inspection
+
+                            </li>
+
+                            <li>
+
+                                <i
+                                    class="fa-solid fa-check"
+                                ></i>
+
+                                Common repair requirements
+
+                            </li>
+
+                            <li>
+
+                                <i
+                                    class="fa-solid fa-check"
+                                ></i>
+
+                                Repair guidance
+
+                            </li>
+
+                        </ul>
+
+                    </article>
+
+
+                    <!-- SERVICE 03 -->
+
+                    <article
+                        class="service-card reveal"
+                    >
+
+                        <span class="service-number">
+                            03
+                        </span>
+
+
+                        <div class="service-icon">
+
+                            <i
+                                class="fa-solid fa-bolt"
+                            ></i>
+
+                        </div>
+
+
+                        <h3>
+                            Battery & Charging
+                        </h3>
+
+
+                        <p>
+
+                            Assistance with battery and
+                            charging-related smartphone
+                            requirements.
+
+                        </p>
+
+
+                        <ul class="service-list">
+
+                            <li>
+
+                                <i
+                                    class="fa-solid fa-check"
+                                ></i>
+
+                                Charging issue guidance
+
+                            </li>
+
+                            <li>
+
+                                <i
+                                    class="fa-solid fa-check"
+                                ></i>
+
+                                Battery-related support
+
+                            </li>
+
+                            <li>
+
+                                <i
+                                    class="fa-solid fa-check"
+                                ></i>
+
+                                Charging accessories
+
+                            </li>
+
+                        </ul>
+
+                    </article>
+
+
+                    <!-- SERVICE 04 -->
+
+                    <article
+                        class="service-card reveal"
+                    >
+
+                        <span class="service-number">
+                            04
+                        </span>
+
+
+                        <div class="service-icon">
+
+                            <i
+                                class="fa-solid fa-gear"
+                            ></i>
+
+                        </div>
+
+
+                        <h3>
+                            Software Assistance
+                        </h3>
+
+
+                        <p>
+
+                            Help with common smartphone
+                            software and setup requirements.
+
+                        </p>
+
+
+                        <ul class="service-list">
+
+                            <li>
+
+                                <i
+                                    class="fa-solid fa-check"
+                                ></i>
+
+                                Device setup
+
+                            </li>
+
+                            <li>
+
+                                <i
+                                    class="fa-solid fa-check"
+                                ></i>
+
+                                Basic software guidance
+
+                            </li>
+
+                            <li>
+
+                                <i
+                                    class="fa-solid fa-check"
+                                ></i>
+
+                                Account and settings support
+
+                            </li>
+
+                        </ul>
+
+                    </article>
+
+
+                    <!-- SERVICE 05 -->
+
+                    <article
+                        class="service-card reveal"
+                    >
+
+                        <span class="service-number">
+                            05
+                        </span>
+
+
+                        <div class="service-icon">
+
+                            <i
+                                class="fa-solid fa-shield-halved"
+                            ></i>
+
+                        </div>
+
+
+                        <h3>
+                            Mobile Accessories
+                        </h3>
+
+
+                        <p>
+
+                            Find useful accessories designed
+                            to protect and enhance your device.
+
+                        </p>
+
+
+                        <ul class="service-list">
+
+                            <li>
+
+                                <i
+                                    class="fa-solid fa-check"
+                                ></i>
+
+                                Cases and covers
+
+                            </li>
+
+                            <li>
+
+                                <i
+                                    class="fa-solid fa-check"
+                                ></i>
+
+                                Screen protection
+
+                            </li>
+
+                            <li>
+
+                                <i
+                                    class="fa-solid fa-check"
+                                ></i>
+
+                                Charging accessories
+
+                            </li>
+
+                        </ul>
+
+                    </article>
+
+
+                    <!-- SERVICE 06 -->
+
+                    <article
+                        class="service-card reveal"
+                    >
+
+                        <span class="service-number">
+                            06
+                        </span>
+
+
+                        <div class="service-icon">
+
+                            <i
+                                class="fa-solid fa-headset"
+                            ></i>
+
+                        </div>
+
+
+                        <h3>
+                            Customer Assistance
+                        </h3>
+
+
+                        <p>
+
+                            Need help choosing a device or
+                            understanding a mobile feature?
+                            Talk to our team.
+
+                        </p>
+
+
+                        <ul class="service-list">
+
+                            <li>
+
+                                <i
+                                    class="fa-solid fa-check"
+                                ></i>
+
+                                Product consultation
+
+                            </li>
+
+                            <li>
+
+                                <i
+                                    class="fa-solid fa-check"
+                                ></i>
+
+                                General mobile guidance
+
+                            </li>
+
+                            <li>
+
+                                <i
+                                    class="fa-solid fa-check"
+                                ></i>
+
+                                After-purchase support
+
+                            </li>
+
+                        </ul>
+
+                    </article>
+
+
+                </div>
+
+
+                <div
+                    class="service-note reveal"
+                >
+
+                    <p>
+
+                        <strong>Important:</strong>
+                        Service availability, repair scope,
+                        parts and charges may vary depending
+                        on the device and requirement. Please
+                        contact us before visiting for a specific
+                        service request.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             PROCESS
+        ================================================== -->
+
+        <section class="section service-process">
+
+            <div class="container">
+
+
+                <div
+                    class="services-heading reveal"
+                >
+
+                    <div class="heading-label">
+
+                        <span class="kicker-line"></span>
+
+                        SIMPLE PROCESS
+
+                    </div>
+
+
+                    <h2>
+
+                        How We
+                        <span>Help.</span>
+
+                    </h2>
+
+
+                    <p>
+
+                        A simple customer-first approach.
+
+                    </p>
+
+                </div>
+
+
+                <div class="process-grid">
+
+
+                    <article
+                        class="process-card reveal"
+                    >
+
+                        <div class="process-number">
+                            01
+                        </div>
+
+                        <h3>
+                            TELL US
+                        </h3>
+
+                        <p>
+
+                            Explain your mobile requirement
+                            or issue to our team.
+
+                        </p>
+
+                    </article>
+
+
+                    <article
+                        class="process-card reveal"
+                    >
+
+                        <div class="process-number">
+                            02
+                        </div>
+
+                        <h3>
+                            UNDERSTAND
+                        </h3>
+
+                        <p>
+
+                            We understand your requirement
+                            and discuss suitable options.
+
+                        </p>
+
+                    </article>
+
+
+                    <article
+                        class="process-card reveal"
+                    >
+
+                        <div class="process-number">
+                            03
+                        </div>
+
+                        <h3>
+                            SOLUTION
+                        </h3>
+
+                        <p>
+
+                            We guide you toward the appropriate
+                            product or service.
+
+                        </p>
+
+                    </article>
+
+
+                    <article
+                        class="process-card reveal"
+                    >
+
+                        <div class="process-number">
+                            04
+                        </div>
+
+                        <h3>
+                            SUPPORT
+                        </h3>
+
+                        <p>
+
+                            We remain available for
+                            further assistance.
+
+                        </p>
+
+                    </article>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             CTA
+        ================================================== -->
+
+        <section class="services-cta">
+
+            <div class="container">
+
+                <div
+                    class="services-cta-box reveal"
+                >
+
+                    <h2>
+
+                        Need Mobile
+                        <span>Assistance?</span>
+
+                    </h2>
+
+
+                    <p>
+
+                        Contact Chandhu Mobile Hub in Kurnool
+                        and tell us what you need. Our team
+                        will help you with the next step.
+
+                    </p>
+
+
+                    <div class="services-cta-actions">
+
+                        <a
+                            href="tel:7569815113"
+                            class="button button-primary"
+                        >
+
+                            <i
+                                class="fa-solid fa-phone"
+                            ></i>
+
+                            Call Now
+
+                        </a>
+
+
+                        <a
+                            href="contact.html"
+                            class="button button-secondary"
+                        >
+
+                            Contact Us
+
+                            <i
+                                class="fa-solid fa-arrow-right"
+                            ></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <div class="footer-grid">
+
+
+                <div class="footer-brand">
+
+                    <a
+                        href="index.html"
+                        class="site-logo"
+                    >
+
+                        <span class="logo-image">
+
+                            <img
+                                src="images/logo.png"
+                                alt="Chandhu Mobile Hub"
+                            >
+
+                        </span>
+
+                        <span class="logo-text">
+
+                            <span class="logo-main">
+                                CHANDHU
+                            </span>
+
+                            <span class="logo-sub">
+                                MOBILE HUB
+                            </span>
+
+                        </span>
+
+                    </a>
+
+
+                    <p>
+
+                        A modern destination for
+                        smartphones, accessories and
+                        professional mobile services.
+
+                    </p>
+
+
+                    <div class="footer-social">
+
+                        <a
+                            href="#"
+                            aria-label="Instagram"
+                        >
+
+                            <i
+                                class="fa-brands fa-instagram"
+                            ></i>
+
+                        </a>
+
+                        <a
+                            href="#"
+                            aria-label="Facebook"
+                        >
+
+                            <i
+                                class="fa-brands fa-facebook-f"
+                            ></i>
+
+                        </a>
+
+                        <a
+                            href="#"
+                            aria-label="WhatsApp"
+                        >
+
+                            <i
+                                class="fa-brands fa-whatsapp"
+                            ></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="footer-column">
+
+                    <h3>
+                        QUICK LINKS
+                    </h3>
+
+                    <a href="index.html">
+                        Home
+                    </a>
+
+                    <a href="about.html">
+                        About
+                    </a>
+
+                    <a href="mobiles.html">
+                        Mobiles
+                    </a>
+
+                    <a href="services.html">
+                        Services
+                    </a>
+
+                </div>
+
+
+                <div class="footer-column">
+
+                    <h3>
+                        EXPLORE
+                    </h3>
+
+                    <a href="gallery.html">
+                        Gallery
+                    </a>
+
+                    <a href="contact.html">
+                        Contact
+                    </a>
+
+                    <a href="tel:7569815113">
+                        Call Us
+                    </a>
+
+                </div>
+
+
+                <div class="footer-column footer-contact">
+
+                    <h3>
+                        CONTACT
+                    </h3>
+
+
+                    <a href="tel:7569815113">
+
+                        <i
+                            class="fa-solid fa-phone"
+                        ></i>
+
+                        7569815113
+
+                    </a>
+
+
+                    <span>
+
+                        <i
+                            class="fa-solid fa-location-dot"
+                        ></i>
+
+                        Kurnool,
+                        Andhra Pradesh
+
+                    </span>
+
+
+                    <a href="contact.html">
+
+                        <i
+                            class="fa-solid fa-arrow-right"
+                        ></i>
+
+                        Contact Us
+
+                    </a>
+
+                </div>
+
+
+            </div>
+
+
+            <div class="footer-bottom">
+
+                <p>
+
+                    © 2026 Chandhu Mobile Hub.
+                    All rights reserved.
+
+                </p>
+
+
+                <span>
+
+                    TECHNOLOGY • TRUST • SERVICE
+
+                </span>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- BACK TO TOP -->
+
+    <button
+        class="back-to-top"
+        type="button"
+        aria-label="Back to top"
+    >
+
+        <i
+            class="fa-solid fa-arrow-up"
+        ></i>
+
+    </button>
+
+
+    <!-- MAIN JAVASCRIPT -->
+
+    <script src="js/script.js"></script>
+
+
+</body>
+
+</html>

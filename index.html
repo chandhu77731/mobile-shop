@@ -1,0 +1,2884 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Chandhu Mobile Hub - Premium smartphones, accessories, repairs and mobile services in Kurnool."
+    >
+
+    <meta
+        name="keywords"
+        content="Chandhu Mobile Hub, mobile shop, smartphones, iPhone, Samsung, OnePlus, Kurnool, mobile accessories"
+    >
+
+    <meta
+        name="author"
+        content="Chandhu Mobile Hub"
+    >
+
+    <title>
+        Chandhu Mobile Hub | Premium Mobile Experience
+    </title>
+
+
+    <!-- =====================================================
+         FAVICON
+    ====================================================== -->
+
+    <link
+        rel="icon"
+        type="image/png"
+        href="images/logo.png"
+    >
+
+
+    <!-- =====================================================
+         GOOGLE FONTS
+    ====================================================== -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Orbitron:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+
+    <!-- =====================================================
+         FONT AWESOME
+    ====================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    >
+
+
+    <!-- =====================================================
+         MAIN CSS
+    ====================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="css/style.css"
+    >
+
+
+    <!-- =====================================================
+         HOME PAGE ONLY STYLES
+    ====================================================== -->
+
+    <style>
+
+        /* =================================================
+           HERO
+        ================================================= */
+
+        .home-hero {
+
+            min-height: 100vh;
+
+            position: relative;
+
+            display: flex;
+
+            align-items: center;
+
+            overflow: hidden;
+
+            padding-top: var(--header-height);
+
+            background:
+                radial-gradient(
+                    circle at 75% 40%,
+                    rgba(214,168,79,0.13),
+                    transparent 28%
+                ),
+                radial-gradient(
+                    circle at 15% 80%,
+                    rgba(214,168,79,0.06),
+                    transparent 25%
+                ),
+                #030303;
+
+        }
+
+
+        .home-hero::before {
+
+            content: "";
+
+            position: absolute;
+
+            inset: 0;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    rgba(3,3,3,0.98) 0%,
+                    rgba(3,3,3,0.88) 42%,
+                    rgba(3,3,3,0.48) 72%,
+                    rgba(3,3,3,0.8) 100%
+                );
+
+            z-index: 1;
+
+        }
+
+
+        .home-hero-grid {
+
+            position: absolute;
+
+            inset: 0;
+
+            opacity: 0.18;
+
+            background-image:
+                linear-gradient(
+                    rgba(255,255,255,0.045) 1px,
+                    transparent 1px
+                ),
+                linear-gradient(
+                    90deg,
+                    rgba(255,255,255,0.045) 1px,
+                    transparent 1px
+                );
+
+            background-size: 70px 70px;
+
+            mask-image:
+                linear-gradient(
+                    to right,
+                    black,
+                    transparent 85%
+                );
+
+            pointer-events: none;
+
+        }
+
+
+        .hero-glow {
+
+            position: absolute;
+
+            width: 520px;
+
+            height: 520px;
+
+            right: -160px;
+
+            top: 20%;
+
+            border-radius: 50%;
+
+            background:
+                radial-gradient(
+                    circle,
+                    rgba(214,168,79,0.16),
+                    transparent 68%
+                );
+
+            filter: blur(25px);
+
+            animation:
+                heroGlow 7s ease-in-out infinite;
+
+        }
+
+
+        @keyframes heroGlow {
+
+            0%,
+            100% {
+
+                transform: scale(1);
+
+                opacity: 0.7;
+
+            }
+
+            50% {
+
+                transform: scale(1.15);
+
+                opacity: 1;
+
+            }
+
+        }
+
+
+        .home-hero-container {
+
+            position: relative;
+
+            z-index: 3;
+
+            width: 100%;
+
+        }
+
+
+        .hero-content {
+
+            width: min(720px, 100%);
+
+            padding:
+                90px
+                0
+                100px;
+
+        }
+
+
+        .hero-kicker {
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 12px;
+
+            color: var(--gold);
+
+            font-family: var(--font-tech);
+
+            font-size: 10px;
+
+            letter-spacing: 0.2em;
+
+            font-weight: 600;
+
+            margin-bottom: 24px;
+
+        }
+
+
+        .hero-kicker-line {
+
+            width: 45px;
+
+            height: 1px;
+
+            background: var(--gold);
+
+        }
+
+
+        .hero-title {
+
+            margin: 0;
+
+            font-family: var(--font-tech);
+
+            font-size:
+                clamp(48px, 7vw, 94px);
+
+            font-weight: 800;
+
+            line-height: 0.98;
+
+            letter-spacing: -0.055em;
+
+            color: var(--white);
+
+        }
+
+
+        .hero-title span {
+
+            display: block;
+
+            color: var(--gold);
+
+        }
+
+
+        .hero-title .outline {
+
+            color: transparent;
+
+            -webkit-text-stroke:
+                1px
+                rgba(255,255,255,0.45);
+
+        }
+
+
+        .hero-description {
+
+            max-width: 600px;
+
+            margin:
+                30px
+                0
+                0;
+
+            color: var(--white-muted);
+
+            font-size: 16px;
+
+            line-height: 1.9;
+
+        }
+
+
+        .hero-buttons {
+
+            display: flex;
+
+            flex-wrap: wrap;
+
+            gap: 14px;
+
+            margin-top: 36px;
+
+        }
+
+
+        .hero-stat-row {
+
+            display: flex;
+
+            flex-wrap: wrap;
+
+            gap: 35px;
+
+            margin-top: 55px;
+
+            padding-top: 25px;
+
+            border-top:
+                1px solid
+                var(--border);
+
+        }
+
+
+        .hero-stat {
+
+            min-width: 120px;
+
+        }
+
+
+        .hero-stat strong {
+
+            display: block;
+
+            color: var(--gold);
+
+            font-family: var(--font-tech);
+
+            font-size: 24px;
+
+        }
+
+
+        .hero-stat span {
+
+            display: block;
+
+            margin-top: 5px;
+
+            color: var(--white-muted);
+
+            font-size: 10px;
+
+            letter-spacing: 0.08em;
+
+            text-transform: uppercase;
+
+        }
+
+
+        /* =================================================
+           FLOATING PHONE VISUAL
+        ================================================= */
+
+        .hero-phone-area {
+
+            position: absolute;
+
+            z-index: 2;
+
+            right: 5%;
+
+            top: 50%;
+
+            width: 420px;
+
+            height: 650px;
+
+            transform:
+                translateY(-50%);
+
+            pointer-events: none;
+
+        }
+
+
+        .phone-orbit {
+
+            position: absolute;
+
+            inset: 20px;
+
+            border:
+                1px solid
+                rgba(214,168,79,0.18);
+
+            border-radius: 50%;
+
+            animation:
+                orbitRotate 18s linear infinite;
+
+        }
+
+
+        .phone-orbit::before,
+        .phone-orbit::after {
+
+            content: "";
+
+            position: absolute;
+
+            border-radius: 50%;
+
+            background: var(--gold);
+
+            box-shadow:
+                0 0 20px
+                rgba(214,168,79,0.8);
+
+        }
+
+
+        .phone-orbit::before {
+
+            width: 7px;
+
+            height: 7px;
+
+            top: 14%;
+
+            left: 16%;
+
+        }
+
+
+        .phone-orbit::after {
+
+            width: 5px;
+
+            height: 5px;
+
+            right: 13%;
+
+            bottom: 20%;
+
+        }
+
+
+        @keyframes orbitRotate {
+
+            from {
+
+                transform: rotate(0deg);
+
+            }
+
+            to {
+
+                transform: rotate(360deg);
+
+            }
+
+        }
+
+
+        .phone-stage {
+
+            position: absolute;
+
+            left: 50%;
+
+            top: 50%;
+
+            width: 235px;
+
+            height: 470px;
+
+            transform:
+                translate(-50%, -50%)
+                rotate(8deg);
+
+            perspective: 1200px;
+
+        }
+
+
+        .phone-device {
+
+            width: 100%;
+
+            height: 100%;
+
+            position: relative;
+
+            transform-style: preserve-3d;
+
+            animation:
+                phoneFloat 5s ease-in-out infinite;
+
+        }
+
+
+        @keyframes phoneFloat {
+
+            0%,
+            100% {
+
+                transform:
+                    translateY(0)
+                    rotateY(-8deg);
+
+            }
+
+            50% {
+
+                transform:
+                    translateY(-18px)
+                    rotateY(8deg);
+
+            }
+
+        }
+
+
+        .phone-frame {
+
+            position: absolute;
+
+            inset: 0;
+
+            border:
+                3px solid
+                rgba(214,168,79,0.8);
+
+            border-radius: 38px;
+
+            background:
+                linear-gradient(
+                    145deg,
+                    #272727,
+                    #080808
+                );
+
+            box-shadow:
+                0 30px 80px
+                rgba(0,0,0,0.8),
+                0 0 40px
+                rgba(214,168,79,0.12);
+
+        }
+
+
+        .phone-screen {
+
+            position: absolute;
+
+            inset: 10px;
+
+            overflow: hidden;
+
+            border-radius: 30px;
+
+            background:
+                radial-gradient(
+                    circle at 60% 25%,
+                    rgba(214,168,79,0.3),
+                    transparent 25%
+                ),
+                linear-gradient(
+                    145deg,
+                    #161616,
+                    #020202
+                );
+
+        }
+
+
+        .phone-screen::before {
+
+            content: "";
+
+            position: absolute;
+
+            inset: 0;
+
+            background:
+                linear-gradient(
+                    125deg,
+                    transparent 35%,
+                    rgba(255,255,255,0.12),
+                    transparent 45%
+                );
+
+            transform:
+                translateX(-120%);
+
+            animation:
+                phoneShine 4s ease-in-out infinite;
+
+        }
+
+
+        @keyframes phoneShine {
+
+            0%,
+            40% {
+
+                transform:
+                    translateX(-120%);
+
+            }
+
+            70%,
+            100% {
+
+                transform:
+                    translateX(120%);
+
+            }
+
+        }
+
+
+        .phone-camera {
+
+            position: absolute;
+
+            top: 24px;
+
+            left: 50%;
+
+            transform:
+                translateX(-50%);
+
+            width: 82px;
+
+            height: 25px;
+
+            border-radius: 20px;
+
+            background: #000;
+
+            border:
+                1px solid
+                rgba(255,255,255,0.08);
+
+        }
+
+
+        .phone-camera::before {
+
+            content: "";
+
+            position: absolute;
+
+            width: 7px;
+
+            height: 7px;
+
+            top: 9px;
+
+            left: 14px;
+
+            border-radius: 50%;
+
+            background: #1f2937;
+
+        }
+
+
+        .phone-camera::after {
+
+            content: "";
+
+            position: absolute;
+
+            width: 6px;
+
+            height: 6px;
+
+            top: 9px;
+
+            right: 14px;
+
+            border-radius: 50%;
+
+            background: #111827;
+
+        }
+
+
+        .phone-logo {
+
+            position: absolute;
+
+            left: 50%;
+
+            top: 48%;
+
+            transform:
+                translate(-50%, -50%);
+
+            color:
+                rgba(214,168,79,0.8);
+
+            font-family: var(--font-tech);
+
+            font-size: 15px;
+
+            letter-spacing: 0.18em;
+
+            white-space: nowrap;
+
+        }
+
+
+        .phone-side-light {
+
+            position: absolute;
+
+            top: 75px;
+
+            right: -5px;
+
+            width: 4px;
+
+            height: 70px;
+
+            border-radius: 4px;
+
+            background: var(--gold);
+
+            box-shadow:
+                0 0 12px
+                rgba(214,168,79,0.7);
+
+        }
+
+
+        /* =================================================
+           MARQUEE
+        ================================================= */
+
+        .technology-marquee {
+
+            position: relative;
+
+            overflow: hidden;
+
+            border-top:
+                1px solid
+                var(--border);
+
+            border-bottom:
+                1px solid
+                var(--border);
+
+            background: #080808;
+
+        }
+
+
+        .marquee-track {
+
+            display: flex;
+
+            width: max-content;
+
+            animation:
+                marqueeMove 25s linear infinite;
+
+        }
+
+
+        .marquee-item {
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 25px;
+
+            padding:
+                18px
+                35px;
+
+            color: var(--white-muted);
+
+            font-family: var(--font-tech);
+
+            font-size: 9px;
+
+            letter-spacing: 0.16em;
+
+            white-space: nowrap;
+
+        }
+
+
+        .marquee-item i {
+
+            color: var(--gold);
+
+        }
+
+
+        @keyframes marqueeMove {
+
+            from {
+
+                transform:
+                    translateX(0);
+
+            }
+
+            to {
+
+                transform:
+                    translateX(-50%);
+
+            }
+
+        }
+
+
+        /* =================================================
+           FEATURE CARDS
+        ================================================= */
+
+        .home-feature-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(3, 1fr);
+
+            gap: 18px;
+
+        }
+
+
+        .home-feature-card {
+
+            position: relative;
+
+            min-height: 250px;
+
+            padding: 32px;
+
+            overflow: hidden;
+
+            border:
+                1px solid
+                var(--border);
+
+            border-radius: 18px;
+
+            background:
+                linear-gradient(
+                    145deg,
+                    rgba(255,255,255,0.035),
+                    rgba(255,255,255,0.008)
+                );
+
+            transition:
+                transform 0.35s ease,
+                border-color 0.35s ease;
+
+        }
+
+
+        .home-feature-card:hover {
+
+            transform:
+                translateY(-8px);
+
+            border-color:
+                var(--border-gold);
+
+        }
+
+
+        .feature-number {
+
+            position: absolute;
+
+            top: 20px;
+
+            right: 25px;
+
+            color:
+                rgba(255,255,255,0.07);
+
+            font-family: var(--font-tech);
+
+            font-size: 48px;
+
+            font-weight: 800;
+
+        }
+
+
+        .feature-icon {
+
+            width: 54px;
+
+            height: 54px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            border:
+                1px solid
+                var(--border-gold);
+
+            border-radius: 14px;
+
+            color: var(--gold);
+
+            font-size: 19px;
+
+            background:
+                rgba(214,168,79,0.06);
+
+        }
+
+
+        .home-feature-card h3 {
+
+            margin:
+                25px
+                0
+                10px;
+
+            font-family: var(--font-tech);
+
+            font-size: 17px;
+
+        }
+
+
+        .home-feature-card p {
+
+            color: var(--white-muted);
+
+            font-size: 13px;
+
+            line-height: 1.8;
+
+            margin: 0;
+
+        }
+
+
+        /* =================================================
+           CHAIRMAN SECTION
+        ================================================= */
+
+        .chairman-section {
+
+            position: relative;
+
+            overflow: hidden;
+
+            background: #050505;
+
+        }
+
+
+        .chairman-layout {
+
+            display: grid;
+
+            grid-template-columns:
+                minmax(300px, 0.8fr)
+                minmax(400px, 1.2fr);
+
+            min-height: 650px;
+
+        }
+
+
+        .chairman-image {
+
+            position: relative;
+
+            min-height: 650px;
+
+            overflow: hidden;
+
+            background: #111;
+
+        }
+
+
+        .chairman-image img {
+
+            width: 100%;
+
+            height: 100%;
+
+            object-fit: cover;
+
+            object-position: center;
+
+            filter:
+                grayscale(15%)
+                contrast(1.05);
+
+        }
+
+
+        .chairman-image::after {
+
+            content: "";
+
+            position: absolute;
+
+            inset: 0;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    transparent 55%,
+                    #050505 100%
+                );
+
+        }
+
+
+        .chairman-details {
+
+            display: flex;
+
+            flex-direction: column;
+
+            justify-content: center;
+
+            padding:
+                80px
+                7vw;
+
+        }
+
+
+        .chairman-details h2 {
+
+            margin:
+                20px
+                0
+                15px;
+
+            font-family: var(--font-tech);
+
+            font-size:
+                clamp(36px, 5vw, 64px);
+
+            line-height: 1;
+
+        }
+
+
+        .chairman-details h2 span {
+
+            color: var(--gold);
+
+        }
+
+
+        .chairman-details p {
+
+            max-width: 600px;
+
+            color: var(--white-muted);
+
+            font-size: 15px;
+
+            line-height: 1.9;
+
+        }
+
+
+        .chairman-info {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(2, 1fr);
+
+            gap: 12px;
+
+            margin-top: 28px;
+
+        }
+
+
+        .chairman-info-card {
+
+            padding: 18px;
+
+            border:
+                1px solid
+                var(--border);
+
+            border-radius: 12px;
+
+            background:
+                rgba(255,255,255,0.02);
+
+        }
+
+
+        .chairman-info-card small {
+
+            display: block;
+
+            color: var(--gold);
+
+            font-family: var(--font-tech);
+
+            font-size: 8px;
+
+            letter-spacing: 0.12em;
+
+            margin-bottom: 7px;
+
+        }
+
+
+        .chairman-info-card strong {
+
+            font-size: 13px;
+
+            color: var(--white);
+
+        }
+
+
+        /* =================================================
+           PRODUCT PREVIEW
+        ================================================= */
+
+        .product-preview {
+
+            background: #030303;
+
+        }
+
+
+        .product-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(3, 1fr);
+
+            gap: 18px;
+
+        }
+
+
+        .product-card {
+
+            overflow: hidden;
+
+            border:
+                1px solid
+                var(--border);
+
+            border-radius: 18px;
+
+            background: #090909;
+
+            transition:
+                transform 0.35s ease,
+                border-color 0.35s ease;
+
+        }
+
+
+        .product-card:hover {
+
+            transform:
+                translateY(-8px);
+
+            border-color:
+                var(--border-gold);
+
+        }
+
+
+        .product-image {
+
+            position: relative;
+
+            height: 300px;
+
+            overflow: hidden;
+
+            background:
+                radial-gradient(
+                    circle at center,
+                    rgba(214,168,79,0.12),
+                    transparent 55%
+                );
+
+        }
+
+
+        .product-image img {
+
+            width: 100%;
+
+            height: 100%;
+
+            object-fit: contain;
+
+            padding: 25px;
+
+            transition:
+                transform 0.5s ease;
+
+        }
+
+
+        .product-card:hover
+        .product-image img {
+
+            transform:
+                scale(1.08);
+
+        }
+
+
+        .product-details {
+
+            padding: 25px;
+
+        }
+
+
+        .product-details small {
+
+            color: var(--gold);
+
+            font-family: var(--font-tech);
+
+            font-size: 8px;
+
+            letter-spacing: 0.14em;
+
+        }
+
+
+        .product-details h3 {
+
+            margin:
+                8px
+                0;
+
+            font-family: var(--font-tech);
+
+            font-size: 17px;
+
+        }
+
+
+        .product-details p {
+
+            margin: 0;
+
+            color: var(--white-muted);
+
+            font-size: 12px;
+
+            line-height: 1.7;
+
+        }
+
+
+        /* =================================================
+           CTA
+        ================================================= */
+
+        .home-cta-section {
+
+            position: relative;
+
+            overflow: hidden;
+
+            padding:
+                120px
+                0;
+
+            text-align: center;
+
+            background: #050505;
+
+        }
+
+
+        .cta-glow {
+
+            position: absolute;
+
+            width: 600px;
+
+            height: 600px;
+
+            left: 50%;
+
+            top: 50%;
+
+            transform:
+                translate(-50%, -50%);
+
+            border-radius: 50%;
+
+            background:
+                radial-gradient(
+                    circle,
+                    rgba(214,168,79,0.12),
+                    transparent 65%
+                );
+
+            pointer-events: none;
+
+        }
+
+
+        .cta-content {
+
+            position: relative;
+
+            z-index: 2;
+
+            max-width: 800px;
+
+            margin: auto;
+
+        }
+
+
+        .cta-content h2 {
+
+            margin:
+                25px
+                0
+                18px;
+
+            font-family: var(--font-tech);
+
+            font-size:
+                clamp(38px, 6vw, 70px);
+
+            line-height: 1;
+
+        }
+
+
+        .cta-content h2 span {
+
+            color: var(--gold);
+
+        }
+
+
+        .cta-content p {
+
+            max-width: 600px;
+
+            margin:
+                0
+                auto;
+
+            color: var(--white-muted);
+
+            line-height: 1.8;
+
+        }
+
+
+        .cta-buttons {
+
+            display: flex;
+
+            justify-content: center;
+
+            flex-wrap: wrap;
+
+            gap: 14px;
+
+            margin-top: 35px;
+
+        }
+
+
+        /* =================================================
+           RESPONSIVE
+        ================================================= */
+
+        @media (max-width: 1100px) {
+
+            .hero-phone-area {
+
+                right: -80px;
+
+                opacity: 0.55;
+
+            }
+
+
+            .hero-content {
+
+                position: relative;
+
+                z-index: 4;
+
+            }
+
+
+            .home-feature-grid {
+
+                grid-template-columns:
+                    repeat(2, 1fr);
+
+            }
+
+
+            .product-grid {
+
+                grid-template-columns:
+                    repeat(2, 1fr);
+
+            }
+
+        }
+
+
+        @media (max-width: 850px) {
+
+            .home-hero {
+
+                min-height: auto;
+
+            }
+
+
+            .hero-content {
+
+                padding:
+                    80px
+                    0
+                    100px;
+
+            }
+
+
+            .hero-phone-area {
+
+                display: none;
+
+            }
+
+
+            .chairman-layout {
+
+                grid-template-columns: 1fr;
+
+            }
+
+
+            .chairman-image {
+
+                min-height: 520px;
+
+            }
+
+
+            .chairman-image::after {
+
+                background:
+                    linear-gradient(
+                        0deg,
+                        #050505 0%,
+                        transparent 45%
+                    );
+
+            }
+
+
+            .chairman-details {
+
+                padding:
+                    60px
+                    24px
+                    80px;
+
+            }
+
+        }
+
+
+        @media (max-width: 650px) {
+
+            .hero-title {
+
+                font-size:
+                    clamp(42px, 14vw, 70px);
+
+            }
+
+
+            .hero-description {
+
+                font-size: 14px;
+
+            }
+
+
+            .hero-stat-row {
+
+                gap: 20px;
+
+            }
+
+
+            .home-feature-grid {
+
+                grid-template-columns: 1fr;
+
+            }
+
+
+            .product-grid {
+
+                grid-template-columns: 1fr;
+
+            }
+
+
+            .product-image {
+
+                height: 280px;
+
+            }
+
+
+            .chairman-info {
+
+                grid-template-columns: 1fr;
+
+            }
+
+
+            .cta-buttons {
+
+                flex-direction: column;
+
+            }
+
+
+            .cta-buttons .button {
+
+                width: 100%;
+
+                justify-content: center;
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================================
+         PAGE LOADER
+    ====================================================== -->
+
+    <div class="page-loader">
+
+        <div class="loader-inner">
+
+            <div class="loader-logo">
+
+                <img
+                    src="images/logo.png"
+                    alt="Chandhu Mobile Hub"
+                >
+
+            </div>
+
+            <div class="loader-line">
+
+                <span></span>
+
+            </div>
+
+            <p>
+                CHANDHU MOBILE HUB
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================================
+         BACKGROUND PARTICLES
+    ====================================================== -->
+
+    <div
+        class="particles"
+        aria-hidden="true"
+    ></div>
+
+
+    <!-- =====================================================
+         CUSTOM CURSOR
+    ====================================================== -->
+
+    <div
+        class="cursor-dot"
+        aria-hidden="true"
+    ></div>
+
+    <div
+        class="cursor-outline"
+        aria-hidden="true"
+    ></div>
+
+
+    <!-- =====================================================
+         HEADER
+    ====================================================== -->
+
+    <header class="site-header">
+
+        <div class="header-container">
+
+
+            <!-- LOGO -->
+
+            <a
+                href="index.html"
+                class="site-logo"
+                aria-label="Chandhu Mobile Hub Home"
+            >
+
+                <div class="logo-image">
+
+                    <img
+                        src="images/logo.png"
+                        alt="Chandhu Mobile Hub logo"
+                    >
+
+                </div>
+
+                <div class="logo-text">
+
+                    <span class="logo-main">
+                        CHANDHU
+                    </span>
+
+                    <span class="logo-sub">
+                        MOBILE HUB
+                    </span>
+
+                </div>
+
+            </a>
+
+
+            <!-- DESKTOP NAVIGATION -->
+
+            <nav
+                class="main-navigation"
+                aria-label="Main navigation"
+            >
+
+                <a
+                    href="index.html"
+                    class="nav-link active"
+                >
+                    Home
+                </a>
+
+                <a
+                    href="about.html"
+                    class="nav-link"
+                >
+                    About
+                </a>
+
+                <a
+                    href="mobiles.html"
+                    class="nav-link"
+                >
+                    Mobiles
+                </a>
+
+                <a
+                    href="services.html"
+                    class="nav-link"
+                >
+                    Services
+                </a>
+
+                <a
+                    href="gallery.html"
+                    class="nav-link"
+                >
+                    Gallery
+                </a>
+
+                <a
+                    href="contact.html"
+                    class="nav-link"
+                >
+                    Contact
+                </a>
+
+            </nav>
+
+
+            <!-- CALL BUTTON -->
+
+            <a
+                href="tel:7569815113"
+                class="header-call-button"
+                aria-label="Call Chandhu Mobile Hub"
+            >
+
+                <i class="fa-solid fa-phone"></i>
+
+                <span>
+                    Call Us
+                </span>
+
+            </a>
+
+
+            <!-- MOBILE MENU BUTTON -->
+
+            <button
+                type="button"
+                class="mobile-menu-button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+            >
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+
+        </div>
+
+
+        <!-- MOBILE NAVIGATION -->
+
+        <div class="mobile-navigation">
+
+            <a
+                href="index.html"
+                class="mobile-nav-link active"
+            >
+                Home
+            </a>
+
+            <a
+                href="about.html"
+                class="mobile-nav-link"
+            >
+                About
+            </a>
+
+            <a
+                href="mobiles.html"
+                class="mobile-nav-link"
+            >
+                Mobiles
+            </a>
+
+            <a
+                href="services.html"
+                class="mobile-nav-link"
+            >
+                Services
+            </a>
+
+            <a
+                href="gallery.html"
+                class="mobile-nav-link"
+            >
+                Gallery
+            </a>
+
+            <a
+                href="contact.html"
+                class="mobile-nav-link"
+            >
+                Contact
+            </a>
+
+            <a
+                href="tel:7569815113"
+                class="mobile-call-button"
+            >
+
+                <i class="fa-solid fa-phone"></i>
+
+                7569815113
+
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- =====================================================
+         MAIN CONTENT
+    ====================================================== -->
+
+    <main>
+
+
+        <!-- =================================================
+             HERO
+        ================================================== -->
+
+        <section class="home-hero">
+
+
+            <div class="home-hero-grid"></div>
+
+            <div class="hero-glow"></div>
+
+
+            <div class="container home-hero-container">
+
+                <div class="hero-content reveal">
+
+
+                    <div class="hero-kicker">
+
+                        <span class="hero-kicker-line"></span>
+
+                        PREMIUM MOBILE EXPERIENCE
+
+                    </div>
+
+
+                    <h1 class="hero-title">
+
+                        <span>
+                            CHANDHU
+                        </span>
+
+                        <span>
+                            MOBILE
+                        </span>
+
+                        <span class="outline">
+                            HUB.
+                        </span>
+
+                    </h1>
+
+
+                    <p class="hero-description">
+
+                        Discover a smarter way to experience
+                        mobile technology. Premium smartphones,
+                        genuine accessories, expert support and
+                        a customer experience built around you.
+
+                    </p>
+
+
+                    <div class="hero-buttons">
+
+                        <a
+                            href="mobiles.html"
+                            class="button button-primary"
+                        >
+
+                            Explore Mobiles
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </a>
+
+                        <a
+                            href="contact.html"
+                            class="button button-secondary"
+                        >
+
+                            Visit Our Store
+
+                            <i class="fa-solid fa-location-dot"></i>
+
+                        </a>
+
+                    </div>
+
+
+                    <div class="hero-stat-row">
+
+                        <div class="hero-stat">
+
+                            <strong>
+                                01
+                            </strong>
+
+                            <span>
+                                Trusted Hub
+                            </span>
+
+                        </div>
+
+
+                        <div class="hero-stat">
+
+                            <strong>
+                                24/7
+                            </strong>
+
+                            <span>
+                                Customer Focus
+                            </span>
+
+                        </div>
+
+
+                        <div class="hero-stat">
+
+                            <strong>
+                                100%
+                            </strong>
+
+                            <span>
+                                Genuine Products
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+
+            <!-- PHONE VISUAL -->
+
+            <div
+                class="hero-phone-area"
+                aria-hidden="true"
+            >
+
+                <div class="phone-orbit"></div>
+
+
+                <div class="phone-stage">
+
+                    <div class="phone-device">
+
+                        <div class="phone-frame"></div>
+
+                        <div class="phone-screen">
+
+                            <div class="phone-camera"></div>
+
+                            <div class="phone-logo">
+                                CMH
+                            </div>
+
+                        </div>
+
+                        <div class="phone-side-light"></div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+        </section>
+
+
+        <!-- =================================================
+             MARQUEE
+        ================================================== -->
+
+        <div class="technology-marquee">
+
+            <div class="marquee-track">
+
+
+                <div class="marquee-item">
+                    <i class="fa-solid fa-mobile-screen-button"></i>
+                    SMARTPHONES
+                </div>
+
+                <div class="marquee-item">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    GENUINE PRODUCTS
+                </div>
+
+                <div class="marquee-item">
+                    <i class="fa-solid fa-headset"></i>
+                    EXPERT SUPPORT
+                </div>
+
+                <div class="marquee-item">
+                    <i class="fa-solid fa-screwdriver-wrench"></i>
+                    MOBILE SERVICES
+                </div>
+
+                <div class="marquee-item">
+                    <i class="fa-solid fa-bolt"></i>
+                    MODERN TECHNOLOGY
+                </div>
+
+
+                <!-- DUPLICATE FOR CONTINUOUS LOOP -->
+
+                <div class="marquee-item">
+                    <i class="fa-solid fa-mobile-screen-button"></i>
+                    SMARTPHONES
+                </div>
+
+                <div class="marquee-item">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    GENUINE PRODUCTS
+                </div>
+
+                <div class="marquee-item">
+                    <i class="fa-solid fa-headset"></i>
+                    EXPERT SUPPORT
+                </div>
+
+                <div class="marquee-item">
+                    <i class="fa-solid fa-screwdriver-wrench"></i>
+                    MOBILE SERVICES
+                </div>
+
+                <div class="marquee-item">
+                    <i class="fa-solid fa-bolt"></i>
+                    MODERN TECHNOLOGY
+                </div>
+
+
+            </div>
+
+        </div>
+
+
+        <!-- =================================================
+             FEATURES
+        ================================================== -->
+
+        <section class="section">
+
+            <div class="container">
+
+
+                <div class="section-heading reveal">
+
+                    <div class="heading-label">
+
+                        <span class="kicker-line"></span>
+
+                        WHY CHOOSE US
+
+                    </div>
+
+                    <h2>
+                        More Than
+                        <span>
+                            A Mobile Shop.
+                        </span>
+                    </h2>
+
+                    <p>
+                        We combine technology, trust and
+                        professional service to create a
+                        better mobile shopping experience.
+                    </p>
+
+                </div>
+
+
+                <div class="home-feature-grid">
+
+
+                    <article
+                        class="home-feature-card reveal"
+                    >
+
+                        <span class="feature-number">
+                            01
+                        </span>
+
+                        <div class="feature-icon">
+
+                            <i class="fa-solid fa-mobile-screen"></i>
+
+                        </div>
+
+                        <h3>
+                            Latest Smartphones
+                        </h3>
+
+                        <p>
+                            Explore modern smartphones from
+                            leading technology brands with
+                            options for different needs and
+                            budgets.
+                        </p>
+
+                    </article>
+
+
+                    <article
+                        class="home-feature-card reveal"
+                    >
+
+                        <span class="feature-number">
+                            02
+                        </span>
+
+                        <div class="feature-icon">
+
+                            <i class="fa-solid fa-shield-halved"></i>
+
+                        </div>
+
+                        <h3>
+                            Genuine Products
+                        </h3>
+
+                        <p>
+                            Shop with confidence through a
+                            product-first approach focused on
+                            quality and authenticity.
+                        </p>
+
+                    </article>
+
+
+                    <article
+                        class="home-feature-card reveal"
+                    >
+
+                        <span class="feature-number">
+                            03
+                        </span>
+
+                        <div class="feature-icon">
+
+                            <i class="fa-solid fa-screwdriver-wrench"></i>
+
+                        </div>
+
+                        <h3>
+                            Professional Support
+                        </h3>
+
+                        <p>
+                            From setup and guidance to mobile
+                            service requirements, our team is
+                            ready to help.
+                        </p>
+
+                    </article>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             CHAIRMAN
+        ================================================== -->
+
+        <section class="chairman-section">
+
+            <div class="chairman-layout">
+
+
+                <!-- IMAGE -->
+
+                <div class="chairman-image">
+
+                    <img
+                        src="images/chairman.jpg"
+                        alt="Chandra Sekhar - Chairman of Chandhu Mobile Hub"
+                        loading="lazy"
+                    >
+
+                </div>
+
+
+                <!-- DETAILS -->
+
+                <div class="chairman-details reveal">
+
+
+                    <div class="heading-label">
+
+                        <span class="kicker-line"></span>
+
+                        LEADERSHIP
+
+                    </div>
+
+
+                    <h2>
+
+                        Chandra
+                        <span>
+                            Sekhar.
+                        </span>
+
+                    </h2>
+
+
+                    <p>
+
+                        Chairman of Chandhu Mobile Hub,
+                        Chandra Sekhar leads the brand with
+                        a focus on trust, technology and
+                        customer satisfaction.
+
+                    </p>
+
+
+                    <div class="chairman-info">
+
+
+                        <div class="chairman-info-card">
+
+                            <small>
+                                POSITION
+                            </small>
+
+                            <strong>
+                                Chairman
+                            </strong>
+
+                        </div>
+
+
+                        <div class="chairman-info-card">
+
+                            <small>
+                                LOCATION
+                            </small>
+
+                            <strong>
+                                Kurnool
+                            </strong>
+
+                        </div>
+
+
+                        <div class="chairman-info-card">
+
+                            <small>
+                                BUSINESS
+                            </small>
+
+                            <strong>
+                                Mobile Technology
+                            </strong>
+
+                        </div>
+
+
+                        <div class="chairman-info-card">
+
+                            <small>
+                                CONTACT
+                            </small>
+
+                            <strong>
+                                7569815113
+                            </strong>
+
+                        </div>
+
+
+                    </div>
+
+
+                    <div class="hero-buttons">
+
+                        <a
+                            href="about.html"
+                            class="button button-primary"
+                        >
+
+                            Our Story
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             MOBILE PREVIEW
+        ================================================== -->
+
+        <section class="section product-preview">
+
+            <div class="container">
+
+
+                <div class="section-heading reveal">
+
+                    <div class="heading-label">
+
+                        <span class="kicker-line"></span>
+
+                        TECHNOLOGY COLLECTION
+
+                    </div>
+
+                    <h2>
+                        Explore The
+                        <span>
+                            Latest.
+                        </span>
+                    </h2>
+
+                    <p>
+                        Discover a selection of modern
+                        smartphones and technology.
+                    </p>
+
+                </div>
+
+
+                <div class="product-grid">
+
+
+                    <article
+                        class="product-card reveal"
+                    >
+
+                        <div class="product-image">
+
+                            <img
+                                src="images/gallery2.jpg"
+                                alt="Premium smartphone"
+                                loading="lazy"
+                            >
+
+                        </div>
+
+                        <div class="product-details">
+
+                            <small>
+                                SMARTPHONE
+                            </small>
+
+                            <h3>
+                                Premium Devices
+                            </h3>
+
+                            <p>
+                                Powerful performance,
+                                modern design and advanced
+                                mobile experiences.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+
+                    <article
+                        class="product-card reveal"
+                    >
+
+                        <div class="product-image">
+
+                            <img
+                                src="images/gallery3.jpg"
+                                alt="Premium mobile accessories"
+                                loading="lazy"
+                            >
+
+                        </div>
+
+                        <div class="product-details">
+
+                            <small>
+                                ACCESSORIES
+                            </small>
+
+                            <h3>
+                                Complete Your Setup
+                            </h3>
+
+                            <p>
+                                Explore useful accessories
+                                designed to complement your
+                                mobile experience.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+
+                    <article
+                        class="product-card reveal"
+                    >
+
+                        <div class="product-image">
+
+                            <img
+                                src="images/gallery4.jpg"
+                                alt="Mobile technology"
+                                loading="lazy"
+                            >
+
+                        </div>
+
+                        <div class="product-details">
+
+                            <small>
+                                TECHNOLOGY
+                            </small>
+
+                            <h3>
+                                Next-Gen Experience
+                            </h3>
+
+                            <p>
+                                Step into a modern world of
+                                mobile technology and smart
+                                devices.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+
+                </div>
+
+
+                <div
+                    style="
+                        display:flex;
+                        justify-content:center;
+                        margin-top:40px;
+                    "
+                >
+
+                    <a
+                        href="mobiles.html"
+                        class="button button-secondary"
+                    >
+
+                        View Mobile Collection
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             CTA
+        ================================================== -->
+
+        <section class="home-cta-section">
+
+            <div class="cta-glow"></div>
+
+
+            <div class="container">
+
+                <div class="cta-content reveal">
+
+
+                    <div class="heading-label">
+
+                        <span class="kicker-line"></span>
+
+                        YOUR NEXT DEVICE
+
+                        <span class="kicker-line"></span>
+
+                    </div>
+
+
+                    <h2>
+
+                        Ready For
+                        <span>
+                            Something New?
+                        </span>
+
+                    </h2>
+
+
+                    <p>
+
+                        Visit Chandhu Mobile Hub and
+                        experience smartphones, accessories
+                        and professional mobile support
+                        under one roof.
+
+                    </p>
+
+
+                    <div class="cta-buttons">
+
+                        <a
+                            href="contact.html"
+                            class="button button-primary"
+                        >
+
+                            Visit Chandhu Mobile Hub
+
+                            <i class="fa-solid fa-location-dot"></i>
+
+                        </a>
+
+
+                        <a
+                            href="tel:7569815113"
+                            class="button button-secondary"
+                        >
+
+                            7569815113
+
+                            <i class="fa-solid fa-phone"></i>
+
+                        </a>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <div class="footer-grid">
+
+
+                <!-- BRAND -->
+
+                <div class="footer-brand">
+
+                    <a
+                        href="index.html"
+                        class="site-logo"
+                    >
+
+                        <div class="logo-image">
+
+                            <img
+                                src="images/logo.png"
+                                alt="Chandhu Mobile Hub logo"
+                            >
+
+                        </div>
+
+                        <div class="logo-text">
+
+                            <span class="logo-main">
+                                CHANDHU
+                            </span>
+
+                            <span class="logo-sub">
+                                MOBILE HUB
+                            </span>
+
+                        </div>
+
+                    </a>
+
+
+                    <p>
+
+                        Your trusted destination for
+                        smartphones, accessories, mobile
+                        services and modern technology.
+
+                    </p>
+
+
+                    <div class="footer-social">
+
+
+                        <a
+                            href="#"
+                            aria-label="Instagram"
+                        >
+
+                            <i class="fa-brands fa-instagram"></i>
+
+                        </a>
+
+
+                        <a
+                            href="#"
+                            aria-label="Facebook"
+                        >
+
+                            <i class="fa-brands fa-facebook-f"></i>
+
+                        </a>
+
+
+                        <a
+                            href="https://wa.me/917569815113"
+                            aria-label="WhatsApp"
+                        >
+
+                            <i class="fa-brands fa-whatsapp"></i>
+
+                        </a>
+
+
+                    </div>
+
+                </div>
+
+
+                <!-- EXPLORE -->
+
+                <div class="footer-column">
+
+                    <h3>
+                        EXPLORE
+                    </h3>
+
+
+                    <a href="index.html">
+                        Home
+                    </a>
+
+
+                    <a href="about.html">
+                        About
+                    </a>
+
+
+                    <a href="mobiles.html">
+                        Mobiles
+                    </a>
+
+
+                    <a href="services.html">
+                        Services
+                    </a>
+
+                </div>
+
+
+                <!-- COMPANY -->
+
+                <div class="footer-column">
+
+                    <h3>
+                        COMPANY
+                    </h3>
+
+
+                    <a href="gallery.html">
+                        Gallery
+                    </a>
+
+
+                    <a href="contact.html">
+                        Contact
+                    </a>
+
+
+                    <a href="about.html">
+                        Our Story
+                    </a>
+
+                </div>
+
+
+                <!-- CONTACT -->
+
+                <div class="footer-column footer-contact">
+
+                    <h3>
+                        GET IN TOUCH
+                    </h3>
+
+
+                    <a href="tel:7569815113">
+
+                        <i class="fa-solid fa-phone"></i>
+
+                        <span>
+                            7569815113
+                        </span>
+
+                    </a>
+
+
+                    <span>
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                        <span>
+                            Kurnool, Andhra Pradesh
+                        </span>
+
+                    </span>
+
+
+                    <a href="contact.html">
+
+                        <i class="fa-solid fa-envelope"></i>
+
+                        <span>
+                            Contact Us
+                        </span>
+
+                    </a>
+
+                </div>
+
+
+            </div>
+
+
+            <div class="footer-bottom">
+
+                <p>
+                    © 2026 Chandhu Mobile Hub.
+                    All rights reserved.
+                </p>
+
+
+                <span>
+                    CHANDRA SEKHAR — CHAIRMAN
+                </span>
+
+            </div>
+
+
+        </div>
+
+    </footer>
+
+
+    <!-- =====================================================
+         BACK TO TOP
+    ====================================================== -->
+
+    <button
+        type="button"
+        class="back-to-top"
+        aria-label="Back to top"
+    >
+
+        <i class="fa-solid fa-arrow-up"></i>
+
+    </button>
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+    ====================================================== -->
+
+    <script src="js/script.js"></script>
+
+    <script src="js/3d-mobile.js"></script>
+
+
+</body>
+
+</html>

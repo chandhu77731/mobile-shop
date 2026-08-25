@@ -1,0 +1,3220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Contact Chandhu Mobile Hub in Kurnool for smartphones, accessories and mobile services."
+    >
+
+    <meta
+        name="theme-color"
+        content="#030303"
+    >
+
+    <title>Contact | Chandhu Mobile Hub</title>
+
+
+    <!-- GOOGLE FONTS -->
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com"
+    >
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Orbitron:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+
+    <!-- FONT AWESOME -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+
+    <!-- MAIN CSS -->
+
+    <link
+        rel="stylesheet"
+        href="css/style.css"
+    >
+
+
+    <!-- =====================================================
+         CONTACT PAGE CSS
+    ====================================================== -->
+
+    <style>
+
+        /* =================================================
+           PAGE
+        ================================================= */
+
+        .contact-page {
+
+            background: #030303;
+
+            overflow-x: hidden;
+
+        }
+
+
+        /* =================================================
+           HERO
+        ================================================= */
+
+        .contact-hero {
+
+            position: relative;
+
+            min-height: 56vh;
+
+            display: flex;
+
+            align-items: center;
+
+            overflow: hidden;
+
+            padding:
+                calc(var(--header-height) + 70px)
+                0
+                70px;
+
+            background:
+
+                radial-gradient(
+                    circle at 80% 45%,
+                    rgba(214,168,79,0.13),
+                    transparent 30%
+                ),
+
+                radial-gradient(
+                    circle at 10% 75%,
+                    rgba(214,168,79,0.06),
+                    transparent 28%
+                ),
+
+                #030303;
+
+        }
+
+
+        .contact-hero::before {
+
+            content: "";
+
+            position: absolute;
+
+            width: 520px;
+
+            height: 520px;
+
+            right: -230px;
+
+            top: 50%;
+
+            transform:
+                translateY(-50%);
+
+            border:
+                1px solid
+                rgba(214,168,79,0.10);
+
+            border-radius: 50%;
+
+            box-shadow:
+                0 0 0 90px
+                rgba(214,168,79,0.025),
+                0 0 0 180px
+                rgba(214,168,79,0.015);
+
+        }
+
+
+        .contact-hero-inner {
+
+            position: relative;
+
+            z-index: 2;
+
+            width:
+                min(
+                    calc(100% - 48px),
+                    1200px
+                );
+
+            margin: 0 auto;
+
+        }
+
+
+        .contact-label {
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 10px;
+
+            color: var(--gold);
+
+            font-family: var(--font-tech);
+
+            font-size: 9px;
+
+            letter-spacing: 0.18em;
+
+        }
+
+
+        .contact-label span {
+
+            width: 38px;
+
+            height: 1px;
+
+            background: var(--gold);
+
+        }
+
+
+        .contact-hero h1 {
+
+            max-width: 900px;
+
+            margin:
+                20px 0;
+
+            color: var(--white);
+
+            font-family: var(--font-tech);
+
+            font-size:
+                clamp(
+                    48px,
+                    8vw,
+                    92px
+                );
+
+            line-height: 0.98;
+
+            letter-spacing: -0.055em;
+
+        }
+
+
+        .contact-hero h1 span {
+
+            color: var(--gold);
+
+        }
+
+
+        .contact-hero p {
+
+            max-width: 620px;
+
+            margin: 0;
+
+            color: var(--white-muted);
+
+            font-size: 14px;
+
+            line-height: 1.9;
+
+        }
+
+
+        /* =================================================
+           CONTACT INTRO
+        ================================================= */
+
+        .contact-intro {
+
+            background: #050505;
+
+        }
+
+
+        .contact-heading {
+
+            max-width: 720px;
+
+            margin:
+                0 auto 45px;
+
+            text-align: center;
+
+        }
+
+
+        .contact-heading .heading-label {
+
+            justify-content: center;
+
+        }
+
+
+        .contact-heading h2 {
+
+            margin:
+                14px 0;
+
+            color: #fff;
+
+            font-family: var(--font-tech);
+
+            font-size:
+                clamp(
+                    32px,
+                    5vw,
+                    56px
+                );
+
+            line-height: 1.05;
+
+        }
+
+
+        .contact-heading h2 span {
+
+            color: var(--gold);
+
+        }
+
+
+        .contact-heading p {
+
+            margin: 0;
+
+            color: #888;
+
+            font-size: 12px;
+
+            line-height: 1.8;
+
+        }
+
+
+        /* =================================================
+           CONTACT CARDS
+        ================================================= */
+
+        .contact-cards {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(
+                    3,
+                    minmax(0, 1fr)
+                );
+
+            gap: 16px;
+
+        }
+
+
+        .contact-card {
+
+            position: relative;
+
+            min-width: 0;
+
+            padding: 30px 25px;
+
+            overflow: hidden;
+
+            border:
+                1px solid
+                rgba(255,255,255,0.07);
+
+            border-radius: 16px;
+
+            background:
+                linear-gradient(
+                    145deg,
+                    rgba(255,255,255,0.035),
+                    rgba(255,255,255,0.01)
+                );
+
+            transition:
+                transform 0.35s ease,
+                border-color 0.35s ease,
+                background 0.35s ease;
+
+        }
+
+
+        .contact-card::before {
+
+            content: "";
+
+            position: absolute;
+
+            width: 120px;
+
+            height: 120px;
+
+            right: -55px;
+
+            top: -55px;
+
+            border:
+                1px solid
+                rgba(214,168,79,0.12);
+
+            border-radius: 50%;
+
+        }
+
+
+        .contact-card:hover {
+
+            transform:
+                translateY(-6px);
+
+            border-color:
+                rgba(214,168,79,0.30);
+
+            background:
+                linear-gradient(
+                    145deg,
+                    rgba(214,168,79,0.07),
+                    rgba(255,255,255,0.015)
+                );
+
+        }
+
+
+        .contact-icon {
+
+            width: 50px;
+
+            height: 50px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            margin-bottom: 22px;
+
+            color: #030303;
+
+            border-radius: 12px;
+
+            background: var(--gold);
+
+            font-size: 17px;
+
+        }
+
+
+        .contact-card h3 {
+
+            margin:
+                0 0 9px;
+
+            color: #fff;
+
+            font-family: var(--font-tech);
+
+            font-size: 14px;
+
+        }
+
+
+        .contact-card p {
+
+            margin:
+                0 0 17px;
+
+            color: #777;
+
+            font-size: 10px;
+
+            line-height: 1.7;
+
+        }
+
+
+        .contact-card a {
+
+            display: inline-flex;
+
+            align-items: center;
+
+            gap: 8px;
+
+            color: var(--gold);
+
+            font-family: var(--font-tech);
+
+            font-size: 9px;
+
+            letter-spacing: 0.04em;
+
+            text-decoration: none;
+
+        }
+
+
+        .contact-card a i {
+
+            font-size: 8px;
+
+            transition:
+                transform 0.25s ease;
+
+        }
+
+
+        .contact-card a:hover i {
+
+            transform:
+                translateX(4px);
+
+        }
+
+
+        /* =================================================
+           MAIN CONTACT AREA
+        ================================================= */
+
+        .contact-main {
+
+            background: #030303;
+
+        }
+
+
+        .contact-layout {
+
+            display: grid;
+
+            grid-template-columns:
+                minmax(0, 0.9fr)
+                minmax(0, 1.1fr);
+
+            gap: 30px;
+
+            align-items: start;
+
+        }
+
+
+        /* =================================================
+           LEFT INFORMATION
+        ================================================= */
+
+        .contact-info {
+
+            min-width: 0;
+
+            padding:
+                35px 30px;
+
+            border:
+                1px solid
+                rgba(255,255,255,0.07);
+
+            border-radius: 18px;
+
+            background:
+                rgba(255,255,255,0.018);
+
+        }
+
+
+        .contact-info h2 {
+
+            margin:
+                0 0 12px;
+
+            color: #fff;
+
+            font-family: var(--font-tech);
+
+            font-size:
+                clamp(
+                    25px,
+                    4vw,
+                    38px
+                );
+
+            line-height: 1.15;
+
+        }
+
+
+        .contact-info h2 span {
+
+            color: var(--gold);
+
+        }
+
+
+        .contact-info > p {
+
+            margin:
+                0 0 30px;
+
+            color: #777;
+
+            font-size: 11px;
+
+            line-height: 1.9;
+
+        }
+
+
+        .info-list {
+
+            display: flex;
+
+            flex-direction: column;
+
+            gap: 20px;
+
+        }
+
+
+        .info-row {
+
+            display: flex;
+
+            align-items: flex-start;
+
+            gap: 14px;
+
+            min-width: 0;
+
+        }
+
+
+        .info-row-icon {
+
+            flex:
+                0 0 40px;
+
+            width: 40px;
+
+            height: 40px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            color: var(--gold);
+
+            border:
+                1px solid
+                rgba(214,168,79,0.20);
+
+            border-radius: 10px;
+
+            background:
+                rgba(214,168,79,0.05);
+
+            font-size: 13px;
+
+        }
+
+
+        .info-row-content {
+
+            min-width: 0;
+
+        }
+
+
+        .info-row-content strong {
+
+            display: block;
+
+            margin-bottom: 5px;
+
+            color: #fff;
+
+            font-family: var(--font-tech);
+
+            font-size: 9px;
+
+            letter-spacing: 0.04em;
+
+        }
+
+
+        .info-row-content span,
+        .info-row-content a {
+
+            color: #777;
+
+            font-size: 10px;
+
+            line-height: 1.7;
+
+            text-decoration: none;
+
+            word-break: break-word;
+
+        }
+
+
+        .info-row-content a:hover {
+
+            color: var(--gold);
+
+        }
+
+
+        /* =================================================
+           HOURS
+        ================================================= */
+
+        .opening-hours {
+
+            margin-top: 30px;
+
+            padding-top: 25px;
+
+            border-top:
+                1px solid
+                rgba(255,255,255,0.07);
+
+        }
+
+
+        .opening-hours h3 {
+
+            margin:
+                0 0 15px;
+
+            color: #fff;
+
+            font-family: var(--font-tech);
+
+            font-size: 10px;
+
+        }
+
+
+        .hours-row {
+
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: center;
+
+            gap: 20px;
+
+            padding:
+                9px 0;
+
+            border-bottom:
+                1px solid
+                rgba(255,255,255,0.04);
+
+            color: #777;
+
+            font-size: 9px;
+
+        }
+
+
+        .hours-row:last-child {
+
+            border-bottom: none;
+
+        }
+
+
+        .hours-row strong {
+
+            color: #bbb;
+
+            font-weight: 500;
+
+        }
+
+
+        .hours-open {
+
+            color: var(--gold);
+
+        }
+
+
+        /* =================================================
+           FORM
+        ================================================= */
+
+        .contact-form-wrapper {
+
+            min-width: 0;
+
+            padding:
+                35px 30px;
+
+            border:
+                1px solid
+                rgba(255,255,255,0.07);
+
+            border-radius: 18px;
+
+            background:
+                linear-gradient(
+                    145deg,
+                    rgba(255,255,255,0.035),
+                    rgba(255,255,255,0.012)
+                );
+
+        }
+
+
+        .contact-form-heading {
+
+            margin-bottom: 28px;
+
+        }
+
+
+        .contact-form-heading h2 {
+
+            margin:
+                0 0 8px;
+
+            color: #fff;
+
+            font-family: var(--font-tech);
+
+            font-size: 27px;
+
+        }
+
+
+        .contact-form-heading p {
+
+            margin: 0;
+
+            color: #777;
+
+            font-size: 10px;
+
+            line-height: 1.7;
+
+        }
+
+
+        .contact-form {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(
+                    2,
+                    minmax(0, 1fr)
+                );
+
+            gap: 17px;
+
+        }
+
+
+        .form-group {
+
+            min-width: 0;
+
+        }
+
+
+        .form-group.full {
+
+            grid-column:
+                1 / -1;
+
+        }
+
+
+        .form-group label {
+
+            display: block;
+
+            margin-bottom: 8px;
+
+            color: #aaa;
+
+            font-family: var(--font-tech);
+
+            font-size: 8px;
+
+            letter-spacing: 0.05em;
+
+        }
+
+
+        .form-group label span {
+
+            color: var(--gold);
+
+        }
+
+
+        .form-control {
+
+            width: 100%;
+
+            min-height: 46px;
+
+            padding:
+                12px 14px;
+
+            box-sizing: border-box;
+
+            color: #fff;
+
+            outline: none;
+
+            border:
+                1px solid
+                rgba(255,255,255,0.09);
+
+            border-radius: 8px;
+
+            background:
+                rgba(255,255,255,0.025);
+
+            font-family: Inter, sans-serif;
+
+            font-size: 11px;
+
+            transition:
+                border-color 0.25s ease,
+                background 0.25s ease,
+                box-shadow 0.25s ease;
+
+        }
+
+
+        .form-control::placeholder {
+
+            color: #555;
+
+        }
+
+
+        .form-control:focus {
+
+            border-color:
+                rgba(214,168,79,0.55);
+
+            background:
+                rgba(214,168,79,0.025);
+
+            box-shadow:
+                0 0 0 3px
+                rgba(214,168,79,0.05);
+
+        }
+
+
+        textarea.form-control {
+
+            min-height: 135px;
+
+            resize: vertical;
+
+        }
+
+
+        select.form-control {
+
+            cursor: pointer;
+
+        }
+
+
+        select.form-control option {
+
+            color: #111;
+
+            background: #fff;
+
+        }
+
+
+        .form-submit-area {
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: space-between;
+
+            flex-wrap: wrap;
+
+            gap: 15px;
+
+            grid-column:
+                1 / -1;
+
+            margin-top: 5px;
+
+        }
+
+
+        .form-note {
+
+            color: #555;
+
+            font-size: 8px;
+
+            line-height: 1.5;
+
+        }
+
+
+        .form-message {
+
+            display: none;
+
+            grid-column:
+                1 / -1;
+
+            padding:
+                12px 14px;
+
+            color: #d7b96b;
+
+            border:
+                1px solid
+                rgba(214,168,79,0.25);
+
+            border-radius: 8px;
+
+            background:
+                rgba(214,168,79,0.05);
+
+            font-size: 9px;
+
+            line-height: 1.5;
+
+        }
+
+
+        .form-message.show {
+
+            display: block;
+
+        }
+
+
+        /* =================================================
+           MAP / LOCATION
+        ================================================= */
+
+        .location-section {
+
+            background: #050505;
+
+        }
+
+
+        .location-layout {
+
+            display: grid;
+
+            grid-template-columns:
+                minmax(0, 1fr)
+                minmax(0, 1fr);
+
+            gap: 25px;
+
+        }
+
+
+        .location-map {
+
+            position: relative;
+
+            min-height: 420px;
+
+            overflow: hidden;
+
+            border:
+                1px solid
+                rgba(255,255,255,0.07);
+
+            border-radius: 18px;
+
+            background:
+                radial-gradient(
+                    circle at 50% 50%,
+                    rgba(214,168,79,0.12),
+                    transparent 32%
+                ),
+
+                #090909;
+
+        }
+
+
+        .location-map::before {
+
+            content: "";
+
+            position: absolute;
+
+            inset: 0;
+
+            background-image:
+
+                linear-gradient(
+                    rgba(255,255,255,0.035) 1px,
+                    transparent 1px
+                ),
+
+                linear-gradient(
+                    90deg,
+                    rgba(255,255,255,0.035) 1px,
+                    transparent 1px
+                );
+
+            background-size:
+                42px 42px;
+
+            opacity: 0.6;
+
+        }
+
+
+        .map-ring {
+
+            position: absolute;
+
+            left: 50%;
+
+            top: 50%;
+
+            width: 150px;
+
+            height: 150px;
+
+            transform:
+                translate(-50%, -50%);
+
+            border:
+                1px solid
+                rgba(214,168,79,0.20);
+
+            border-radius: 50%;
+
+            animation:
+                mapPulse 3s
+                ease-in-out
+                infinite;
+
+        }
+
+
+        .map-ring::before {
+
+            content: "";
+
+            position: absolute;
+
+            inset: 28px;
+
+            border:
+                1px solid
+                rgba(214,168,79,0.25);
+
+            border-radius: 50%;
+
+        }
+
+
+        .map-pin {
+
+            position: absolute;
+
+            left: 50%;
+
+            top: 50%;
+
+            z-index: 2;
+
+            width: 55px;
+
+            height: 55px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            transform:
+                translate(-50%, -50%);
+
+            color: #030303;
+
+            border-radius: 50%;
+
+            background: var(--gold);
+
+            box-shadow:
+                0 0 40px
+                rgba(214,168,79,0.25);
+
+        }
+
+
+        .map-info {
+
+            position: absolute;
+
+            left: 25px;
+
+            right: 25px;
+
+            bottom: 25px;
+
+            z-index: 3;
+
+            padding:
+                20px;
+
+            border:
+                1px solid
+                rgba(255,255,255,0.08);
+
+            border-radius: 12px;
+
+            background:
+                rgba(0,0,0,0.70);
+
+            backdrop-filter:
+                blur(12px);
+
+        }
+
+
+        .map-info span {
+
+            display: block;
+
+            margin-bottom: 6px;
+
+            color: var(--gold);
+
+            font-family: var(--font-tech);
+
+            font-size: 7px;
+
+            letter-spacing: 0.10em;
+
+        }
+
+
+        .map-info strong {
+
+            display: block;
+
+            color: #fff;
+
+            font-family: var(--font-tech);
+
+            font-size: 12px;
+
+        }
+
+
+        .map-info p {
+
+            margin:
+                6px 0 0;
+
+            color: #777;
+
+            font-size: 9px;
+
+            line-height: 1.6;
+
+        }
+
+
+        @keyframes mapPulse {
+
+            0%,
+            100% {
+
+                transform:
+                    translate(-50%, -50%)
+                    scale(0.9);
+
+                opacity: 0.4;
+
+            }
+
+            50% {
+
+                transform:
+                    translate(-50%, -50%)
+                    scale(1.1);
+
+                opacity: 1;
+
+            }
+
+        }
+
+
+        /* =================================================
+           LOCATION DETAILS
+        ================================================= */
+
+        .location-details {
+
+            min-width: 0;
+
+            padding:
+                35px 30px;
+
+            border:
+                1px solid
+                rgba(255,255,255,0.07);
+
+            border-radius: 18px;
+
+            background: #090909;
+
+        }
+
+
+        .location-details h2 {
+
+            margin:
+                0 0 12px;
+
+            color: #fff;
+
+            font-family: var(--font-tech);
+
+            font-size: 28px;
+
+        }
+
+
+        .location-details h2 span {
+
+            color: var(--gold);
+
+        }
+
+
+        .location-details > p {
+
+            margin:
+                0 0 25px;
+
+            color: #777;
+
+            font-size: 10px;
+
+            line-height: 1.8;
+
+        }
+
+
+        .location-feature {
+
+            display: flex;
+
+            align-items: flex-start;
+
+            gap: 13px;
+
+            padding:
+                15px 0;
+
+            border-bottom:
+                1px solid
+                rgba(255,255,255,0.05);
+
+        }
+
+
+        .location-feature:last-of-type {
+
+            border-bottom: none;
+
+        }
+
+
+        .location-feature i {
+
+            flex:
+                0 0 auto;
+
+            margin-top: 2px;
+
+            color: var(--gold);
+
+            font-size: 12px;
+
+        }
+
+
+        .location-feature strong {
+
+            display: block;
+
+            margin-bottom: 4px;
+
+            color: #ddd;
+
+            font-family: var(--font-tech);
+
+            font-size: 9px;
+
+        }
+
+
+        .location-feature span {
+
+            color: #666;
+
+            font-size: 9px;
+
+            line-height: 1.5;
+
+        }
+
+
+        .location-actions {
+
+            display: flex;
+
+            flex-wrap: wrap;
+
+            gap: 10px;
+
+            margin-top: 25px;
+
+        }
+
+
+        /* =================================================
+           CTA
+        ================================================= */
+
+        .contact-cta {
+
+            background: #030303;
+
+        }
+
+
+        .contact-cta-box {
+
+            position: relative;
+
+            overflow: hidden;
+
+            padding:
+                65px 25px;
+
+            text-align: center;
+
+            border:
+                1px solid
+                rgba(214,168,79,0.15);
+
+            border-radius: 20px;
+
+            background:
+                radial-gradient(
+                    circle at center,
+                    rgba(214,168,79,0.07),
+                    transparent 55%
+                );
+
+        }
+
+
+        .contact-cta-box h2 {
+
+            margin:
+                0 0 14px;
+
+            color: #fff;
+
+            font-family: var(--font-tech);
+
+            font-size:
+                clamp(
+                    28px,
+                    5vw,
+                    50px
+                );
+
+        }
+
+
+        .contact-cta-box h2 span {
+
+            color: var(--gold);
+
+        }
+
+
+        .contact-cta-box p {
+
+            max-width: 580px;
+
+            margin:
+                0 auto 25px;
+
+            color: #777;
+
+            font-size: 11px;
+
+            line-height: 1.8;
+
+        }
+
+
+        .contact-cta-actions {
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+            flex-wrap: wrap;
+
+            gap: 12px;
+
+        }
+
+
+        /* =================================================
+           TABLET
+        ================================================= */
+
+        @media (max-width: 900px) {
+
+            .contact-cards {
+
+                grid-template-columns:
+                    repeat(
+                        2,
+                        minmax(0, 1fr)
+                    );
+
+            }
+
+
+            .contact-layout {
+
+                grid-template-columns:
+                    1fr;
+
+            }
+
+
+            .location-layout {
+
+                grid-template-columns:
+                    1fr;
+
+            }
+
+        }
+
+
+        /* =================================================
+           MOBILE
+        ================================================= */
+
+        @media (max-width: 650px) {
+
+            .contact-hero {
+
+                min-height: 50vh;
+
+                padding:
+                    calc(
+                        var(--header-height) + 55px
+                    )
+                    0
+                    55px;
+
+            }
+
+
+            .contact-hero-inner {
+
+                width:
+                    calc(100% - 32px);
+
+            }
+
+
+            .contact-hero h1 {
+
+                font-size:
+                    clamp(
+                        44px,
+                        14vw,
+                        65px
+                    );
+
+            }
+
+
+            .contact-cards {
+
+                grid-template-columns:
+                    1fr;
+
+            }
+
+
+            .contact-info,
+            .contact-form-wrapper,
+            .location-details {
+
+                padding:
+                    27px 20px;
+
+            }
+
+
+            .contact-form {
+
+                grid-template-columns:
+                    1fr;
+
+            }
+
+
+            .form-group.full {
+
+                grid-column:
+                    auto;
+
+            }
+
+
+            .form-submit-area {
+
+                grid-column:
+                    auto;
+
+                align-items:
+                    flex-start;
+
+            }
+
+
+            .form-message {
+
+                grid-column:
+                    auto;
+
+            }
+
+
+            .location-map {
+
+                min-height: 350px;
+
+            }
+
+
+            .map-info {
+
+                left: 15px;
+
+                right: 15px;
+
+                bottom: 15px;
+
+            }
+
+
+            .hours-row {
+
+                gap: 10px;
+
+            }
+
+
+            .contact-cta-box {
+
+                padding:
+                    50px 20px;
+
+            }
+
+        }
+
+
+        /* =================================================
+           REDUCED MOTION
+        ================================================= */
+
+        @media (prefers-reduced-motion: reduce) {
+
+            .map-ring {
+
+                animation: none;
+
+            }
+
+
+            .contact-card {
+
+                transition: none;
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body class="contact-page loading">
+
+
+    <!-- =====================================================
+         LOADER
+    ====================================================== -->
+
+    <div
+        class="page-loader"
+        aria-hidden="true"
+    >
+
+        <div class="loader-inner">
+
+            <div class="loader-logo">
+
+                <img
+                    src="images/logo.png"
+                    alt="Chandhu Mobile Hub"
+                >
+
+            </div>
+
+            <div class="loader-line">
+
+                <span></span>
+
+            </div>
+
+            <p>
+                CHANDHU MOBILE HUB
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- PARTICLES -->
+
+    <div
+        class="particles"
+        aria-hidden="true"
+    ></div>
+
+
+    <!-- CURSOR -->
+
+    <div
+        class="cursor-dot"
+        aria-hidden="true"
+    ></div>
+
+    <div
+        class="cursor-outline"
+        aria-hidden="true"
+    ></div>
+
+
+    <!-- =====================================================
+         HEADER
+    ====================================================== -->
+
+    <header class="site-header">
+
+        <div class="header-container">
+
+
+            <a
+                href="index.html"
+                class="site-logo"
+                aria-label="Chandhu Mobile Hub Home"
+            >
+
+                <span class="logo-image">
+
+                    <img
+                        src="images/logo.png"
+                        alt="Chandhu Mobile Hub"
+                    >
+
+                </span>
+
+                <span class="logo-text">
+
+                    <span class="logo-main">
+                        CHANDHU
+                    </span>
+
+                    <span class="logo-sub">
+                        MOBILE HUB
+                    </span>
+
+                </span>
+
+            </a>
+
+
+            <nav
+                class="main-navigation"
+                aria-label="Main navigation"
+            >
+
+                <a
+                    href="index.html"
+                    class="nav-link"
+                >
+                    Home
+                </a>
+
+                <a
+                    href="about.html"
+                    class="nav-link"
+                >
+                    About
+                </a>
+
+                <a
+                    href="mobiles.html"
+                    class="nav-link"
+                >
+                    Mobiles
+                </a>
+
+                <a
+                    href="services.html"
+                    class="nav-link"
+                >
+                    Services
+                </a>
+
+                <a
+                    href="gallery.html"
+                    class="nav-link"
+                >
+                    Gallery
+                </a>
+
+                <a
+                    href="contact.html"
+                    class="nav-link active"
+                >
+                    Contact
+                </a>
+
+            </nav>
+
+
+            <a
+                href="tel:7569815113"
+                class="header-call-button"
+            >
+
+                <i class="fa-solid fa-phone"></i>
+
+                <span>
+                    CALL US
+                </span>
+
+            </a>
+
+
+            <button
+                class="mobile-menu-button"
+                type="button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+            >
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+        </div>
+
+
+        <!-- MOBILE NAV -->
+
+        <nav
+            class="mobile-navigation"
+            aria-label="Mobile navigation"
+        >
+
+            <a
+                href="index.html"
+                class="mobile-nav-link"
+            >
+                Home
+            </a>
+
+            <a
+                href="about.html"
+                class="mobile-nav-link"
+            >
+                About
+            </a>
+
+            <a
+                href="mobiles.html"
+                class="mobile-nav-link"
+            >
+                Mobiles
+            </a>
+
+            <a
+                href="services.html"
+                class="mobile-nav-link"
+            >
+                Services
+            </a>
+
+            <a
+                href="gallery.html"
+                class="mobile-nav-link"
+            >
+                Gallery
+            </a>
+
+            <a
+                href="contact.html"
+                class="mobile-nav-link active"
+            >
+                Contact
+            </a>
+
+
+            <a
+                href="tel:7569815113"
+                class="mobile-call-button"
+            >
+
+                <i class="fa-solid fa-phone"></i>
+
+                Call Chandhu Mobile Hub
+
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- =====================================================
+         MAIN
+    ====================================================== -->
+
+    <main>
+
+
+        <!-- =================================================
+             HERO
+        ================================================== -->
+
+        <section class="contact-hero">
+
+            <div class="contact-hero-inner reveal">
+
+                <div class="contact-label">
+
+                    <span></span>
+
+                    GET IN TOUCH
+
+                </div>
+
+
+                <h1>
+
+                    Let's Talk
+                    <span>Mobile.</span>
+
+                </h1>
+
+
+                <p>
+
+                    Have a question about a smartphone,
+                    accessory, repair or service?
+                    Chandhu Mobile Hub is ready to help.
+
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             CONTACT CARDS
+        ================================================== -->
+
+        <section class="section contact-intro">
+
+            <div class="container">
+
+
+                <div class="contact-heading reveal">
+
+                    <div class="heading-label">
+
+                        <span class="kicker-line"></span>
+
+                        CONTACT CHANDHU
+
+                    </div>
+
+
+                    <h2>
+
+                        We're Here To
+                        <span>Help.</span>
+
+                    </h2>
+
+
+                    <p>
+
+                        Choose the easiest way to reach
+                        Chandhu Mobile Hub.
+
+                    </p>
+
+                </div>
+
+
+                <div class="contact-cards">
+
+
+                    <!-- PHONE -->
+
+                    <div class="contact-card reveal">
+
+                        <div class="contact-icon">
+
+                            <i
+                                class="fa-solid fa-phone"
+                            ></i>
+
+                        </div>
+
+
+                        <h3>
+                            CALL US
+                        </h3>
+
+
+                        <p>
+
+                            Speak directly with Chandhu
+                            Mobile Hub for product and
+                            service enquiries.
+
+                        </p>
+
+
+                        <a
+                            href="tel:7569815113"
+                        >
+
+                            7569815113
+
+                            <i
+                                class="fa-solid fa-arrow-right"
+                            ></i>
+
+                        </a>
+
+                    </div>
+
+
+                    <!-- WHATSAPP -->
+
+                    <div class="contact-card reveal">
+
+                        <div class="contact-icon">
+
+                            <i
+                                class="fa-brands fa-whatsapp"
+                            ></i>
+
+                        </div>
+
+
+                        <h3>
+                            WHATSAPP
+                        </h3>
+
+
+                        <p>
+
+                            Send us a message for quick
+                            enquiries and product
+                            information.
+
+                        </p>
+
+
+                        <a
+                            href="https://wa.me/917569815113"
+                            target="_blank"
+                            rel="noopener"
+                        >
+
+                            Message Us
+
+                            <i
+                                class="fa-solid fa-arrow-right"
+                            ></i>
+
+                        </a>
+
+                    </div>
+
+
+                    <!-- LOCATION -->
+
+                    <div class="contact-card reveal">
+
+                        <div class="contact-icon">
+
+                            <i
+                                class="fa-solid fa-location-dot"
+                            ></i>
+
+                        </div>
+
+
+                        <h3>
+                            VISIT US
+                        </h3>
+
+
+                        <p>
+
+                            Visit Chandhu Mobile Hub in
+                            Kurnool, Andhra Pradesh.
+
+                        </p>
+
+
+                        <a
+                            href="#location"
+                        >
+
+                            View Location
+
+                            <i
+                                class="fa-solid fa-arrow-right"
+                            ></i>
+
+                        </a>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             FORM + INFORMATION
+        ================================================== -->
+
+        <section class="section contact-main">
+
+            <div class="container">
+
+
+                <div class="contact-layout">
+
+
+                    <!-- LEFT -->
+
+                    <div class="contact-info reveal">
+
+
+                        <h2>
+
+                            Chandhu
+                            <span>Mobile Hub.</span>
+
+                        </h2>
+
+
+                        <p>
+
+                            Your local destination for
+                            smartphones, accessories and
+                            mobile-related services.
+
+                        </p>
+
+
+                        <div class="info-list">
+
+
+                            <div class="info-row">
+
+                                <div class="info-row-icon">
+
+                                    <i
+                                        class="fa-solid fa-phone"
+                                    ></i>
+
+                                </div>
+
+
+                                <div class="info-row-content">
+
+                                    <strong>
+                                        PHONE
+                                    </strong>
+
+                                    <a
+                                        href="tel:7569815113"
+                                    >
+                                        7569815113
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="info-row">
+
+                                <div class="info-row-icon">
+
+                                    <i
+                                        class="fa-solid fa-location-dot"
+                                    ></i>
+
+                                </div>
+
+
+                                <div class="info-row-content">
+
+                                    <strong>
+                                        LOCATION
+                                    </strong>
+
+                                    <span>
+                                        Kurnool,
+                                        Andhra Pradesh,
+                                        India
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="info-row">
+
+                                <div class="info-row-icon">
+
+                                    <i
+                                        class="fa-solid fa-mobile-screen-button"
+                                    ></i>
+
+                                </div>
+
+
+                                <div class="info-row-content">
+
+                                    <strong>
+                                        SERVICES
+                                    </strong>
+
+                                    <span>
+                                        Smartphones,
+                                        accessories,
+                                        support and
+                                        mobile services
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+
+                        </div>
+
+
+                        <!-- HOURS -->
+
+                        <div class="opening-hours">
+
+                            <h3>
+                                STORE HOURS
+                            </h3>
+
+
+                            <div class="hours-row">
+
+                                <span>
+                                    Monday - Saturday
+                                </span>
+
+                                <strong>
+                                    9:00 AM - 9:00 PM
+                                </strong>
+
+                            </div>
+
+
+                            <div class="hours-row">
+
+                                <span>
+                                    Sunday
+                                </span>
+
+                                <strong>
+                                    10:00 AM - 8:00 PM
+                                </strong>
+
+                            </div>
+
+
+                            <div class="hours-row">
+
+                                <span>
+                                    Status
+                                </span>
+
+                                <strong class="hours-open">
+                                    OPEN FOR ENQUIRIES
+                                </strong>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- RIGHT FORM -->
+
+                    <div class="contact-form-wrapper reveal">
+
+
+                        <div class="contact-form-heading">
+
+                            <h2>
+                                Send A Message
+                            </h2>
+
+
+                            <p>
+
+                                Fill in the details below.
+                                We'll use your information
+                                only to respond to your enquiry.
+
+                            </p>
+
+                        </div>
+
+
+                        <form
+                            class="contact-form"
+                            id="contactForm"
+                            novalidate
+                        >
+
+
+                            <!-- NAME -->
+
+                            <div class="form-group">
+
+                                <label for="name">
+
+                                    FULL NAME
+                                    <span>*</span>
+
+                                </label>
+
+
+                                <input
+                                    class="form-control"
+                                    type="text"
+                                    id="name"
+                                    name="name"
+                                    placeholder="Enter your name"
+                                    autocomplete="name"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <!-- PHONE -->
+
+                            <div class="form-group">
+
+                                <label for="phone">
+
+                                    PHONE NUMBER
+                                    <span>*</span>
+
+                                </label>
+
+
+                                <input
+                                    class="form-control"
+                                    type="tel"
+                                    id="phone"
+                                    name="phone"
+                                    placeholder="Enter your phone number"
+                                    autocomplete="tel"
+                                    inputmode="tel"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <!-- EMAIL -->
+
+                            <div class="form-group">
+
+                                <label for="email">
+
+                                    EMAIL
+
+                                </label>
+
+
+                                <input
+                                    class="form-control"
+                                    type="email"
+                                    id="email"
+                                    name="email"
+                                    placeholder="Enter your email"
+                                    autocomplete="email"
+                                >
+
+                            </div>
+
+
+                            <!-- SUBJECT -->
+
+                            <div class="form-group">
+
+                                <label for="subject">
+
+                                    ENQUIRY TYPE
+                                    <span>*</span>
+
+                                </label>
+
+
+                                <select
+                                    class="form-control"
+                                    id="subject"
+                                    name="subject"
+                                    required
+                                >
+
+                                    <option
+                                        value=""
+                                    >
+                                        Select an option
+                                    </option>
+
+                                    <option
+                                        value="mobile"
+                                    >
+                                        Smartphone Enquiry
+                                    </option>
+
+                                    <option
+                                        value="accessories"
+                                    >
+                                        Accessories
+                                    </option>
+
+                                    <option
+                                        value="service"
+                                    >
+                                        Mobile Service
+                                    </option>
+
+                                    <option
+                                        value="price"
+                                    >
+                                        Price / Availability
+                                    </option>
+
+                                    <option
+                                        value="other"
+                                    >
+                                        Other
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+
+                            <!-- MESSAGE -->
+
+                            <div class="form-group full">
+
+                                <label for="message">
+
+                                    MESSAGE
+                                    <span>*</span>
+
+                                </label>
+
+
+                                <textarea
+                                    class="form-control"
+                                    id="message"
+                                    name="message"
+                                    placeholder="Tell us what you need..."
+                                    required
+                                ></textarea>
+
+                            </div>
+
+
+                            <!-- MESSAGE STATUS -->
+
+                            <div
+                                class="form-message"
+                                id="formMessage"
+                                role="status"
+                            ></div>
+
+
+                            <!-- SUBMIT -->
+
+                            <div class="form-submit-area">
+
+                                <span class="form-note">
+
+                                    * Required fields
+
+                                </span>
+
+
+                                <button
+                                    type="submit"
+                                    class="button button-primary"
+                                >
+
+                                    Send Enquiry
+
+                                    <i
+                                        class="fa-solid fa-paper-plane"
+                                    ></i>
+
+                                </button>
+
+                            </div>
+
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             LOCATION
+        ================================================== -->
+
+        <section
+            class="section location-section"
+            id="location"
+        >
+
+            <div class="container">
+
+
+                <div class="location-layout">
+
+
+                    <!-- MAP -->
+
+                    <div class="location-map reveal">
+
+                        <div class="map-ring"></div>
+
+
+                        <div class="map-pin">
+
+                            <i
+                                class="fa-solid fa-location-dot"
+                            ></i>
+
+                        </div>
+
+
+                        <div class="map-info">
+
+                            <span>
+                                CHANDHU MOBILE HUB
+                            </span>
+
+                            <strong>
+                                Kurnool
+                            </strong>
+
+                            <p>
+                                Andhra Pradesh, India
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- DETAILS -->
+
+                    <div class="location-details reveal">
+
+
+                        <h2>
+
+                            Find
+                            <span>The Hub.</span>
+
+                        </h2>
+
+
+                        <p>
+
+                            Planning to visit us?
+                            Use the information below to
+                            reach Chandhu Mobile Hub easily.
+
+                        </p>
+
+
+                        <div class="location-feature">
+
+                            <i
+                                class="fa-solid fa-location-dot"
+                            ></i>
+
+
+                            <div>
+
+                                <strong>
+                                    STORE LOCATION
+                                </strong>
+
+                                <span>
+                                    Kurnool,
+                                    Andhra Pradesh,
+                                    India
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="location-feature">
+
+                            <i
+                                class="fa-solid fa-clock"
+                            ></i>
+
+
+                            <div>
+
+                                <strong>
+                                    STORE HOURS
+                                </strong>
+
+                                <span>
+                                    Monday - Saturday:
+                                    9:00 AM - 9:00 PM
+                                    <br>
+                                    Sunday:
+                                    10:00 AM - 8:00 PM
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="location-feature">
+
+                            <i
+                                class="fa-solid fa-phone"
+                            ></i>
+
+
+                            <div>
+
+                                <strong>
+                                    PHONE
+                                </strong>
+
+                                <span>
+                                    7569815113
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="location-actions">
+
+                            <a
+                                href="tel:7569815113"
+                                class="button button-primary"
+                            >
+
+                                <i
+                                    class="fa-solid fa-phone"
+                                ></i>
+
+                                Call Now
+
+                            </a>
+
+
+                            <a
+                                href="https://www.google.com/maps/search/?api=1&query=Kurnool%2C%20Andhra%20Pradesh"
+                                target="_blank"
+                                rel="noopener"
+                                class="button button-secondary"
+                            >
+
+                                <i
+                                    class="fa-solid fa-map-location-dot"
+                                ></i>
+
+                                Open Maps
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             CTA
+        ================================================== -->
+
+        <section class="section contact-cta">
+
+            <div class="container">
+
+                <div
+                    class="contact-cta-box reveal"
+                >
+
+                    <h2>
+
+                        Your Next Phone
+                        <span>Starts Here.</span>
+
+                    </h2>
+
+
+                    <p>
+
+                        Call Chandhu Mobile Hub today
+                        for smartphone availability,
+                        accessories, services and
+                        general enquiries.
+
+                    </p>
+
+
+                    <div class="contact-cta-actions">
+
+                        <a
+                            href="tel:7569815113"
+                            class="button button-primary"
+                        >
+
+                            <i
+                                class="fa-solid fa-phone"
+                            ></i>
+
+                            7569815113
+
+                        </a>
+
+
+                        <a
+                            href="https://wa.me/917569815113"
+                            target="_blank"
+                            rel="noopener"
+                            class="button button-secondary"
+                        >
+
+                            <i
+                                class="fa-brands fa-whatsapp"
+                            ></i>
+
+                            WhatsApp Us
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <div class="footer-grid">
+
+
+                <div class="footer-brand">
+
+                    <a
+                        href="index.html"
+                        class="site-logo"
+                    >
+
+                        <span class="logo-image">
+
+                            <img
+                                src="images/logo.png"
+                                alt="Chandhu Mobile Hub"
+                            >
+
+                        </span>
+
+
+                        <span class="logo-text">
+
+                            <span class="logo-main">
+                                CHANDHU
+                            </span>
+
+                            <span class="logo-sub">
+                                MOBILE HUB
+                            </span>
+
+                        </span>
+
+                    </a>
+
+
+                    <p>
+
+                        A modern destination for
+                        smartphones, accessories and
+                        professional mobile services.
+
+                    </p>
+
+
+                    <div class="footer-social">
+
+                        <a
+                            href="#"
+                            aria-label="Instagram"
+                        >
+
+                            <i
+                                class="fa-brands fa-instagram"
+                            ></i>
+
+                        </a>
+
+
+                        <a
+                            href="#"
+                            aria-label="Facebook"
+                        >
+
+                            <i
+                                class="fa-brands fa-facebook-f"
+                            ></i>
+
+                        </a>
+
+
+                        <a
+                            href="#"
+                            aria-label="WhatsApp"
+                        >
+
+                            <i
+                                class="fa-brands fa-whatsapp"
+                            ></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="footer-column">
+
+                    <h3>
+                        QUICK LINKS
+                    </h3>
+
+                    <a href="index.html">
+                        Home
+                    </a>
+
+                    <a href="about.html">
+                        About
+                    </a>
+
+                    <a href="mobiles.html">
+                        Mobiles
+                    </a>
+
+                    <a href="services.html">
+                        Services
+                    </a>
+
+                </div>
+
+
+                <div class="footer-column">
+
+                    <h3>
+                        EXPLORE
+                    </h3>
+
+                    <a href="gallery.html">
+                        Gallery
+                    </a>
+
+                    <a href="contact.html">
+                        Contact
+                    </a>
+
+                    <a href="tel:7569815113">
+                        Call Us
+                    </a>
+
+                </div>
+
+
+                <div class="footer-column footer-contact">
+
+                    <h3>
+                        CONTACT
+                    </h3>
+
+
+                    <a href="tel:7569815113">
+
+                        <i
+                            class="fa-solid fa-phone"
+                        ></i>
+
+                        7569815113
+
+                    </a>
+
+
+                    <span>
+
+                        <i
+                            class="fa-solid fa-location-dot"
+                        ></i>
+
+                        Kurnool,
+                        Andhra Pradesh
+
+                    </span>
+
+
+                    <a href="contact.html">
+
+                        <i
+                            class="fa-solid fa-arrow-right"
+                        ></i>
+
+                        Contact Us
+
+                    </a>
+
+                </div>
+
+
+            </div>
+
+
+            <div class="footer-bottom">
+
+                <p>
+
+                    © 2026 Chandhu Mobile Hub.
+                    All rights reserved.
+
+                </p>
+
+
+                <span>
+
+                    TECHNOLOGY • TRUST • SERVICE
+
+                </span>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =====================================================
+         CONTACT FORM JAVASCRIPT
+    ====================================================== -->
+
+    <script>
+
+        document.addEventListener(
+            "DOMContentLoaded",
+            function () {
+
+
+                const form =
+                    document.getElementById(
+                        "contactForm"
+                    );
+
+
+                const formMessage =
+                    document.getElementById(
+                        "formMessage"
+                    );
+
+
+                if (!form) {
+
+                    return;
+
+                }
+
+
+                form.addEventListener(
+                    "submit",
+                    function (event) {
+
+                        event.preventDefault();
+
+
+                        const name =
+                            document.getElementById(
+                                "name"
+                            ).value.trim();
+
+
+                        const phone =
+                            document.getElementById(
+                                "phone"
+                            ).value.trim();
+
+
+                        const subject =
+                            document.getElementById(
+                                "subject"
+                            ).value;
+
+
+                        const message =
+                            document.getElementById(
+                                "message"
+                            ).value.trim();
+
+
+                        if (
+                            !name ||
+                            !phone ||
+                            !subject ||
+                            !message
+                        ) {
+
+                            formMessage.textContent =
+                                "Please complete all required fields before sending.";
+
+                            formMessage.classList.add(
+                                "show"
+                            );
+
+                            return;
+
+                        }
+
+
+                        const cleanPhone =
+                            phone.replace(
+                                /[^0-9+]/g,
+                                ""
+                            );
+
+
+                        if (
+                            cleanPhone.length < 10
+                        ) {
+
+                            formMessage.textContent =
+                                "Please enter a valid phone number.";
+
+                            formMessage.classList.add(
+                                "show"
+                            );
+
+                            return;
+
+                        }
+
+
+                        const whatsappText =
+                            "Hello Chandhu Mobile Hub,%0A%0A" +
+                            "Name: " +
+                            encodeURIComponent(name) +
+                            "%0A" +
+                            "Phone: " +
+                            encodeURIComponent(phone) +
+                            "%0A" +
+                            "Enquiry: " +
+                            encodeURIComponent(subject) +
+                            "%0A" +
+                            "Message: " +
+                            encodeURIComponent(message);
+
+
+                        const whatsappURL =
+                            "https://wa.me/917569815113?text=" +
+                            whatsappText;
+
+
+                        formMessage.textContent =
+                            "Your enquiry is ready. Opening WhatsApp...";
+
+
+                        formMessage.classList.add(
+                            "show"
+                        );
+
+
+                        setTimeout(
+                            function () {
+
+                                window.open(
+                                    whatsappURL,
+                                    "_blank",
+                                    "noopener"
+                                );
+
+                            },
+                            600
+                        );
+
+                    }
+                );
+
+            }
+
+        );
+
+    </script>
+
+
+    <!-- MAIN SITE JAVASCRIPT -->
+
+    <script src="js/script.js"></script>
+
+
+</body>
+
+</html>
